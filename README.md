@@ -1,5 +1,6 @@
 # PRO-LEARNING
 
-공부에 쓰는 프로그램을 모아 둡니다.
+한국어를 배우고 낱말을 찾는 사이트입니다.
 
-- [한국어 어휘 사전](korean-dictionary/)
+- 바로 열기: https://huisungahn.github.io/PRO-LEARNING/
+- 코드와 자료: [korean-dictionary](korean-dictionary/)

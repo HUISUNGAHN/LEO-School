@@ -1,80 +1,30 @@
 <!DOCTYPE html>
 <html lang="ko"><head><meta charset="utf-8">
-<title>한국어 어휘 사전</title>
-<meta name="claude:search" content="한국어 낱말 40만여 개를 찾아보는 어휘 사전. 낱말을 고르면 새로 쓴 뜻풀이, 영어, 한자 훈음, 비슷한말, 반대말, 예문, 쓰임 맥락이 나온다. 아직 풀이가 없는 낱말은 Claude가 그 자리에서 풀이하고 저장한다. 자주색 검색 판과 흰 본문으로 된 국어사전, Korean dictionary, vocabulary lookup.">
+<title>PRO-LEARNING</title>
+<meta name="claude:search" content="PRO-LEARNING. 한국어를 배우고 낱말을 찾는 사이트. 홈에는 최근 기록과 진도가 있고, 배움에는 5개 섹션, 75개 단원, 750개 레슨이 초록 길 모양으로 이어지며 틀리면 포인트가 줄어든다. 사전에는 한국어 낱말 40만여 개의 어휘 카드가 있다. Duolingo처럼 배우는 Korean course, vocabulary cards, dictionary.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600&family=Noto+Serif+KR:wght@600;700&display=swap">
-<style>
-:root{color-scheme:light dark;--bg:light-dark(#fff,#170d14);--ink:light-dark(#22131d,#f3e8ef);--mute:light-dark(#6d5765,#b79fae);--band:light-dark(#5b1a45,#33102a);--band2:light-dark(#74295a,#4b1c3e);--on:#fff;--onmute:#e5c9da;--soft:light-dark(#f6ecf2,#281722);--line:light-dark(#e4d3de,#432a3a);--key:light-dark(#5b1a45,#f0a9d3);--hot:#ffc93c;--serif:"Noto Serif KR","Batang",serif}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
-*{box-sizing:border-box;min-width:0}
-html,body{height:100%}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "IBM Plex Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif;display:grid;grid-template-columns:minmax(260px,340px) minmax(0,1fr);word-break:keep-all;overflow-wrap:anywhere}
-button,input{font:inherit;color:inherit}
-button{cursor:pointer;border:0;background:none}
-:focus-visible{outline:3px solid var(--hot);outline-offset:2px}
-aside{background:var(--band);color:var(--on);display:flex;flex-direction:column;height:100%;overflow:hidden;padding:22px 16px 0}
-aside h1{font:700 22px/1.2 var(--serif);margin:0 0 14px}
-#q{width:100%;height:48px;border:0;border-radius:6px;padding:0 14px;background:#fff;color:#22131d;font-size:17px}
-#q::placeholder{color:#7d6875}
-#tabs{display:flex;gap:4px;margin:12px 0 4px}
-#tabs button{flex:1;min-height:44px;color:var(--onmute);font-size:14px;border-bottom:3px solid transparent}
-#tabs [aria-pressed=true]{color:#fff;border-color:var(--hot);font-weight:600}
-#msg{font-size:14px;color:var(--onmute);margin:10px 0 4px}
-#list{list-style:none;margin:0 -16px;padding:0 8px 24px;overflow-y:auto;flex:1}
-#list button{width:100%;min-height:44px;text-align:left;padding:7px 10px;border-radius:6px;display:flex;gap:8px;align-items:baseline}
-#list button:hover{background:var(--band2)}
-#list [aria-current=true]{background:var(--hot);color:#22131d}
-#list [aria-current=true] small{color:#4b3441}
-#list b{font-weight:500;font-size:17px;flex:none;max-width:70%}
-#list small{font-size:13px;color:var(--onmute);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-#list .more{justify-content:center;color:var(--hot);font-size:15px}
-main{height:100%;overflow-y:auto;padding:clamp(20px,4vw,48px) clamp(16px,5vw,72px) 60px}
-article,footer{max-width:820px}
-.homs{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:18px}
-.homs button{min-height:44px;padding:4px 14px;border-radius:6px;background:var(--soft);font-size:15px}
-.homs [aria-pressed=true]{background:var(--key);color:var(--bg)}
-h2{font:700 clamp(38px,7vw,68px)/1.15 var(--serif);margin:0;color:var(--key)}
-h2.long{font-size:clamp(28px,4.4vw,42px)}
-.top{display:flex;gap:16px;align-items:flex-start;justify-content:space-between}
-#star{flex:none;min-width:84px;height:44px;border:1.5px solid var(--key);border-radius:6px;color:var(--key);font-weight:500}
-#star[aria-pressed=true]{background:var(--hot);border-color:var(--hot);color:#22131d}
-.meta{color:var(--mute);margin:6px 0 0;font-size:15px}
-.han{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 0;padding:0;list-style:none}
-.han li{background:var(--soft);border-radius:8px;padding:10px 18px 12px;text-align:center;min-width:92px}
-.han span{display:block;font:600 clamp(38px,6vw,54px)/1.2 var(--serif)}
-.han b{font-weight:500;font-size:15px}
-.en{font-size:22px;line-height:1.4;font-weight:500;margin:22px 0 0}
-.std{background:var(--hot);color:#22131d;padding:10px 14px;border-radius:6px;margin:18px 0 0}
-h3{font-size:15px;font-weight:600;color:var(--key);margin:30px 0 6px}
-ol,.defs{margin:0;padding:0}
-ol{padding-left:1.4em}
-.defs{font:600 20px/1.7 var(--serif)}
-.ex{margin:0 0 14px}.ex p{margin:0;font-size:17px}.ex p+p{color:var(--mute);font-size:15px}
-.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 28px}
-.chips{display:flex;flex-wrap:wrap;gap:6px}
-.chips button{min-height:44px;padding:4px 14px;border-radius:22px;border:1.5px solid var(--line)}
-.chips button:hover{border-color:var(--key)}
-.none{color:var(--mute);margin:0}
-.ctx{margin:0;font-size:17px}
-.wait{background:var(--soft);border-radius:8px;padding:18px 20px;margin-top:28px}
-.wait p{margin:0 0 10px}.wait p:last-child{margin:0}
-.go{min-height:44px;padding:8px 20px;border-radius:6px;background:var(--key);color:var(--bg);font-weight:500}
-.act{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:34px;padding-top:12px;border-top:1px solid var(--line)}
-.act a,.act button{min-height:44px;display:flex;align-items:center;color:var(--key);text-decoration:underline;text-underline-offset:4px;padding:0}
-footer{margin-top:34px;font-size:13px;color:var(--mute)}footer a{color:inherit}
-#back{display:none}
-@media(max-width:680px){html,body{height:auto}body{display:block}aside{height:auto;padding-bottom:14px}#list{max-height:none;padding-bottom:8px}main{height:auto;overflow:visible}.picked #list,.picked #tabs,.picked #msg{display:none}body:not(.picked) main{display:none}.pair{grid-template-columns:minmax(0,1fr)}.picked #back{display:block;min-height:44px;color:var(--hot);padding:0;margin-top:6px}}
-</style></head><body>
-<aside>
-<h1>한국어 어휘 사전</h1>
-<input id="q" type="search" autocomplete="off" spellcheck="false" aria-label="낱말 찾기" placeholder="낱말, 한자, 영어, 초성">
-<button id="back">목록으로</button>
-<div id="tabs"></div>
-<p id="msg" role="status">불러오는 중</p>
-<ul id="list"></ul>
-</aside>
-<main id="main"><article id="art" aria-live="polite"></article>
-<footer>표제어, 한자, 품사, 낱말 관계는 국립국어원 <a href="https://stdict.korean.go.kr">표준국어대사전</a>, <a href="https://krdict.korean.go.kr">한국어기초사전</a>, <a href="https://opendict.korean.go.kr">우리말샘</a>(CC BY-SA 2.0 KR)에서, 한자 훈음은 libhangul(BSD)에서 가져와 가공했습니다. 뜻풀이, 예문, 맥락은 Claude가 새로 쓴 글이라 틀릴 수 있으니 중요한 곳에 쓸 때는 사전 원문과 견주어 보세요.</footer></main>
-<script src="app.js"></script>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jua&family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@500;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head><body>
+<nav aria-label="주 메뉴"><h1>PRO-LEARNING</h1><a href="#home"></a><a href="#learn"></a><a href="#dict"></a></nav>
+<main id="main">
+<div class="stats" aria-label="내 상태"></div>
+<div id="home" class="view"><p class="empty">불러오는 중</p></div>
+<div id="learn" class="view" hidden><div id="secs" role="group" aria-label="섹션"></div><div id="path"></div></div>
+<div id="dict" class="view" hidden>
+<h2 class="brand">어휘 카드</h2>
+<div class="inputRow"><input id="wordInput" type="text" placeholder="어휘 (예: 격변, 어처구니, 컴퓨터, 먹다)" autocomplete="off" spellcheck="false" aria-label="어휘"><button id="goBtn">만들기</button></div>
+<div id="history" aria-label="최근 본 말"></div>
+<div id="list"></div>
+<div id="card" aria-live="polite"></div>
+<p class="src">낱말 목록, 한자, 품사, 낱말 관계는 국립국어원 <a href="https://stdict.korean.go.kr">표준국어대사전</a>, <a href="https://krdict.korean.go.kr">한국어기초사전</a>, <a href="https://opendict.korean.go.kr">우리말샘</a>(CC BY-SA 2.0 KR)에서, 한자 훈음은 libhangul(BSD)에서 가져와 가공했습니다. 뜻풀이, 예문, 맥락은 Claude가 새로 쓴 글이라 틀릴 수 있습니다.</p>
+</div>
+</main>
+<div id="lesson" hidden></div>
+<dialog id="guide"></dialog>
+<script src="js/core.js"></script>
+<script>document.querySelectorAll("nav a").forEach((a, i) => a.innerHTML = ico(["home", "learn", "dict"][i]) + ["홈", "배움", "사전"][i]);</script>
+<script src="js/dict.js"></script>
+<script src="js/learn.js"></script>
+<script src="js/main.js"></script>
 </body></html>

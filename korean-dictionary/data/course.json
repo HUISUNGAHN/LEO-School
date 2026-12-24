@@ -1,0 +1,9198 @@
+[
+{
+"t":"첫걸음",
+"d":"한글과 가장 쉬운 말",
+"u":[
+{
+"t":"한글 모음",
+"d":"모음은 입 모양으로 소리가 달라져요. ㅏ와 ㅓ, ㅗ와 ㅜ를 짝지어 익혀 보세요.",
+"w":[
+[
+"아",
+"a"
+],
+[
+"야",
+"ya"
+],
+[
+"어",
+"eo"
+],
+[
+"여",
+"yeo"
+],
+[
+"오",
+"o"
+],
+[
+"요",
+"yo"
+],
+[
+"우",
+"u"
+],
+[
+"유",
+"yu"
+],
+[
+"으",
+"eu"
+],
+[
+"이",
+"i"
+],
+[
+"애",
+"ae"
+],
+[
+"에",
+"e"
+],
+[
+"와",
+"wa"
+],
+[
+"워",
+"wo"
+],
+[
+"위",
+"wi"
+],
+[
+"외",
+"oe"
+],
+[
+"의",
+"ui"
+],
+[
+"아이",
+"child"
+],
+[
+"오이",
+"cucumber"
+],
+[
+"우유",
+"milk"
+]
+],
+"s":[
+[
+"이것은 시원한 우유예요",
+"This is cold milk"
+],
+[
+"아이가 우유를 마셔요",
+"The child drinks milk"
+],
+[
+"오이가 아주 커요",
+"The cucumber is very big"
+],
+[
+"이 아이는 여섯 살이에요",
+"This child is six years old"
+],
+[
+"우유와 오이를 샀어요",
+"I bought milk and a cucumber"
+],
+[
+"아이가 오이를 먹어요",
+"The child eats a cucumber"
+]
+],
+"r":[]
+},
+{
+"t":"한글 자음",
+"d":"자음은 모음과 만나야 소리가 나요. ㄱ은 g와 k 사이의 소리예요.",
+"w":[
+[
+"가",
+"ga"
+],
+[
+"나",
+"na"
+],
+[
+"다",
+"da"
+],
+[
+"라",
+"ra"
+],
+[
+"마",
+"ma"
+],
+[
+"바",
+"ba"
+],
+[
+"사",
+"sa"
+],
+[
+"자",
+"ja"
+],
+[
+"차",
+"cha"
+],
+[
+"카",
+"ka"
+],
+[
+"타",
+"ta"
+],
+[
+"파",
+"pa"
+],
+[
+"하",
+"ha"
+],
+[
+"나무",
+"tree"
+],
+[
+"바다",
+"sea"
+],
+[
+"모자",
+"hat"
+],
+[
+"구두",
+"dress shoes"
+],
+[
+"포도",
+"grape"
+],
+[
+"기차",
+"train"
+],
+[
+"나라",
+"country"
+]
+],
+"s":[
+[
+"저기 나무가 있어요",
+"There is a tree over there"
+],
+[
+"나는 바다가 좋아요",
+"I like the sea"
+],
+[
+"모자가 아주 예뻐요",
+"The hat is very pretty"
+],
+[
+"기차가 바다로 가요",
+"The train goes to the sea"
+],
+[
+"포도를 많이 먹었어요",
+"I ate a lot of grapes"
+],
+[
+"구두를 새로 샀어요",
+"I bought new dress shoes"
+]
+],
+"r":[]
+},
+{
+"t":"받침 있는 글자",
+"d":"글자 아래에 붙는 자음을 받침이라고 해요. 산의 ㄴ, 밥의 ㅂ이 받침이에요.",
+"w":[
+[
+"산",
+"mountain"
+],
+[
+"물",
+"water"
+],
+[
+"밥",
+"cooked rice"
+],
+[
+"책",
+"book"
+],
+[
+"꽃",
+"flower"
+],
+[
+"눈",
+"snow"
+],
+[
+"문",
+"door"
+],
+[
+"손",
+"hand"
+],
+[
+"달",
+"moon"
+],
+[
+"별",
+"star"
+],
+[
+"집",
+"house"
+],
+[
+"방",
+"room"
+],
+[
+"강",
+"river"
+],
+[
+"길",
+"road"
+],
+[
+"빵",
+"bread"
+],
+[
+"옷",
+"clothes"
+],
+[
+"컵",
+"cup"
+],
+[
+"돈",
+"money"
+],
+[
+"땅",
+"ground"
+],
+[
+"숲",
+"forest"
+]
+],
+"s":[
+[
+"물 한 잔 주세요",
+"Please give me a glass of water"
+],
+[
+"집에 꽃이 있어요",
+"There are flowers at home"
+],
+[
+"하늘에 달과 별이 떠요",
+"The moon and stars rise in the sky"
+],
+[
+"방에서 책을 읽어요",
+"I read a book in the room"
+],
+[
+"산에 눈이 왔어요",
+"It snowed on the mountain"
+],
+[
+"빵과 물을 샀어요",
+"I bought bread and water"
+]
+],
+"r":[]
+},
+{
+"t":"인사하기",
+"d":"처음 만난 사람이나 어른에게는 '안녕하세요'라고 해요. 친구끼리는 '안녕'이면 충분해요.",
+"w":[
+[
+"안녕하세요",
+"hello (polite)"
+],
+[
+"안녕",
+"hi"
+],
+[
+"감사합니다",
+"thank you (formal)"
+],
+[
+"고마워",
+"thanks (casual)"
+],
+[
+"미안해",
+"sorry (casual)"
+],
+[
+"죄송합니다",
+"I am sorry (formal)"
+],
+[
+"네",
+"yes"
+],
+[
+"아니요",
+"no"
+],
+[
+"이름",
+"name"
+],
+[
+"친구",
+"friend"
+],
+[
+"선생님",
+"teacher"
+],
+[
+"학생",
+"student"
+],
+[
+"사람",
+"person"
+],
+[
+"반가워요",
+"nice to meet you"
+],
+[
+"또",
+"again"
+],
+[
+"내일",
+"tomorrow"
+],
+[
+"만나다",
+"to meet"
+],
+[
+"인사",
+"greeting"
+],
+[
+"처음",
+"first time"
+],
+[
+"손님",
+"guest"
+]
+],
+"s":[
+[
+"안녕하세요 저는 학생이에요",
+"Hello, I am a student"
+],
+[
+"만나서 정말 반가워요",
+"It is really nice to meet you"
+],
+[
+"제 이름은 민지예요",
+"My name is Minji"
+],
+[
+"내일 또 만나요",
+"See you again tomorrow"
+],
+[
+"도와주셔서 정말 감사합니다",
+"Thank you so much for helping me"
+],
+[
+"늦어서 정말 죄송합니다",
+"I am really sorry for being late"
+]
+],
+"r":[]
+},
+{
+"t":"나와 너",
+"d":"'나는'과 '저는'은 둘 다 I예요. 높여야 할 사람 앞에서는 '저'를 써요.",
+"w":[
+[
+"나",
+"I (casual)"
+],
+[
+"저",
+"I (humble)"
+],
+[
+"너",
+"you (casual)"
+],
+[
+"우리",
+"we"
+],
+[
+"그",
+"he"
+],
+[
+"그녀",
+"she"
+],
+[
+"누구",
+"who"
+],
+[
+"무엇",
+"what"
+],
+[
+"이것",
+"this thing"
+],
+[
+"그것",
+"that thing"
+],
+[
+"여자",
+"woman"
+],
+[
+"남자",
+"man"
+],
+[
+"어른",
+"adult"
+],
+[
+"아기",
+"baby"
+],
+[
+"의사",
+"doctor"
+],
+[
+"가수",
+"singer"
+],
+[
+"요리사",
+"cook"
+],
+[
+"한국",
+"Korea"
+],
+[
+"미국",
+"United States"
+],
+[
+"사람들",
+"people"
+]
+],
+"s":[
+[
+"저는 한국 사람이에요",
+"I am Korean"
+],
+[
+"이것은 무엇이에요",
+"What is this"
+],
+[
+"저 사람은 누구예요",
+"Who is that person"
+],
+[
+"우리는 좋은 친구예요",
+"We are good friends"
+],
+[
+"그녀는 유명한 가수예요",
+"She is a famous singer"
+],
+[
+"저는 의사가 아니에요",
+"I am not a doctor"
+]
+],
+"r":[]
+},
+{
+"t":"가족",
+"d":"형과 오빠는 모두 older brother예요. 부르는 사람이 남자면 형, 여자면 오빠라고 해요.",
+"w":[
+[
+"가족",
+"family"
+],
+[
+"아버지",
+"father"
+],
+[
+"어머니",
+"mother"
+],
+[
+"아빠",
+"dad"
+],
+[
+"엄마",
+"mom"
+],
+[
+"형",
+"older brother (of a man)"
+],
+[
+"오빠",
+"older brother (of a woman)"
+],
+[
+"누나",
+"older sister (of a man)"
+],
+[
+"언니",
+"older sister (of a woman)"
+],
+[
+"동생",
+"younger sibling"
+],
+[
+"할아버지",
+"grandfather"
+],
+[
+"할머니",
+"grandmother"
+],
+[
+"아들",
+"son"
+],
+[
+"딸",
+"daughter"
+],
+[
+"남편",
+"husband"
+],
+[
+"아내",
+"wife"
+],
+[
+"삼촌",
+"uncle"
+],
+[
+"이모",
+"aunt (mother's sister)"
+],
+[
+"사촌",
+"cousin"
+],
+[
+"부모님",
+"parents"
+]
+],
+"s":[
+[
+"우리 가족은 네 명이에요",
+"There are four people in my family"
+],
+[
+"할머니가 저를 기다려요",
+"Grandmother is waiting for me"
+],
+[
+"제 동생은 아주 귀여워요",
+"My younger sibling is very cute"
+],
+[
+"어머니와 시장에 갔어요",
+"I went to the market with my mother"
+],
+[
+"삼촌은 딸이 하나 있어요",
+"My uncle has one daughter"
+],
+[
+"주말에 부모님을 만나요",
+"I meet my parents on the weekend"
+]
+],
+"r":[]
+},
+{
+"t":"숫자",
+"d":"물건을 셀 때는 하나, 둘을 쓰고 돈이나 번호에는 일, 이를 써요.",
+"w":[
+[
+"하나",
+"one"
+],
+[
+"둘",
+"two"
+],
+[
+"셋",
+"three"
+],
+[
+"넷",
+"four"
+],
+[
+"다섯",
+"five"
+],
+[
+"여섯",
+"six"
+],
+[
+"일곱",
+"seven"
+],
+[
+"여덟",
+"eight"
+],
+[
+"아홉",
+"nine"
+],
+[
+"열",
+"ten"
+],
+[
+"스물",
+"twenty"
+],
+[
+"백",
+"hundred"
+],
+[
+"천",
+"thousand"
+],
+[
+"만",
+"ten thousand"
+],
+[
+"개",
+"counter for things"
+],
+[
+"명",
+"counter for people"
+],
+[
+"마리",
+"counter for animals"
+],
+[
+"살",
+"years old"
+],
+[
+"번호",
+"number (ID)"
+],
+[
+"반",
+"half"
+]
+],
+"s":[
+[
+"사과 세 개 주세요",
+"Please give me three apples"
+],
+[
+"저는 열 살이에요",
+"I am ten years old"
+],
+[
+"고양이가 두 마리 있어요",
+"There are two cats"
+],
+[
+"친구 다섯 명이 왔어요",
+"Five friends came"
+],
+[
+"빵은 이천 원이에요",
+"The bread is two thousand won"
+],
+[
+"전화 번호를 알려 주세요",
+"Please tell me your phone number"
+]
+],
+"r":[]
+},
+{
+"t":"물건",
+"d":"가까운 것은 '이', 상대 쪽에 있는 것은 '그', 둘 다에게 먼 것은 '저'를 붙여요.",
+"w":[
+[
+"가방",
+"bag"
+],
+[
+"연필",
+"pencil"
+],
+[
+"종이",
+"paper"
+],
+[
+"의자",
+"chair"
+],
+[
+"책상",
+"desk"
+],
+[
+"시계",
+"clock"
+],
+[
+"전화",
+"telephone"
+],
+[
+"우산",
+"umbrella"
+],
+[
+"안경",
+"glasses"
+],
+[
+"열쇠",
+"key"
+],
+[
+"지갑",
+"wallet"
+],
+[
+"사진",
+"photo"
+],
+[
+"공책",
+"notebook"
+],
+[
+"가위",
+"scissors"
+],
+[
+"거울",
+"mirror"
+],
+[
+"비누",
+"soap"
+],
+[
+"수건",
+"towel"
+],
+[
+"칫솔",
+"toothbrush"
+],
+[
+"선물",
+"gift"
+],
+[
+"상자",
+"box"
+]
+],
+"s":[
+[
+"가방에 책이 있어요",
+"There is a book in the bag"
+],
+[
+"제 우산은 어디에 있어요",
+"Where is my umbrella"
+],
+[
+"이 시계는 너무 비싸요",
+"This clock is too expensive"
+],
+[
+"책상 위에 연필이 있어요",
+"There is a pencil on the desk"
+],
+[
+"열쇠를 집에 두고 왔어요",
+"I left my key at home"
+],
+[
+"친구에게 선물을 주었어요",
+"I gave a gift to my friend"
+]
+],
+"r":[]
+},
+{
+"t":"음식",
+"d":"먹는 것에는 '먹어요', 마시는 것에는 '마셔요'를 써요. 국은 '먹어요'라고 해요.",
+"w":[
+[
+"사과",
+"apple"
+],
+[
+"배",
+"pear"
+],
+[
+"고기",
+"meat"
+],
+[
+"생선",
+"fish (food)"
+],
+[
+"달걀",
+"egg"
+],
+[
+"김치",
+"kimchi"
+],
+[
+"국",
+"soup"
+],
+[
+"라면",
+"instant noodles"
+],
+[
+"떡",
+"rice cake"
+],
+[
+"과일",
+"fruit"
+],
+[
+"채소",
+"vegetable"
+],
+[
+"차",
+"tea"
+],
+[
+"커피",
+"coffee"
+],
+[
+"주스",
+"juice"
+],
+[
+"설탕",
+"sugar"
+],
+[
+"소금",
+"salt"
+],
+[
+"아침밥",
+"breakfast"
+],
+[
+"점심",
+"lunch"
+],
+[
+"저녁밥",
+"dinner"
+],
+[
+"간식",
+"snack"
+]
+],
+"s":[
+[
+"저는 아침에 사과를 먹어요",
+"I eat an apple in the morning"
+],
+[
+"김치가 조금 매워요",
+"The kimchi is a little spicy"
+],
+[
+"따뜻한 차를 마시고 싶어요",
+"I want to drink warm tea"
+],
+[
+"점심에 라면을 먹었어요",
+"I had instant noodles for lunch"
+],
+[
+"국에 소금을 넣으세요",
+"Put salt in the soup"
+],
+[
+"동생은 채소를 싫어해요",
+"My younger sibling dislikes vegetables"
+]
+],
+"r":[]
+},
+{
+"t":"집",
+"d":"있으면 '있어요', 없으면 '없어요'예요. 장소 뒤에는 '에'를 붙여요.",
+"w":[
+[
+"부엌",
+"kitchen"
+],
+[
+"화장실",
+"bathroom"
+],
+[
+"거실",
+"living room"
+],
+[
+"침대",
+"bed"
+],
+[
+"창문",
+"window"
+],
+[
+"벽",
+"wall"
+],
+[
+"지붕",
+"roof"
+],
+[
+"마당",
+"yard"
+],
+[
+"계단",
+"stairs"
+],
+[
+"냉장고",
+"refrigerator"
+],
+[
+"텔레비전",
+"television"
+],
+[
+"소파",
+"sofa"
+],
+[
+"불",
+"light"
+],
+[
+"바닥",
+"floor"
+],
+[
+"이불",
+"blanket"
+],
+[
+"베개",
+"pillow"
+],
+[
+"식탁",
+"dining table"
+],
+[
+"접시",
+"plate"
+],
+[
+"숟가락",
+"spoon"
+],
+[
+"젓가락",
+"chopsticks"
+]
+],
+"s":[
+[
+"화장실은 어디에 있어요",
+"Where is the bathroom"
+],
+[
+"냉장고에 우유가 없어요",
+"There is no milk in the refrigerator"
+],
+[
+"창문을 좀 열어 주세요",
+"Please open the window"
+],
+[
+"고양이가 소파에서 자요",
+"The cat sleeps on the sofa"
+],
+[
+"부엌에서 엄마를 도와요",
+"I help mom in the kitchen"
+],
+[
+"숟가락과 젓가락을 놓으세요",
+"Set out the spoons and chopsticks"
+]
+],
+"r":[]
+},
+{
+"t":"학교",
+"d":"행동하는 장소에는 '에서'를 붙여요. 학교에서 배워요, 학교에 가요.",
+"w":[
+[
+"학교",
+"school"
+],
+[
+"교실",
+"classroom"
+],
+[
+"수업",
+"class"
+],
+[
+"숙제",
+"homework"
+],
+[
+"시험",
+"exam"
+],
+[
+"질문",
+"question"
+],
+[
+"대답",
+"answer"
+],
+[
+"공부",
+"study"
+],
+[
+"도서관",
+"library"
+],
+[
+"운동장",
+"playground"
+],
+[
+"칠판",
+"blackboard"
+],
+[
+"지우개",
+"eraser"
+],
+[
+"국어",
+"Korean (school subject)"
+],
+[
+"수학",
+"mathematics"
+],
+[
+"영어",
+"English"
+],
+[
+"음악",
+"music"
+],
+[
+"미술",
+"art"
+],
+[
+"과학",
+"science"
+],
+[
+"방학",
+"school vacation"
+],
+[
+"졸업",
+"graduation"
+]
+],
+"s":[
+[
+"저는 학교에서 영어를 배워요",
+"I learn English at school"
+],
+[
+"숙제를 아직 안 했어요",
+"I have not done my homework yet"
+],
+[
+"질문이 있으면 손을 드세요",
+"Raise your hand if you have a question"
+],
+[
+"도서관에서 책을 빌렸어요",
+"I borrowed a book from the library"
+],
+[
+"내일은 수학 시험이 있어요",
+"There is a math exam tomorrow"
+],
+[
+"방학이 빨리 오면 좋겠어요",
+"I hope vacation comes soon"
+]
+],
+"r":[]
+},
+{
+"t":"색깔과 모양",
+"d":"색 이름 뒤에 '색'을 붙이면 명사, '빨간'처럼 바꾸면 꾸미는 말이 돼요.",
+"w":[
+[
+"빨간색",
+"red"
+],
+[
+"파란색",
+"blue"
+],
+[
+"노란색",
+"yellow"
+],
+[
+"초록색",
+"green"
+],
+[
+"검은색",
+"black"
+],
+[
+"하얀색",
+"white"
+],
+[
+"분홍색",
+"pink"
+],
+[
+"보라색",
+"purple"
+],
+[
+"갈색",
+"brown"
+],
+[
+"회색",
+"gray"
+],
+[
+"크다",
+"to be big"
+],
+[
+"작다",
+"to be small"
+],
+[
+"길다",
+"to be long"
+],
+[
+"짧다",
+"to be short"
+],
+[
+"동그라미",
+"circle"
+],
+[
+"세모",
+"triangle"
+],
+[
+"네모",
+"square"
+],
+[
+"넓다",
+"to be wide"
+],
+[
+"좁다",
+"to be narrow"
+],
+[
+"색",
+"color"
+]
+],
+"s":[
+[
+"저는 파란색을 제일 좋아해요",
+"I like blue the most"
+],
+[
+"빨간 사과가 맛있어 보여요",
+"The red apple looks delicious"
+],
+[
+"이 치마는 너무 짧아요",
+"This skirt is too short"
+],
+[
+"하얀 눈이 길을 덮었어요",
+"White snow covered the road"
+],
+[
+"방이 넓고 아주 밝아요",
+"The room is wide and very bright"
+],
+[
+"종이에 동그라미를 그리세요",
+"Draw a circle on the paper"
+]
+],
+"r":[
+[
+"크다",
+"작다"
+],
+[
+"길다",
+"짧다"
+],
+[
+"넓다",
+"좁다"
+]
+]
+},
+{
+"t":"동물",
+"d":"동물을 셀 때는 '마리'를 써요. 한 마리, 두 마리, 세 마리.",
+"w":[
+[
+"개",
+"dog"
+],
+[
+"고양이",
+"cat"
+],
+[
+"새",
+"bird"
+],
+[
+"말",
+"horse"
+],
+[
+"소",
+"cow"
+],
+[
+"돼지",
+"pig"
+],
+[
+"닭",
+"chicken"
+],
+[
+"토끼",
+"rabbit"
+],
+[
+"호랑이",
+"tiger"
+],
+[
+"곰",
+"bear"
+],
+[
+"사자",
+"lion"
+],
+[
+"원숭이",
+"monkey"
+],
+[
+"코끼리",
+"elephant"
+],
+[
+"뱀",
+"snake"
+],
+[
+"물고기",
+"fish (alive)"
+],
+[
+"나비",
+"butterfly"
+],
+[
+"거북이",
+"turtle"
+],
+[
+"여우",
+"fox"
+],
+[
+"양",
+"sheep"
+],
+[
+"오리",
+"duck"
+]
+],
+"s":[
+[
+"토끼는 귀가 아주 길어요",
+"Rabbits have very long ears"
+],
+[
+"새가 하늘을 날아가요",
+"A bird flies across the sky"
+],
+[
+"고양이가 물고기를 봐요",
+"The cat looks at the fish"
+],
+[
+"호랑이는 숲에 살아요",
+"Tigers live in the forest"
+],
+[
+"우리 개는 정말 똑똑해요",
+"Our dog is really smart"
+],
+[
+"거북이는 천천히 걸어요",
+"Turtles walk slowly"
+]
+],
+"r":[]
+},
+{
+"t":"몸",
+"d":"몸이 아플 때는 '머리가 아파요'처럼 아픈 곳에 '이'나 '가'를 붙여요.",
+"w":[
+[
+"머리",
+"head"
+],
+[
+"얼굴",
+"face"
+],
+[
+"코",
+"nose"
+],
+[
+"입",
+"mouth"
+],
+[
+"귀",
+"ear"
+],
+[
+"이마",
+"forehead"
+],
+[
+"목",
+"neck"
+],
+[
+"어깨",
+"shoulder"
+],
+[
+"팔",
+"arm"
+],
+[
+"다리",
+"leg"
+],
+[
+"발",
+"foot"
+],
+[
+"배꼽",
+"belly button"
+],
+[
+"가슴",
+"chest"
+],
+[
+"등",
+"back"
+],
+[
+"무릎",
+"knee"
+],
+[
+"손가락",
+"finger"
+],
+[
+"발가락",
+"toe"
+],
+[
+"머리카락",
+"hair"
+],
+[
+"피부",
+"skin"
+],
+[
+"이빨",
+"tooth (of animals)"
+]
+],
+"s":[
+[
+"머리가 너무 아파요",
+"My head hurts a lot"
+],
+[
+"밥 먹기 전에 손을 씻으세요",
+"Wash your hands before eating"
+],
+[
+"그 아이는 얼굴이 동그래요",
+"That child has a round face"
+],
+[
+"넘어져서 무릎을 다쳤어요",
+"I fell and hurt my knee"
+],
+[
+"오래 걸어서 다리가 아파요",
+"My legs hurt from walking a long time"
+],
+[
+"아기의 손가락은 정말 작아요",
+"The baby's fingers are really small"
+]
+],
+"r":[]
+},
+{
+"t":"하루 생활",
+"d":"한 일은 '했어요', 하는 일은 '해요', 할 일은 '할 거예요'라고 말해요.",
+"w":[
+[
+"일어나다",
+"to get up"
+],
+[
+"씻다",
+"to wash"
+],
+[
+"먹다",
+"to eat"
+],
+[
+"마시다",
+"to drink"
+],
+[
+"가다",
+"to go"
+],
+[
+"오다",
+"to come"
+],
+[
+"자다",
+"to sleep"
+],
+[
+"읽다",
+"to read"
+],
+[
+"쓰다",
+"to write"
+],
+[
+"듣다",
+"to listen"
+],
+[
+"말하다",
+"to speak"
+],
+[
+"보다",
+"to see"
+],
+[
+"앉다",
+"to sit"
+],
+[
+"서다",
+"to stand"
+],
+[
+"놀다",
+"to play"
+],
+[
+"일하다",
+"to work"
+],
+[
+"쉬다",
+"to rest"
+],
+[
+"사다",
+"to buy"
+],
+[
+"아침",
+"morning"
+],
+[
+"밤",
+"night"
+]
+],
+"s":[
+[
+"저는 일곱 시에 일어나요",
+"I get up at seven"
+],
+[
+"밤에 음악을 들어요",
+"I listen to music at night"
+],
+[
+"어제 친구와 놀았어요",
+"I played with a friend yesterday"
+],
+[
+"주말에는 집에서 쉬어요",
+"I rest at home on weekends"
+],
+[
+"일찍 자고 일찍 일어나세요",
+"Go to bed early and get up early"
+],
+[
+"아버지는 은행에서 일해요",
+"My father works at a bank"
+]
+],
+"r":[
+[
+"가다",
+"오다"
+],
+[
+"앉다",
+"서다"
+],
+[
+"일하다",
+"쉬다"
+],
+[
+"아침",
+"밤"
+]
+]
+}
+]
+},
+{
+"t":"날마다 쓰는 말",
+"d":"시간, 장소, 만남",
+"u":[
+{
+"t":"시간",
+"d":"시는 '한 시, 두 시'로, 분은 '일 분, 이 분'으로 읽어요.",
+"w":[
+[
+"시간",
+"time"
+],
+[
+"지금",
+"now"
+],
+[
+"오늘",
+"today"
+],
+[
+"어제",
+"yesterday"
+],
+[
+"모레",
+"the day after tomorrow"
+],
+[
+"오전",
+"before noon (a.m.)"
+],
+[
+"오후",
+"after noon (p.m.)"
+],
+[
+"분",
+"minute"
+],
+[
+"초",
+"second (of time)"
+],
+[
+"벌써",
+"already"
+],
+[
+"아직",
+"not yet"
+],
+[
+"일찍",
+"early"
+],
+[
+"늦게",
+"late"
+],
+[
+"항상",
+"always"
+],
+[
+"가끔",
+"sometimes"
+],
+[
+"자주",
+"often"
+],
+[
+"먼저",
+"first of all"
+],
+[
+"나중에",
+"later"
+],
+[
+"잠깐",
+"for a moment"
+],
+[
+"동안",
+"during"
+]
+],
+"s":[
+[
+"지금 몇 시예요",
+"What time is it now"
+],
+[
+"회의는 오후 세 시에 시작해요",
+"The meeting starts at 3 p.m."
+],
+[
+"잠깐만 여기서 기다려 주세요",
+"Please wait here for a moment"
+],
+[
+"저는 가끔 늦게 자요",
+"I sometimes go to bed late"
+],
+[
+"벌써 열두 시가 넘었어요",
+"It is already past twelve"
+],
+[
+"한 시간 동안 걸었어요",
+"I walked for an hour"
+]
+],
+"r":[
+[
+"일찍",
+"늦게"
+],
+[
+"오전",
+"오후"
+],
+[
+"먼저",
+"나중에"
+],
+[
+"어제",
+"내일"
+]
+]
+},
+{
+"t":"요일과 날짜",
+"d":"날짜는 큰 것부터 말해요. 해, 달, 날의 차례예요.",
+"w":[
+[
+"월요일",
+"Monday"
+],
+[
+"화요일",
+"Tuesday"
+],
+[
+"수요일",
+"Wednesday"
+],
+[
+"목요일",
+"Thursday"
+],
+[
+"금요일",
+"Friday"
+],
+[
+"토요일",
+"Saturday"
+],
+[
+"일요일",
+"Sunday"
+],
+[
+"주말",
+"weekend"
+],
+[
+"평일",
+"weekday"
+],
+[
+"날짜",
+"date"
+],
+[
+"달력",
+"calendar"
+],
+[
+"생일",
+"birthday"
+],
+[
+"올해",
+"this year"
+],
+[
+"작년",
+"last year"
+],
+[
+"내년",
+"next year"
+],
+[
+"이번 주",
+"this week"
+],
+[
+"다음 주",
+"next week"
+],
+[
+"지난주",
+"last week"
+],
+[
+"휴일",
+"holiday"
+],
+[
+"하루",
+"one day"
+]
+],
+"s":[
+[
+"제 생일은 다음 주 금요일이에요",
+"My birthday is next Friday"
+],
+[
+"토요일에 같이 영화를 봐요",
+"Let's watch a movie together on Saturday"
+],
+[
+"오늘은 무슨 요일이에요",
+"What day of the week is it today"
+],
+[
+"작년에 이 집으로 이사했어요",
+"I moved to this house last year"
+],
+[
+"평일에는 시간이 별로 없어요",
+"I do not have much time on weekdays"
+],
+[
+"달력에 날짜를 표시했어요",
+"I marked the date on the calendar"
+]
+],
+"r":[
+[
+"주말",
+"평일"
+],
+[
+"작년",
+"내년"
+],
+[
+"지난주",
+"다음 주"
+]
+]
+},
+{
+"t":"날씨",
+"d":"날씨는 '비가 와요, 눈이 와요, 바람이 불어요'처럼 말해요.",
+"w":[
+[
+"날씨",
+"weather"
+],
+[
+"비",
+"rain"
+],
+[
+"바람",
+"wind"
+],
+[
+"구름",
+"cloud"
+],
+[
+"하늘",
+"sky"
+],
+[
+"해",
+"sun"
+],
+[
+"덥다",
+"to be hot"
+],
+[
+"춥다",
+"to be cold"
+],
+[
+"따뜻하다",
+"to be warm"
+],
+[
+"시원하다",
+"to be cool"
+],
+[
+"맑다",
+"to be clear"
+],
+[
+"흐리다",
+"to be cloudy"
+],
+[
+"봄",
+"spring"
+],
+[
+"여름",
+"summer"
+],
+[
+"가을",
+"autumn"
+],
+[
+"겨울",
+"winter"
+],
+[
+"태풍",
+"typhoon"
+],
+[
+"안개",
+"fog"
+],
+[
+"무지개",
+"rainbow"
+],
+[
+"기온",
+"temperature"
+]
+],
+"s":[
+[
+"오늘은 날씨가 정말 좋아요",
+"The weather is really nice today"
+],
+[
+"밖에 비가 많이 와요",
+"It is raining hard outside"
+],
+[
+"겨울에는 바람이 아주 차가워요",
+"The wind is very cold in winter"
+],
+[
+"비가 그치고 무지개가 떴어요",
+"The rain stopped and a rainbow appeared"
+],
+[
+"날씨가 흐려서 우산을 챙겼어요",
+"It was cloudy, so I packed an umbrella"
+],
+[
+"가을 하늘은 높고 맑아요",
+"The autumn sky is high and clear"
+]
+],
+"r":[
+[
+"덥다",
+"춥다"
+],
+[
+"맑다",
+"흐리다"
+],
+[
+"여름",
+"겨울"
+]
+]
+},
+{
+"t":"옷",
+"d":"옷은 '입어요', 신발은 '신어요', 모자와 안경은 '써요'라고 해요.",
+"w":[
+[
+"바지",
+"pants"
+],
+[
+"치마",
+"skirt"
+],
+[
+"셔츠",
+"shirt"
+],
+[
+"외투",
+"coat"
+],
+[
+"양말",
+"socks"
+],
+[
+"신발",
+"shoes"
+],
+[
+"운동화",
+"sneakers"
+],
+[
+"장갑",
+"gloves"
+],
+[
+"목도리",
+"scarf"
+],
+[
+"단추",
+"button"
+],
+[
+"주머니",
+"pocket"
+],
+[
+"입다",
+"to wear (clothes)"
+],
+[
+"신다",
+"to wear (shoes)"
+],
+[
+"벗다",
+"to take off"
+],
+[
+"어울리다",
+"to suit"
+],
+[
+"두껍다",
+"to be thick"
+],
+[
+"얇다",
+"to be thin"
+],
+[
+"새것",
+"new thing"
+],
+[
+"헌것",
+"old thing"
+],
+[
+"크기",
+"size"
+]
+],
+"s":[
+[
+"이 외투는 두껍고 따뜻해요",
+"This coat is thick and warm"
+],
+[
+"그 셔츠가 잘 어울려요",
+"That shirt suits you well"
+],
+[
+"방에서는 신발을 벗으세요",
+"Take off your shoes in the room"
+],
+[
+"양말 한 켤레를 샀어요",
+"I bought a pair of socks"
+],
+[
+"추우니까 장갑을 끼세요",
+"It is cold, so put on gloves"
+],
+[
+"바지가 조금 커서 바꿨어요",
+"The pants were a bit big, so I exchanged them"
+]
+],
+"r":[
+[
+"입다",
+"벗다"
+],
+[
+"두껍다",
+"얇다"
+],
+[
+"새것",
+"헌것"
+]
+]
+},
+{
+"t":"교통",
+"d":"탈것에는 '타요', 목적지에는 '에 내려요'를 써요.",
+"w":[
+[
+"버스",
+"bus"
+],
+[
+"지하철",
+"subway"
+],
+[
+"택시",
+"taxi"
+],
+[
+"비행기",
+"airplane"
+],
+[
+"자전거",
+"bicycle"
+],
+[
+"자동차",
+"car"
+],
+[
+"역",
+"station"
+],
+[
+"정류장",
+"bus stop"
+],
+[
+"공항",
+"airport"
+],
+[
+"표",
+"ticket"
+],
+[
+"타다",
+"to get on"
+],
+[
+"내리다",
+"to get off"
+],
+[
+"갈아타다",
+"to transfer"
+],
+[
+"출발",
+"departure"
+],
+[
+"도착",
+"arrival"
+],
+[
+"신호등",
+"traffic light"
+],
+[
+"운전",
+"driving"
+],
+[
+"막히다",
+"to be jammed"
+],
+[
+"빠르다",
+"to be fast"
+],
+[
+"느리다",
+"to be slow"
+]
+],
+"s":[
+[
+"버스보다 지하철이 더 빨라요",
+"The subway is faster than the bus"
+],
+[
+"다음 역에서 내리세요",
+"Get off at the next station"
+],
+[
+"길이 많이 막혀서 늦었어요",
+"I was late because of heavy traffic"
+],
+[
+"공항까지 택시를 탔어요",
+"I took a taxi to the airport"
+],
+[
+"기차는 두 시에 출발해요",
+"The train departs at two"
+],
+[
+"여기서 버스로 갈아타세요",
+"Transfer to a bus here"
+]
+],
+"r":[
+[
+"타다",
+"내리다"
+],
+[
+"출발",
+"도착"
+],
+[
+"빠르다",
+"느리다"
+]
+]
+},
+{
+"t":"길 찾기",
+"d":"길을 물을 때는 '실례합니다'로 시작하면 정중해요.",
+"w":[
+[
+"왼쪽",
+"left"
+],
+[
+"오른쪽",
+"right"
+],
+[
+"앞",
+"front"
+],
+[
+"뒤",
+"behind"
+],
+[
+"옆",
+"beside"
+],
+[
+"건너편",
+"across"
+],
+[
+"가깝다",
+"to be near"
+],
+[
+"멀다",
+"to be far"
+],
+[
+"똑바로",
+"straight ahead"
+],
+[
+"돌다",
+"to turn"
+],
+[
+"건너다",
+"to cross"
+],
+[
+"사거리",
+"intersection"
+],
+[
+"횡단보도",
+"crosswalk"
+],
+[
+"지도",
+"map"
+],
+[
+"골목",
+"alley"
+],
+[
+"입구",
+"entrance"
+],
+[
+"출구",
+"exit"
+],
+[
+"근처",
+"nearby"
+],
+[
+"방향",
+"direction"
+],
+[
+"헤매다",
+"to wander lost"
+]
+],
+"s":[
+[
+"똑바로 가다가 왼쪽으로 도세요",
+"Go straight and then turn left"
+],
+[
+"약국은 은행 옆에 있어요",
+"The pharmacy is beside the bank"
+],
+[
+"여기서 역까지 얼마나 멀어요",
+"How far is it from here to the station"
+],
+[
+"횡단보도를 건너면 바로 보여요",
+"You will see it right after the crosswalk"
+],
+[
+"길을 몰라서 한참 헤맸어요",
+"I did not know the way and wandered for a while"
+],
+[
+"이 근처에 병원이 있어요",
+"There is a hospital near here"
+]
+],
+"r":[
+[
+"왼쪽",
+"오른쪽"
+],
+[
+"앞",
+"뒤"
+],
+[
+"가깝다",
+"멀다"
+],
+[
+"입구",
+"출구"
+]
+]
+},
+{
+"t":"장보기",
+"d":"값을 물을 때는 '얼마예요?'라고 해요. 물건에 따라 세는 말이 달라져요.",
+"w":[
+[
+"시장",
+"market"
+],
+[
+"가게",
+"store"
+],
+[
+"값",
+"price"
+],
+[
+"싸다",
+"to be cheap"
+],
+[
+"비싸다",
+"to be expensive"
+],
+[
+"팔다",
+"to sell"
+],
+[
+"계산",
+"payment"
+],
+[
+"영수증",
+"receipt"
+],
+[
+"거스름돈",
+"change (money)"
+],
+[
+"현금",
+"cash"
+],
+[
+"카드",
+"card"
+],
+[
+"할인",
+"discount"
+],
+[
+"봉투",
+"bag (paper or plastic)"
+],
+[
+"고르다",
+"to choose"
+],
+[
+"바꾸다",
+"to exchange"
+],
+[
+"환불",
+"refund"
+],
+[
+"주인",
+"owner"
+],
+[
+"무게",
+"weight"
+],
+[
+"한 병",
+"one bottle"
+],
+[
+"한 봉지",
+"one packet"
+]
+],
+"s":[
+[
+"이 사과는 하나에 얼마예요",
+"How much is one of these apples"
+],
+[
+"조금만 깎아 주세요 사장님",
+"Please give me a little discount, sir"
+],
+[
+"카드로 계산해도 돼요",
+"Is it okay to pay by card"
+],
+[
+"영수증을 꼭 챙기세요",
+"Be sure to keep the receipt"
+],
+[
+"시장이 가게보다 더 싸요",
+"The market is cheaper than the store"
+],
+[
+"마음에 안 들면 바꿔 드려요",
+"We will exchange it if you do not like it"
+]
+],
+"r":[
+[
+"싸다",
+"비싸다"
+],
+[
+"사다",
+"팔다"
+]
+]
+},
+{
+"t":"식당에서",
+"d":"주문할 때는 음식 이름 뒤에 수를 말하고 '주세요'를 붙여요.",
+"w":[
+[
+"식당",
+"restaurant"
+],
+[
+"주문",
+"order"
+],
+[
+"메뉴",
+"menu"
+],
+[
+"맛있다",
+"to be delicious"
+],
+[
+"맵다",
+"to be spicy"
+],
+[
+"짜다",
+"to be salty"
+],
+[
+"달다",
+"to be sweet"
+],
+[
+"쓴맛",
+"bitter taste"
+],
+[
+"시다",
+"to be sour"
+],
+[
+"싱겁다",
+"to be bland"
+],
+[
+"배고프다",
+"to be hungry"
+],
+[
+"배부르다",
+"to be full"
+],
+[
+"반찬",
+"side dish"
+],
+[
+"숯불",
+"charcoal fire"
+],
+[
+"예약",
+"reservation"
+],
+[
+"자리",
+"seat"
+],
+[
+"포장",
+"takeout"
+],
+[
+"배달",
+"delivery"
+],
+[
+"추천",
+"recommendation"
+],
+[
+"인분",
+"serving"
+]
+],
+"s":[
+[
+"비빔밥 두 그릇 주세요",
+"Two bowls of bibimbap, please"
+],
+[
+"이 음식은 안 매워요",
+"This food is not spicy"
+],
+[
+"창가 자리로 예약했어요",
+"I reserved a window seat"
+],
+[
+"배불러서 더 못 먹겠어요",
+"I am too full to eat more"
+],
+[
+"여기서는 무슨 음식을 추천하세요",
+"What food do you recommend here"
+],
+[
+"남은 음식은 포장해 주세요",
+"Please pack the leftover food"
+]
+],
+"r":[
+[
+"짜다",
+"싱겁다"
+],
+[
+"배고프다",
+"배부르다"
+]
+]
+},
+{
+"t":"취미",
+"d":"취미를 말할 때는 '~는 것을 좋아해요'라고 해요.",
+"w":[
+[
+"취미",
+"hobby"
+],
+[
+"노래",
+"song"
+],
+[
+"춤",
+"dance"
+],
+[
+"그림",
+"picture"
+],
+[
+"영화",
+"movie"
+],
+[
+"독서",
+"reading"
+],
+[
+"등산",
+"hiking"
+],
+[
+"낚시",
+"fishing"
+],
+[
+"게임",
+"game"
+],
+[
+"악기",
+"musical instrument"
+],
+[
+"피아노",
+"piano"
+],
+[
+"기타",
+"guitar"
+],
+[
+"사진기",
+"camera"
+],
+[
+"만들다",
+"to make"
+],
+[
+"그리다",
+"to draw"
+],
+[
+"부르다",
+"to sing"
+],
+[
+"추다",
+"to dance"
+],
+[
+"모으다",
+"to collect"
+],
+[
+"즐기다",
+"to enjoy"
+],
+[
+"재미있다",
+"to be fun"
+]
+],
+"s":[
+[
+"제 취미는 그림 그리기예요",
+"My hobby is drawing pictures"
+],
+[
+"주말마다 산에 올라가요",
+"I climb a mountain every weekend"
+],
+[
+"그 영화는 정말 재미있었어요",
+"That movie was really fun"
+],
+[
+"저는 노래 부르는 것을 좋아해요",
+"I like singing songs"
+],
+[
+"피아노를 배운 지 삼 년 됐어요",
+"It has been three years since I started piano"
+],
+[
+"오래된 동전을 모으고 있어요",
+"I am collecting old coins"
+]
+],
+"r":[]
+},
+{
+"t":"운동",
+"d":"공으로 하는 운동은 대개 '해요', 스키나 자전거는 '타요'라고 해요.",
+"w":[
+[
+"운동",
+"exercise"
+],
+[
+"축구",
+"soccer"
+],
+[
+"야구",
+"baseball"
+],
+[
+"농구",
+"basketball"
+],
+[
+"수영",
+"swimming"
+],
+[
+"달리기",
+"running"
+],
+[
+"배드민턴",
+"badminton"
+],
+[
+"태권도",
+"taekwondo"
+],
+[
+"선수",
+"player"
+],
+[
+"경기",
+"match"
+],
+[
+"이기다",
+"to win"
+],
+[
+"지다",
+"to lose"
+],
+[
+"던지다",
+"to throw"
+],
+[
+"잡다",
+"to catch"
+],
+[
+"차다",
+"to kick"
+],
+[
+"뛰다",
+"to jump"
+],
+[
+"연습",
+"practice"
+],
+[
+"응원",
+"cheering"
+],
+[
+"점수",
+"score"
+],
+[
+"심판",
+"referee"
+]
+],
+"s":[
+[
+"우리 팀이 두 점 차로 이겼어요",
+"Our team won by two points"
+],
+[
+"매일 아침 삼십 분씩 달려요",
+"I run thirty minutes every morning"
+],
+[
+"공을 멀리 던져 보세요",
+"Try throwing the ball far"
+],
+[
+"올해는 수영을 배우고 싶어요",
+"This year I want to learn swimming"
+],
+[
+"관중이 큰 소리로 응원했어요",
+"The crowd cheered loudly"
+],
+[
+"연습하면 점점 나아질 거예요",
+"You will gradually improve with practice"
+]
+],
+"r":[
+[
+"이기다",
+"지다"
+],
+[
+"던지다",
+"잡다"
+]
+]
+},
+{
+"t":"전화와 메시지",
+"d":"전화를 받을 때는 '여보세요'라고 해요. 얼굴을 보고는 쓰지 않아요.",
+"w":[
+[
+"여보세요",
+"hello (on the phone)"
+],
+[
+"통화",
+"phone call"
+],
+[
+"문자",
+"text message"
+],
+[
+"걸다",
+"to make (a call)"
+],
+[
+"받다",
+"to receive"
+],
+[
+"끊다",
+"to hang up"
+],
+[
+"보내다",
+"to send"
+],
+[
+"답장",
+"reply"
+],
+[
+"소식",
+"news"
+],
+[
+"알리다",
+"to inform"
+],
+[
+"잘못",
+"mistake"
+],
+[
+"충전",
+"charging"
+],
+[
+"배터리",
+"battery"
+],
+[
+"화면",
+"screen"
+],
+[
+"비밀번호",
+"password"
+],
+[
+"연락",
+"contact"
+],
+[
+"급하다",
+"to be urgent"
+],
+[
+"바쁘다",
+"to be busy"
+],
+[
+"한가하다",
+"to be free"
+],
+[
+"목소리",
+"voice"
+]
+],
+"s":[
+[
+"여보세요 지영 씨 계세요",
+"Hello, is Jiyoung there"
+],
+[
+"지금 바빠서 나중에 전화할게요",
+"I am busy now, so I will call later"
+],
+[
+"문자를 보냈는데 답장이 없어요",
+"I sent a text, but there is no reply"
+],
+[
+"지금 배터리가 거의 없어요",
+"My battery is almost dead now"
+],
+[
+"도착하면 바로 연락 주세요",
+"Please contact me as soon as you arrive"
+],
+[
+"목소리가 잘 안 들려요",
+"I cannot hear your voice well"
+]
+],
+"r":[
+[
+"보내다",
+"받다"
+],
+[
+"바쁘다",
+"한가하다"
+]
+]
+},
+{
+"t":"약속",
+"d":"함께하자고 할 때는 '~ㄹ까요?'나 '같이 ~아요'를 써요.",
+"w":[
+[
+"약속",
+"appointment"
+],
+[
+"장소",
+"place"
+],
+[
+"같이",
+"together"
+],
+[
+"혼자",
+"alone"
+],
+[
+"정하다",
+"to decide"
+],
+[
+"지키다",
+"to keep"
+],
+[
+"어기다",
+"to break (a promise)"
+],
+[
+"미루다",
+"to postpone"
+],
+[
+"취소",
+"cancellation"
+],
+[
+"기다리다",
+"to wait"
+],
+[
+"늦다",
+"to be late"
+],
+[
+"초대",
+"invitation"
+],
+[
+"모임",
+"gathering"
+],
+[
+"참석",
+"attendance"
+],
+[
+"괜찮다",
+"to be okay"
+],
+[
+"시간표",
+"timetable"
+],
+[
+"계획",
+"plan"
+],
+[
+"준비",
+"preparation"
+],
+[
+"언제",
+"when"
+],
+[
+"어디",
+"where"
+]
+],
+"s":[
+[
+"내일 같이 점심 먹을까요",
+"Shall we have lunch together tomorrow"
+],
+[
+"약속 시간을 꼭 지켜 주세요",
+"Please be sure to be on time"
+],
+[
+"갑자기 일이 생겨서 미뤘어요",
+"Something came up suddenly, so I postponed it"
+],
+[
+"우리 어디에서 만나면 좋을까요",
+"Where would be a good place for us to meet"
+],
+[
+"친구를 생일 모임에 초대했어요",
+"I invited a friend to my birthday gathering"
+],
+[
+"혼자 삼십 분이나 기다렸어요",
+"I waited alone for as long as thirty minutes"
+]
+],
+"r":[
+[
+"같이",
+"혼자"
+],
+[
+"지키다",
+"어기다"
+]
+]
+},
+{
+"t":"감정",
+"d":"자기 마음은 '기뻐요', 다른 사람의 마음은 '기뻐해요'라고 말해요.",
+"w":[
+[
+"기쁘다",
+"to be glad"
+],
+[
+"슬프다",
+"to be sad"
+],
+[
+"화나다",
+"to get angry"
+],
+[
+"무섭다",
+"to be scary"
+],
+[
+"외롭다",
+"to be lonely"
+],
+[
+"행복하다",
+"to be happy"
+],
+[
+"심심하다",
+"to be bored"
+],
+[
+"부끄럽다",
+"to be shy"
+],
+[
+"놀라다",
+"to be surprised"
+],
+[
+"걱정",
+"worry"
+],
+[
+"웃다",
+"to laugh"
+],
+[
+"울다",
+"to cry"
+],
+[
+"좋아하다",
+"to like"
+],
+[
+"싫어하다",
+"to dislike"
+],
+[
+"사랑",
+"love"
+],
+[
+"기분",
+"mood"
+],
+[
+"답답하다",
+"to feel frustrated"
+],
+[
+"편하다",
+"to be comfortable"
+],
+[
+"그립다",
+"to miss"
+],
+[
+"부럽다",
+"to be envious"
+]
+],
+"s":[
+[
+"오늘은 기분이 정말 좋아요",
+"I am in a really good mood today"
+],
+[
+"혼자 있으면 조금 외로워요",
+"I feel a bit lonely when I am alone"
+],
+[
+"걱정하지 마세요 다 잘될 거예요",
+"Do not worry, everything will be fine"
+],
+[
+"큰 소리에 깜짝 놀랐어요",
+"I was startled by the loud noise"
+],
+[
+"아이가 엄마를 보고 웃었어요",
+"The child saw mom and smiled"
+],
+[
+"고향 친구들이 너무 그리워요",
+"I miss my hometown friends so much"
+]
+],
+"r":[
+[
+"기쁘다",
+"슬프다"
+],
+[
+"웃다",
+"울다"
+],
+[
+"좋아하다",
+"싫어하다"
+]
+]
+},
+{
+"t":"병원",
+"d":"약은 '먹어요', 주사는 '맞아요'라고 해요.",
+"w":[
+[
+"병원",
+"hospital"
+],
+[
+"약",
+"medicine"
+],
+[
+"약국",
+"pharmacy"
+],
+[
+"감기",
+"cold (illness)"
+],
+[
+"열",
+"fever"
+],
+[
+"기침",
+"cough"
+],
+[
+"주사",
+"injection"
+],
+[
+"아프다",
+"to be sick"
+],
+[
+"다치다",
+"to get hurt"
+],
+[
+"낫다",
+"to get better"
+],
+[
+"간호사",
+"nurse"
+],
+[
+"환자",
+"patient"
+],
+[
+"검사",
+"checkup"
+],
+[
+"상처",
+"wound"
+],
+[
+"피",
+"blood"
+],
+[
+"푹",
+"soundly"
+],
+[
+"증상",
+"symptom"
+],
+[
+"어지럽다",
+"to be dizzy"
+],
+[
+"토하다",
+"to vomit"
+],
+[
+"치과",
+"dental clinic"
+]
+],
+"s":[
+[
+"어제부터 열이 나고 기침해요",
+"I have had a fever and cough since yesterday"
+],
+[
+"하루에 세 번 약을 드세요",
+"Take the medicine three times a day"
+],
+[
+"감기는 푹 쉬면 나아요",
+"A cold gets better if you rest well"
+],
+[
+"언제부터 배가 아팠어요",
+"Since when has your stomach hurt"
+],
+[
+"다친 곳에 약을 발랐어요",
+"I put ointment on the wound"
+],
+[
+"내일 치과에 가야 해요",
+"I have to go to the dentist tomorrow"
+]
+],
+"r":[]
+},
+{
+"t":"집안일",
+"d":"'~아야 해요'는 꼭 해야 하는 일을 말할 때 써요.",
+"w":[
+[
+"청소",
+"cleaning"
+],
+[
+"빨래",
+"laundry"
+],
+[
+"설거지",
+"dishwashing"
+],
+[
+"쓰레기",
+"trash"
+],
+[
+"버리다",
+"to throw away"
+],
+[
+"닦다",
+"to wipe"
+],
+[
+"쓸다",
+"to sweep"
+],
+[
+"널다",
+"to hang out"
+],
+[
+"개다",
+"to fold"
+],
+[
+"정리",
+"tidying"
+],
+[
+"먼지",
+"dust"
+],
+[
+"걸레",
+"mop cloth"
+],
+[
+"세탁기",
+"washing machine"
+],
+[
+"청소기",
+"vacuum cleaner"
+],
+[
+"켜다",
+"to turn on"
+],
+[
+"끄다",
+"to turn off"
+],
+[
+"깨끗하다",
+"to be clean"
+],
+[
+"더럽다",
+"to be dirty"
+],
+[
+"고치다",
+"to fix"
+],
+[
+"돕다",
+"to help"
+]
+],
+"s":[
+[
+"방이 더러워서 청소를 했어요",
+"The room was dirty, so I cleaned it"
+],
+[
+"나갈 때 불을 꺼 주세요",
+"Please turn off the light when you leave"
+],
+[
+"오늘은 제가 설거지할게요",
+"I will do the dishes today"
+],
+[
+"빨래를 널고 창문을 열었어요",
+"I hung out the laundry and opened the window"
+],
+[
+"쓰레기를 따로 버려야 해요",
+"You have to sort the trash"
+],
+[
+"고장 난 의자를 아빠가 고쳤어요",
+"Dad fixed the broken chair"
+]
+],
+"r":[
+[
+"켜다",
+"끄다"
+],
+[
+"깨끗하다",
+"더럽다"
+]
+]
+}
+]
+},
+{
+"t":"세상과 어울리기",
+"d":"생활을 넓히는 말",
+"u":[
+{
+"t":"여행",
+"d":"'~아 본 적이 있어요'는 겪어 본 일을 말할 때 써요.",
+"w":[
+[
+"여행",
+"travel"
+],
+[
+"여권",
+"passport"
+],
+[
+"숙소",
+"lodging"
+],
+[
+"짐",
+"luggage"
+],
+[
+"관광객",
+"tourist"
+],
+[
+"구경",
+"sightseeing"
+],
+[
+"바닷가",
+"seaside"
+],
+[
+"섬",
+"island"
+],
+[
+"유적지",
+"historic site"
+],
+[
+"기념품",
+"souvenir"
+],
+[
+"환전",
+"currency exchange"
+],
+[
+"국내",
+"within the country"
+],
+[
+"해외",
+"overseas"
+],
+[
+"떠나다",
+"to leave"
+],
+[
+"머무르다",
+"to stay"
+],
+[
+"돌아오다",
+"to return"
+],
+[
+"추억",
+"memory"
+],
+[
+"안내",
+"guidance"
+],
+[
+"풍경",
+"scenery"
+],
+[
+"설레다",
+"to flutter with excitement"
+]
+],
+"s":[
+[
+"제주도에 가 본 적이 있어요",
+"I have been to Jeju Island"
+],
+[
+"여행 짐은 가벼울수록 좋아요",
+"The lighter your luggage, the better"
+],
+[
+"바닷가 근처 숙소에 머물렀어요",
+"We stayed at lodging near the seaside"
+],
+[
+"첫 해외여행이라 마음이 설레요",
+"My heart flutters because it is my first trip abroad"
+],
+[
+"친구에게 줄 기념품을 샀어요",
+"I bought a souvenir to give my friend"
+],
+[
+"떠나기 전에 여권을 확인하세요",
+"Check your passport before you leave"
+]
+],
+"r":[
+[
+"국내",
+"해외"
+],
+[
+"떠나다",
+"돌아오다"
+]
+]
+},
+{
+"t":"직장",
+"d":"회사에서는 이름 뒤에 직함과 '님'을 붙여 불러요.",
+"w":[
+[
+"회사",
+"company"
+],
+[
+"직장",
+"workplace"
+],
+[
+"회의",
+"meeting"
+],
+[
+"동료",
+"coworker"
+],
+[
+"월급",
+"salary"
+],
+[
+"출근",
+"going to work"
+],
+[
+"퇴근",
+"leaving work"
+],
+[
+"면접",
+"job interview"
+],
+[
+"경력",
+"work experience"
+],
+[
+"신입",
+"newcomer"
+],
+[
+"부서",
+"department"
+],
+[
+"업무",
+"duties"
+],
+[
+"보고서",
+"report"
+],
+[
+"휴가",
+"time off"
+],
+[
+"승진",
+"promotion"
+],
+[
+"맡다",
+"to take charge of"
+],
+[
+"그만두다",
+"to quit"
+],
+[
+"바로",
+"right away"
+],
+[
+"서류",
+"documents"
+],
+[
+"성과",
+"results"
+]
+],
+"s":[
+[
+"회의 자료를 미리 준비했어요",
+"I prepared the meeting materials in advance"
+],
+[
+"오늘은 일이 많아 늦게 퇴근해요",
+"I have a lot of work, so I am leaving late today"
+],
+[
+"새로 온 동료가 아주 친절해요",
+"The new coworker is very kind"
+],
+[
+"이 업무는 제가 맡겠습니다",
+"I will take charge of this work"
+],
+[
+"다음 달에 휴가를 쓰려고 해요",
+"I plan to take time off next month"
+],
+[
+"면접에서 경력을 자세히 물었어요",
+"They asked about my experience in detail at the interview"
+]
+],
+"r":[
+[
+"출근",
+"퇴근"
+],
+[
+"신입",
+"경력"
+]
+]
+},
+{
+"t":"은행과 우체국",
+"d":"기관에서는 '~하려고 왔는데요'라고 말을 꺼내면 자연스러워요.",
+"w":[
+[
+"은행",
+"bank"
+],
+[
+"통장",
+"bankbook"
+],
+[
+"저금",
+"savings"
+],
+[
+"이자",
+"interest (money)"
+],
+[
+"송금",
+"money transfer"
+],
+[
+"우체국",
+"post office"
+],
+[
+"편지",
+"letter"
+],
+[
+"소포",
+"parcel"
+],
+[
+"우표",
+"stamp"
+],
+[
+"주소",
+"address"
+],
+[
+"창구",
+"service counter"
+],
+[
+"신분증",
+"ID card"
+],
+[
+"서명",
+"signature"
+],
+[
+"신청",
+"application"
+],
+[
+"등기",
+"registered mail"
+],
+[
+"맡기다",
+"to deposit"
+],
+[
+"빌리다",
+"to borrow"
+],
+[
+"갚다",
+"to pay back"
+],
+[
+"부치다",
+"to mail"
+],
+[
+"수수료",
+"fee"
+]
+],
+"s":[
+[
+"통장을 만들려고 왔는데요",
+"I came to open a bank account"
+],
+[
+"소포를 부치려면 어디로 가요",
+"Where do I go to mail a parcel"
+],
+[
+"신분증을 보여 주시겠어요",
+"Could you show me your ID"
+],
+[
+"빌린 돈은 다음 달에 갚을게요",
+"I will pay back the borrowed money next month"
+],
+[
+"주소를 잘못 써서 돌아왔어요",
+"It came back because the address was wrong"
+],
+[
+"송금 수수료가 생각보다 비싸요",
+"The transfer fee is higher than I thought"
+]
+],
+"r":[
+[
+"빌리다",
+"갚다"
+],
+[
+"맡기다",
+"찾다"
+]
+]
+},
+{
+"t":"이웃과 마을",
+"d":"부탁할 때 '혹시'나 '괜찮으시면'을 넣으면 말이 부드러워져요.",
+"w":[
+[
+"이웃",
+"neighbor"
+],
+[
+"마을",
+"village"
+],
+[
+"아파트",
+"apartment"
+],
+[
+"층",
+"floor (of a building)"
+],
+[
+"이사",
+"moving house"
+],
+[
+"소음",
+"noise"
+],
+[
+"공원",
+"park"
+],
+[
+"놀이터",
+"children's playground"
+],
+[
+"주민",
+"resident"
+],
+[
+"친절",
+"kindness"
+],
+[
+"나누다",
+"to share"
+],
+[
+"부탁",
+"favor"
+],
+[
+"양보",
+"giving way"
+],
+[
+"조용하다",
+"to be quiet"
+],
+[
+"시끄럽다",
+"to be noisy"
+],
+[
+"버릇",
+"habit"
+],
+[
+"예의",
+"manners"
+],
+[
+"도움",
+"help"
+],
+[
+"사이",
+"relationship"
+],
+[
+"함께",
+"side by side"
+]
+],
+"s":[
+[
+"위층 소음 때문에 잠을 못 자요",
+"I cannot sleep because of noise from upstairs"
+],
+[
+"이사 온 이웃에게 떡을 나눴어요",
+"We shared rice cakes with the new neighbor"
+],
+[
+"혹시 조금만 조용히 해 주시겠어요",
+"Could you possibly be a little quieter"
+],
+[
+"할머니께 자리를 양보했어요",
+"I gave up my seat to an elderly woman"
+],
+[
+"마을 주민들이 함께 청소했어요",
+"The village residents cleaned together"
+],
+[
+"작은 도움이 큰 힘이 됐어요",
+"A small help became a great strength"
+]
+],
+"r":[
+[
+"조용하다",
+"시끄럽다"
+],
+[
+"나누다",
+"차지하다"
+]
+]
+},
+{
+"t":"명절",
+"d":"설날에는 '새해 복 많이 받으세요'라고 인사해요.",
+"w":[
+[
+"명절",
+"traditional holiday"
+],
+[
+"설날",
+"Lunar New Year"
+],
+[
+"추석",
+"Korean harvest festival"
+],
+[
+"세배",
+"New Year's bow"
+],
+[
+"세뱃돈",
+"New Year's money"
+],
+[
+"떡국",
+"rice cake soup"
+],
+[
+"송편",
+"half-moon rice cake"
+],
+[
+"한복",
+"traditional Korean clothes"
+],
+[
+"차례",
+"ancestral rite"
+],
+[
+"조상",
+"ancestor"
+],
+[
+"성묘",
+"visiting family graves"
+],
+[
+"고향",
+"hometown"
+],
+[
+"보름달",
+"full moon"
+],
+[
+"소원",
+"wish"
+],
+[
+"윷놀이",
+"yut game"
+],
+[
+"연날리기",
+"kite flying"
+],
+[
+"풍습",
+"custom"
+],
+[
+"친척",
+"relative"
+],
+[
+"덕담",
+"words of blessing"
+],
+[
+"모이다",
+"to gather"
+]
+],
+"s":[
+[
+"새해 복 많이 받으세요",
+"Happy New Year"
+],
+[
+"설날에는 떡국을 끓여 먹어요",
+"We cook and eat rice cake soup on New Year's Day"
+],
+[
+"추석에 온 가족이 고향에 모여요",
+"The whole family gathers in the hometown at Chuseok"
+],
+[
+"보름달을 보며 소원을 빌었어요",
+"I made a wish while looking at the full moon"
+],
+[
+"아이들이 세배를 하고 세뱃돈을 받았어요",
+"The children bowed and received New Year's money"
+],
+[
+"한복을 입고 사진을 찍었어요",
+"We took photos wearing hanbok"
+]
+],
+"r":[
+[
+"모이다",
+"흩어지다"
+]
+]
+},
+{
+"t":"자연과 계절",
+"d":"'~아지다'를 붙이면 점점 바뀌는 모습을 나타내요.",
+"w":[
+[
+"자연",
+"nature"
+],
+[
+"계절",
+"season"
+],
+[
+"호수",
+"lake"
+],
+[
+"들판",
+"field"
+],
+[
+"언덕",
+"hill"
+],
+[
+"폭포",
+"waterfall"
+],
+[
+"바위",
+"rock"
+],
+[
+"모래",
+"sand"
+],
+[
+"파도",
+"wave"
+],
+[
+"단풍",
+"autumn leaves"
+],
+[
+"새싹",
+"sprout"
+],
+[
+"열매",
+"fruit (of a plant)"
+],
+[
+"뿌리",
+"root"
+],
+[
+"가지",
+"branch"
+],
+[
+"햇빛",
+"sunlight"
+],
+[
+"그늘",
+"shade"
+],
+[
+"소나기",
+"sudden shower"
+],
+[
+"가뭄",
+"drought"
+],
+[
+"홍수",
+"flood"
+],
+[
+"피다",
+"to bloom"
+]
+],
+"s":[
+[
+"봄이 되면 날씨가 따뜻해져요",
+"The weather gets warmer when spring comes"
+],
+[
+"산이 단풍으로 붉게 물들었어요",
+"The mountain turned red with autumn leaves"
+],
+[
+"갑자기 소나기가 쏟아졌어요",
+"A sudden shower poured down"
+],
+[
+"나무 그늘에서 잠시 쉬었어요",
+"We rested for a while in the shade of a tree"
+],
+[
+"파도 소리를 들으며 걸었어요",
+"I walked listening to the sound of the waves"
+],
+[
+"뿌리 깊은 나무는 흔들리지 않아요",
+"A tree with deep roots does not shake"
+]
+],
+"r":[
+[
+"햇빛",
+"그늘"
+],
+[
+"가뭄",
+"홍수"
+],
+[
+"피다",
+"지다"
+]
+]
+},
+{
+"t":"성격",
+"d":"성격은 '~한 편이에요'라고 하면 부드럽게 말할 수 있어요.",
+"w":[
+[
+"성격",
+"personality"
+],
+[
+"친절하다",
+"to be kind"
+],
+[
+"착하다",
+"to be good-hearted"
+],
+[
+"정직하다",
+"to be honest"
+],
+[
+"활발하다",
+"to be lively"
+],
+[
+"차분하다",
+"to be calm"
+],
+[
+"꼼꼼하다",
+"to be meticulous"
+],
+[
+"급한 성격",
+"hasty temper"
+],
+[
+"부지런하다",
+"to be diligent"
+],
+[
+"게으르다",
+"to be lazy"
+],
+[
+"용감하다",
+"to be brave"
+],
+[
+"겁이 많다",
+"to be timid"
+],
+[
+"솔직하다",
+"to be frank"
+],
+[
+"까다롭다",
+"to be picky"
+],
+[
+"너그럽다",
+"to be generous"
+],
+[
+"고집",
+"stubbornness"
+],
+[
+"장점",
+"strong point"
+],
+[
+"단점",
+"weak point"
+],
+[
+"유머",
+"humor"
+],
+[
+"닮다",
+"to resemble"
+]
+],
+"s":[
+[
+"저는 조금 조용한 편이에요",
+"I am on the quiet side"
+],
+[
+"동생은 활발하고 유머가 있어요",
+"My younger sibling is lively and has humor"
+],
+[
+"제 단점은 성격이 급한 거예요",
+"My weak point is my hasty temper"
+],
+[
+"언니는 일을 꼼꼼하게 해요",
+"My older sister works meticulously"
+],
+[
+"아이는 아빠의 고집을 닮았어요",
+"The child takes after dad's stubbornness"
+],
+[
+"솔직하게 말해 줘서 고마워요",
+"Thank you for telling me frankly"
+]
+],
+"r":[
+[
+"부지런하다",
+"게으르다"
+],
+[
+"장점",
+"단점"
+],
+[
+"용감하다",
+"겁이 많다"
+]
+]
+},
+{
+"t":"요리",
+"d":"요리 순서는 '먼저, 그다음에, 마지막으로'로 이어 말해요.",
+"w":[
+[
+"요리",
+"cooking"
+],
+[
+"재료",
+"ingredients"
+],
+[
+"양념",
+"seasoning"
+],
+[
+"마늘",
+"garlic"
+],
+[
+"양파",
+"onion"
+],
+[
+"간장",
+"soy sauce"
+],
+[
+"고추장",
+"red chili paste"
+],
+[
+"참기름",
+"sesame oil"
+],
+[
+"냄비",
+"pot"
+],
+[
+"칼",
+"knife"
+],
+[
+"도마",
+"cutting board"
+],
+[
+"썰다",
+"to slice"
+],
+[
+"볶다",
+"to stir-fry"
+],
+[
+"끓이다",
+"to boil"
+],
+[
+"굽다",
+"to grill"
+],
+[
+"찌다",
+"to steam"
+],
+[
+"섞다",
+"to mix"
+],
+[
+"식히다",
+"to cool down"
+],
+[
+"데우다",
+"to heat up"
+],
+[
+"익다",
+"to be cooked"
+]
+],
+"s":[
+[
+"먼저 양파를 얇게 썰어 주세요",
+"First, slice the onion thinly"
+],
+[
+"냄비에 물을 넣고 끓이세요",
+"Put water in the pot and boil it"
+],
+[
+"고기가 익으면 양념을 넣어요",
+"Add the seasoning when the meat is cooked"
+],
+[
+"마지막으로 참기름을 조금 뿌려요",
+"Lastly, sprinkle a little sesame oil"
+],
+[
+"식은 국을 다시 데웠어요",
+"I heated up the cold soup again"
+],
+[
+"밥과 채소를 골고루 섞으세요",
+"Mix the rice and vegetables evenly"
+]
+],
+"r":[
+[
+"식히다",
+"데우다"
+]
+]
+},
+{
+"t":"공부와 시험",
+"d":"'~기 위해서'는 목적을, '~느라고'는 못 한 까닭을 말해요.",
+"w":[
+[
+"복습",
+"review"
+],
+[
+"예습",
+"studying in advance"
+],
+[
+"집중",
+"concentration"
+],
+[
+"암기",
+"memorization"
+],
+[
+"이해",
+"understanding"
+],
+[
+"성적",
+"grades"
+],
+[
+"합격",
+"passing (an exam)"
+],
+[
+"불합격",
+"failing (an exam)"
+],
+[
+"문제",
+"problem"
+],
+[
+"정답",
+"correct answer"
+],
+[
+"오답",
+"wrong answer"
+],
+[
+"풀다",
+"to solve"
+],
+[
+"틀리다",
+"to be wrong"
+],
+[
+"맞히다",
+"to get right"
+],
+[
+"외우다",
+"to memorize"
+],
+[
+"강의",
+"lecture"
+],
+[
+"전공",
+"major"
+],
+[
+"장학금",
+"scholarship"
+],
+[
+"학기",
+"semester"
+],
+[
+"목표",
+"goal"
+]
+],
+"s":[
+[
+"합격하기 위해서 열심히 공부했어요",
+"I studied hard in order to pass"
+],
+[
+"틀린 문제를 다시 풀어 보세요",
+"Try solving the wrong problems again"
+],
+[
+"수업이 끝나면 바로 복습해요",
+"I review right after class ends"
+],
+[
+"시험공부를 하느라고 잠을 못 잤어요",
+"I could not sleep because I was studying for the exam"
+],
+[
+"단어를 외울 때 소리 내어 읽어요",
+"I read aloud when I memorize words"
+],
+[
+"목표를 세우면 집중이 잘돼요",
+"You concentrate well when you set a goal"
+]
+],
+"r":[
+[
+"복습",
+"예습"
+],
+[
+"합격",
+"불합격"
+],
+[
+"정답",
+"오답"
+],
+[
+"틀리다",
+"맞히다"
+]
+]
+},
+{
+"t":"인터넷",
+"d":"온라인에서도 만난 자리에서 하듯 예의를 지켜 말해요.",
+"w":[
+[
+"인터넷",
+"internet"
+],
+[
+"검색",
+"search"
+],
+[
+"누리집",
+"website"
+],
+[
+"댓글",
+"comment"
+],
+[
+"올리다",
+"to upload"
+],
+[
+"내려받다",
+"to download"
+],
+[
+"지우다",
+"to delete"
+],
+[
+"저장",
+"saving"
+],
+[
+"파일",
+"file"
+],
+[
+"화상 회의",
+"video meeting"
+],
+[
+"가입",
+"signing up"
+],
+[
+"탈퇴",
+"canceling membership"
+],
+[
+"개인 정보",
+"personal information"
+],
+[
+"보안",
+"security"
+],
+[
+"링크",
+"link"
+],
+[
+"공유",
+"sharing"
+],
+[
+"구독",
+"subscription"
+],
+[
+"알림",
+"notification"
+],
+[
+"가짜 뉴스",
+"fake news"
+],
+[
+"접속",
+"access"
+]
+],
+"s":[
+[
+"모르는 말은 바로 검색해 보세요",
+"Look up unknown words right away"
+],
+[
+"사진을 올리기 전에 허락을 받으세요",
+"Get permission before you upload a photo"
+],
+[
+"개인 정보는 함부로 알려 주지 마세요",
+"Do not carelessly give out personal information"
+],
+[
+"파일을 저장하지 않고 껐어요",
+"I turned it off without saving the file"
+],
+[
+"댓글을 쓸 때도 예의를 지켜요",
+"Keep your manners when writing comments too"
+],
+[
+"접속이 자꾸 끊겨서 답답해요",
+"It is frustrating that the connection keeps dropping"
+]
+],
+"r":[
+[
+"올리다",
+"내려받다"
+],
+[
+"가입",
+"탈퇴"
+],
+[
+"저장",
+"삭제"
+]
+]
+},
+{
+"t":"환경",
+"d":"'~지 않으면 안 돼요'는 꼭 해야 한다는 뜻이에요.",
+"w":[
+[
+"환경",
+"environment"
+],
+[
+"지구",
+"Earth"
+],
+[
+"오염",
+"pollution"
+],
+[
+"재활용",
+"recycling"
+],
+[
+"일회용품",
+"disposable products"
+],
+[
+"플라스틱",
+"plastic"
+],
+[
+"분리수거",
+"separate waste collection"
+],
+[
+"절약",
+"conservation"
+],
+[
+"낭비",
+"waste"
+],
+[
+"온난화",
+"global warming"
+],
+[
+"기후",
+"climate"
+],
+[
+"미세 먼지",
+"fine dust"
+],
+[
+"공기",
+"air"
+],
+[
+"에너지",
+"energy"
+],
+[
+"전기",
+"electricity"
+],
+[
+"보호",
+"protection"
+],
+[
+"파괴",
+"destruction"
+],
+[
+"멸종",
+"extinction"
+],
+[
+"줄이다",
+"to reduce"
+],
+[
+"늘리다",
+"to increase"
+]
+],
+"s":[
+[
+"일회용품 사용을 줄여야 해요",
+"We must reduce the use of disposables"
+],
+[
+"지구가 점점 더워지고 있어요",
+"The Earth is getting hotter and hotter"
+],
+[
+"플라스틱은 따로 모아 버려요",
+"Collect plastic separately and throw it away"
+],
+[
+"안 쓰는 전기는 꺼서 절약해요",
+"Turn off unused electricity to save it"
+],
+[
+"미세 먼지가 심해서 창문을 닫았어요",
+"The fine dust was bad, so I closed the window"
+],
+[
+"환경을 지키지 않으면 안 돼요",
+"We must protect the environment"
+]
+],
+"r":[
+[
+"절약",
+"낭비"
+],
+[
+"보호",
+"파괴"
+],
+[
+"줄이다",
+"늘리다"
+]
+]
+},
+{
+"t":"건강",
+"d":"충고할 때는 '~는 게 좋아요'라고 하면 부드러워요.",
+"w":[
+[
+"건강",
+"health"
+],
+[
+"영양",
+"nutrition"
+],
+[
+"비타민",
+"vitamin"
+],
+[
+"습관",
+"daily habit"
+],
+[
+"수면",
+"sleep"
+],
+[
+"체중",
+"body weight"
+],
+[
+"체력",
+"stamina"
+],
+[
+"근육",
+"muscle"
+],
+[
+"심장",
+"heart (organ)"
+],
+[
+"뼈",
+"bone"
+],
+[
+"혈압",
+"blood pressure"
+],
+[
+"면역",
+"immunity"
+],
+[
+"예방",
+"prevention"
+],
+[
+"치료",
+"treatment"
+],
+[
+"과식",
+"overeating"
+],
+[
+"금연",
+"quitting smoking"
+],
+[
+"피로",
+"fatigue"
+],
+[
+"회복",
+"recovery"
+],
+[
+"규칙적",
+"regular"
+],
+[
+"골고루",
+"evenly"
+]
+],
+"s":[
+[
+"음식을 골고루 먹는 게 좋아요",
+"It is good to eat a balanced diet"
+],
+[
+"규칙적인 운동은 심장에 좋아요",
+"Regular exercise is good for the heart"
+],
+[
+"피로가 쌓이면 푹 쉬어야 해요",
+"You must rest well when fatigue builds up"
+],
+[
+"치료보다 예방이 더 중요해요",
+"Prevention is more important than treatment"
+],
+[
+"자기 전에 과식하지 마세요",
+"Do not overeat before bed"
+],
+[
+"나쁜 습관을 고치기가 어려워요",
+"It is hard to fix a bad habit"
+]
+],
+"r":[
+[
+"예방",
+"치료"
+],
+[
+"피로",
+"회복"
+]
+]
+},
+{
+"t":"의견 말하기",
+"d":"'제 생각에는'으로 시작하면 부드럽게 의견을 낼 수 있어요.",
+"w":[
+[
+"의견",
+"opinion"
+],
+[
+"생각",
+"thought"
+],
+[
+"찬성",
+"agreement"
+],
+[
+"반대",
+"opposition"
+],
+[
+"이유",
+"reason"
+],
+[
+"까닭",
+"grounds"
+],
+[
+"예",
+"example"
+],
+[
+"결론",
+"conclusion"
+],
+[
+"주장",
+"claim"
+],
+[
+"근거",
+"evidence"
+],
+[
+"비교",
+"comparison"
+],
+[
+"차이",
+"difference"
+],
+[
+"공통점",
+"common point"
+],
+[
+"설명",
+"explanation"
+],
+[
+"설득",
+"persuasion"
+],
+[
+"물론",
+"of course"
+],
+[
+"아마",
+"perhaps"
+],
+[
+"반드시",
+"certainly"
+],
+[
+"오히려",
+"on the contrary"
+],
+[
+"따라서",
+"therefore"
+]
+],
+"s":[
+[
+"제 생각에는 그 말이 맞아요",
+"In my opinion, that is right"
+],
+[
+"저는 그 의견에 반대합니다",
+"I oppose that opinion"
+],
+[
+"이유를 두 가지로 설명할게요",
+"I will explain with two reasons"
+],
+[
+"근거가 있어야 설득할 수 있어요",
+"You need evidence to persuade"
+],
+[
+"물론 다른 생각도 있을 수 있어요",
+"Of course, there can be other views"
+],
+[
+"서둘렀더니 오히려 더 늦었어요",
+"I hurried, but on the contrary I was even later"
+]
+],
+"r":[
+[
+"찬성",
+"반대"
+],
+[
+"차이",
+"공통점"
+]
+]
+},
+{
+"t":"높임말",
+"d":"높일 사람의 행동에는 '시'를 넣고, 주는 사람이 나라면 '드리다'를 써요.",
+"w":[
+[
+"진지",
+"meal (honorific)"
+],
+[
+"말씀",
+"words (honorific)"
+],
+[
+"연세",
+"age (honorific)"
+],
+[
+"성함",
+"name (honorific)"
+],
+[
+"댁",
+"home (honorific)"
+],
+[
+"생신",
+"birthday (honorific)"
+],
+[
+"분",
+"person (honorific)"
+],
+[
+"드리다",
+"to give (humble)"
+],
+[
+"뵙다",
+"to see (humble)"
+],
+[
+"여쭙다",
+"to ask (humble)"
+],
+[
+"모시다",
+"to accompany (humble)"
+],
+[
+"계시다",
+"to be present (honorific)"
+],
+[
+"주무시다",
+"to sleep (honorific)"
+],
+[
+"드시다",
+"to eat (honorific)"
+],
+[
+"편찮으시다",
+"to be ill (honorific)"
+],
+[
+"돌아가시다",
+"to pass away (honorific)"
+],
+[
+"존댓말",
+"polite speech"
+],
+[
+"반말",
+"casual speech"
+],
+[
+"윗사람",
+"one's senior"
+],
+[
+"아랫사람",
+"one's junior"
+]
+],
+"s":[
+[
+"할아버지께서 방에서 주무세요",
+"Grandfather is sleeping in the room"
+],
+[
+"선생님께 여쭤 볼 것이 있어요",
+"I have something to ask the teacher"
+],
+[
+"할머니께 생신 선물을 드렸어요",
+"I gave Grandmother a birthday gift"
+],
+[
+"성함이 어떻게 되세요",
+"May I have your name"
+],
+[
+"부모님을 모시고 식당에 갔어요",
+"I took my parents to a restaurant"
+],
+[
+"내일 회사에서 뵙겠습니다",
+"I will see you at the office tomorrow"
+]
+],
+"r":[
+[
+"존댓말",
+"반말"
+],
+[
+"윗사람",
+"아랫사람"
+]
+]
+},
+{
+"t":"이어 주는 말",
+"d":"앞뒤가 반대면 '하지만', 까닭이면 '그래서', 덧붙이면 '게다가'를 써요.",
+"w":[
+[
+"그리고",
+"and"
+],
+[
+"그러나",
+"however"
+],
+[
+"하지만",
+"but"
+],
+[
+"그래서",
+"so"
+],
+[
+"그러면",
+"then"
+],
+[
+"그런데",
+"by the way"
+],
+[
+"게다가",
+"besides"
+],
+[
+"또는",
+"or"
+],
+[
+"예를 들어",
+"for example"
+],
+[
+"왜냐하면",
+"because"
+],
+[
+"그러므로",
+"for that reason"
+],
+[
+"드디어",
+"finally"
+],
+[
+"결국",
+"in the end"
+],
+[
+"갑자기",
+"suddenly"
+],
+[
+"만약",
+"if"
+],
+[
+"비록",
+"although"
+],
+[
+"혹시",
+"by any chance"
+],
+[
+"특히",
+"especially"
+],
+[
+"대신",
+"instead"
+],
+[
+"덕분에",
+"thanks to"
+]
+],
+"s":[
+[
+"피곤했지만 숙제를 끝냈어요",
+"I was tired but finished my homework"
+],
+[
+"비가 와서 소풍을 못 갔어요",
+"We could not go on a picnic because it rained"
+],
+[
+"만약 시간이 있으면 같이 가요",
+"If you have time, let's go together"
+],
+[
+"비록 졌지만 최선을 다했어요",
+"Although we lost, we did our best"
+],
+[
+"친구 덕분에 문제를 풀었어요",
+"Thanks to my friend, I solved the problem"
+],
+[
+"커피 대신 물을 마시기로 했어요",
+"I decided to drink water instead of coffee"
+]
+],
+"r":[
+[
+"그리고",
+"그러나"
+]
+]
+}
+]
+},
+{
+"t":"깊이 읽고 말하기",
+"d":"사회와 생각을 나타내는 한자어",
+"u":[
+{
+"t":"사회",
+"d":"신문과 교과서에 나오는 말은 한자어가 많아요. '사회(社會)'는 모이고 모인다는 뜻이에요.",
+"w":[
+[
+"사회",
+"society"
+],
+[
+"인구",
+"population"
+],
+[
+"세대",
+"generation"
+],
+[
+"시민",
+"citizen"
+],
+[
+"공동체",
+"community"
+],
+[
+"복지",
+"welfare"
+],
+[
+"봉사",
+"volunteer work"
+],
+[
+"기부",
+"donation"
+],
+[
+"갈등",
+"conflict"
+],
+[
+"화합",
+"harmony"
+],
+[
+"차별",
+"discrimination"
+],
+[
+"평등",
+"equality"
+],
+[
+"다수",
+"majority"
+],
+[
+"소수",
+"minority"
+],
+[
+"도시",
+"city"
+],
+[
+"농촌",
+"farming village"
+],
+[
+"저출생",
+"low birth rate"
+],
+[
+"고령화",
+"population aging"
+],
+[
+"다양성",
+"diversity"
+],
+[
+"배려",
+"consideration"
+]
+],
+"s":[
+[
+"소수의 의견도 존중해야 한다",
+"Minority opinions must also be respected"
+],
+[
+"고령화로 일할 사람이 줄고 있다",
+"Workers are decreasing due to population aging"
+],
+[
+"그는 매달 월급의 일부를 기부한다",
+"He donates part of his salary every month"
+],
+[
+"세대 사이의 갈등이 깊어졌다",
+"Conflict between generations has deepened"
+],
+[
+"농촌 인구가 도시로 빠져나갔다",
+"The rural population drained into the cities"
+],
+[
+"작은 배려가 공동체를 살린다",
+"Small acts of consideration keep a community alive"
+]
+],
+"r":[
+[
+"갈등",
+"화합"
+],
+[
+"차별",
+"평등"
+],
+[
+"다수",
+"소수"
+],
+[
+"도시",
+"농촌"
+]
+]
+},
+{
+"t":"경제",
+"d":"'오르다, 내리다'는 값과 온도, 점수에 두루 써요.",
+"w":[
+[
+"경제",
+"economy"
+],
+[
+"소비",
+"consumption"
+],
+[
+"생산",
+"production"
+],
+[
+"수입품",
+"imported goods"
+],
+[
+"수출",
+"export"
+],
+[
+"물가",
+"prices of goods"
+],
+[
+"투자",
+"investment"
+],
+[
+"이익",
+"profit"
+],
+[
+"손해",
+"loss"
+],
+[
+"세금",
+"tax"
+],
+[
+"예산",
+"budget"
+],
+[
+"시세",
+"market price"
+],
+[
+"경쟁",
+"competition"
+],
+[
+"수요",
+"demand"
+],
+[
+"공급",
+"supply"
+],
+[
+"빚",
+"debt"
+],
+[
+"부자",
+"rich person"
+],
+[
+"고용",
+"employment"
+],
+[
+"실업",
+"unemployment"
+],
+[
+"절약하다",
+"to economize"
+]
+],
+"s":[
+[
+"물가가 올라 소비가 줄었다",
+"Prices rose, so consumption fell"
+],
+[
+"수요가 늘면 값이 오르기 쉽다",
+"When demand grows, prices tend to rise"
+],
+[
+"예산 안에서 물건을 골랐다",
+"I chose items within the budget"
+],
+[
+"무리한 투자로 큰 손해를 보았다",
+"They took a big loss from reckless investment"
+],
+[
+"수출이 지난해보다 크게 늘었다",
+"Exports grew greatly compared with last year"
+],
+[
+"세금은 모두를 위해 쓰여야 한다",
+"Taxes should be used for everyone"
+]
+],
+"r":[
+[
+"소비",
+"생산"
+],
+[
+"이익",
+"손해"
+],
+[
+"수요",
+"공급"
+],
+[
+"고용",
+"실업"
+]
+]
+},
+{
+"t":"법과 권리",
+"d":"'~아야 한다'는 의무, '~아도 된다'는 허락, '~면 안 된다'는 금지예요.",
+"w":[
+[
+"법",
+"law"
+],
+[
+"권리",
+"right (entitlement)"
+],
+[
+"의무",
+"duty"
+],
+[
+"자유",
+"freedom"
+],
+[
+"책임",
+"responsibility"
+],
+[
+"재판",
+"trial"
+],
+[
+"증거",
+"proof"
+],
+[
+"범죄",
+"crime"
+],
+[
+"처벌",
+"punishment"
+],
+[
+"피해자",
+"victim"
+],
+[
+"가해자",
+"offender"
+],
+[
+"변호사",
+"lawyer"
+],
+[
+"판사",
+"judge"
+],
+[
+"무죄",
+"innocence"
+],
+[
+"유죄",
+"guilt"
+],
+[
+"계약",
+"contract"
+],
+[
+"위반",
+"violation"
+],
+[
+"허용",
+"allowance"
+],
+[
+"금지",
+"prohibition"
+],
+[
+"공정",
+"fairness"
+]
+],
+"s":[
+[
+"모든 사람은 법 앞에 평등하다",
+"All people are equal before the law"
+],
+[
+"자유에는 책임이 따른다",
+"Freedom comes with responsibility"
+],
+[
+"증거가 부족해 무죄가 되었다",
+"They were found innocent for lack of proof"
+],
+[
+"계약서를 꼼꼼히 읽고 서명했다",
+"I read the contract carefully and signed it"
+],
+[
+"이곳에서 담배를 피우면 안 된다",
+"You must not smoke here"
+],
+[
+"판사는 공정한 판결을 내렸다",
+"The judge gave a fair ruling"
+]
+],
+"r":[
+[
+"권리",
+"의무"
+],
+[
+"피해자",
+"가해자"
+],
+[
+"무죄",
+"유죄"
+],
+[
+"허용",
+"금지"
+]
+]
+},
+{
+"t":"과학",
+"d":"'~에 의해'는 무엇 때문에 그렇게 되는지를 나타내요.",
+"w":[
+[
+"실험",
+"experiment"
+],
+[
+"관찰",
+"observation"
+],
+[
+"가설",
+"hypothesis"
+],
+[
+"결과",
+"result"
+],
+[
+"원리",
+"principle"
+],
+[
+"발명",
+"invention"
+],
+[
+"발견",
+"discovery"
+],
+[
+"우주",
+"universe"
+],
+[
+"행성",
+"planet"
+],
+[
+"중력",
+"gravity"
+],
+[
+"세포",
+"cell"
+],
+[
+"유전자",
+"gene"
+],
+[
+"물질",
+"matter"
+],
+[
+"액체",
+"liquid"
+],
+[
+"고체",
+"solid"
+],
+[
+"기체",
+"gas"
+],
+[
+"온도",
+"degree of heat"
+],
+[
+"속도",
+"speed"
+],
+[
+"진화",
+"evolution"
+],
+[
+"증명",
+"proof by reasoning"
+]
+],
+"s":[
+[
+"실험으로 가설을 증명했다",
+"The hypothesis was proved by experiment"
+],
+[
+"물은 얼면 고체가 된다",
+"Water becomes a solid when it freezes"
+],
+[
+"달은 지구의 중력에 끌린다",
+"The Moon is pulled by Earth's gravity"
+],
+[
+"관찰한 내용을 표로 정리했다",
+"I organized my observations in a table"
+],
+[
+"새로운 행성이 발견되었다",
+"A new planet was discovered"
+],
+[
+"빛의 속도는 소리보다 빠르다",
+"The speed of light is faster than sound"
+]
+],
+"r":[
+[
+"액체",
+"고체"
+],
+[
+"발명",
+"발견"
+]
+]
+},
+{
+"t":"역사",
+"d":"때를 나타내는 '~기 전에, ~ㄴ 뒤에, ~는 동안'을 잘 살펴 읽어요.",
+"w":[
+[
+"역사",
+"history"
+],
+[
+"왕",
+"king"
+],
+[
+"백성",
+"common people"
+],
+[
+"전쟁",
+"war"
+],
+[
+"평화",
+"peace"
+],
+[
+"독립",
+"independence"
+],
+[
+"침략",
+"invasion"
+],
+[
+"저항",
+"resistance"
+],
+[
+"문화재",
+"cultural heritage"
+],
+[
+"유물",
+"relic"
+],
+[
+"궁궐",
+"palace"
+],
+[
+"시대",
+"era"
+],
+[
+"건국",
+"founding of a nation"
+],
+[
+"멸망",
+"downfall"
+],
+[
+"개혁",
+"reform"
+],
+[
+"전통",
+"tradition"
+],
+[
+"기록",
+"record"
+],
+[
+"후손",
+"descendant"
+],
+[
+"영웅",
+"hero"
+],
+[
+"혁명",
+"revolution"
+]
+],
+"s":[
+[
+"세종은 백성을 위해 한글을 만들었다",
+"Sejong created Hangul for the common people"
+],
+[
+"박물관에서 오래된 유물을 보았다",
+"I saw old relics at the museum"
+],
+[
+"사람들은 독립을 위해 싸웠다",
+"People fought for independence"
+],
+[
+"기록이 없으면 역사도 잊힌다",
+"Without records, history is forgotten too"
+],
+[
+"긴 전쟁이 끝나고 평화가 왔다",
+"The long war ended and peace came"
+],
+[
+"문화재는 후손에게 물려줄 재산이다",
+"Cultural heritage is an asset to pass on to descendants"
+]
+],
+"r":[
+[
+"전쟁",
+"평화"
+],
+[
+"침략",
+"저항"
+],
+[
+"건국",
+"멸망"
+],
+[
+"조상",
+"후손"
+]
+]
+},
+{
+"t":"문학",
+"d":"비유는 '~처럼, ~같이'로 드러나기도 하고 숨어 있기도 해요.",
+"w":[
+[
+"문학",
+"literature"
+],
+[
+"소설",
+"novel"
+],
+[
+"시",
+"poem"
+],
+[
+"수필",
+"essay"
+],
+[
+"희곡",
+"play script"
+],
+[
+"작가",
+"writer"
+],
+[
+"독자",
+"reader"
+],
+[
+"주인공",
+"main character"
+],
+[
+"줄거리",
+"plot"
+],
+[
+"배경",
+"setting"
+],
+[
+"주제",
+"theme"
+],
+[
+"비유",
+"figure of speech"
+],
+[
+"상징",
+"symbol"
+],
+[
+"반전",
+"plot twist"
+],
+[
+"운율",
+"rhythm (in verse)"
+],
+[
+"감상",
+"appreciation"
+],
+[
+"묘사",
+"description"
+],
+[
+"갈래",
+"genre"
+],
+[
+"제목",
+"title"
+],
+[
+"결말",
+"ending"
+]
+],
+"s":[
+[
+"이 소설의 주인공은 평범한 소년이다",
+"The main character of this novel is an ordinary boy"
+],
+[
+"비둘기는 평화의 상징이다",
+"The dove is a symbol of peace"
+],
+[
+"마지막 반전에 독자들이 놀랐다",
+"Readers were surprised by the final twist"
+],
+[
+"시인은 그리움을 달에 비유했다",
+"The poet compared longing to the moon"
+],
+[
+"작가는 풍경을 자세히 묘사했다",
+"The writer described the scenery in detail"
+],
+[
+"제목만 보고 주제를 짐작해 보자",
+"Let's guess the theme from the title alone"
+]
+],
+"r":[
+[
+"작가",
+"독자"
+],
+[
+"시작",
+"결말"
+]
+]
+},
+{
+"t":"예술",
+"d":"느낌을 말할 때는 '~는 듯하다, ~아 보이다'를 써 보세요.",
+"w":[
+[
+"예술",
+"arts"
+],
+[
+"전시회",
+"exhibition"
+],
+[
+"공연",
+"performance"
+],
+[
+"연주",
+"playing music"
+],
+[
+"무대",
+"stage"
+],
+[
+"관객",
+"audience"
+],
+[
+"조각",
+"sculpture"
+],
+[
+"건축",
+"architecture"
+],
+[
+"도자기",
+"pottery"
+],
+[
+"서예",
+"calligraphy"
+],
+[
+"판소리",
+"traditional narrative singing"
+],
+[
+"탈춤",
+"mask dance"
+],
+[
+"작곡",
+"composing"
+],
+[
+"화가",
+"painter"
+],
+[
+"명작",
+"masterpiece"
+],
+[
+"영감",
+"inspiration"
+],
+[
+"표현",
+"expression"
+],
+[
+"재능",
+"talent"
+],
+[
+"박수",
+"applause"
+],
+[
+"감동",
+"being deeply moved"
+]
+],
+"s":[
+[
+"공연이 끝나자 박수가 쏟아졌다",
+"Applause poured out when the performance ended"
+],
+[
+"화가는 바다에서 영감을 얻었다",
+"The painter got inspiration from the sea"
+],
+[
+"전시회에서 도자기를 감상했다",
+"I admired pottery at the exhibition"
+],
+[
+"판소리는 한 사람이 이야기를 노래한다",
+"In pansori one person sings a story"
+],
+[
+"그 조각은 살아 있는 듯하다",
+"The sculpture seems alive"
+],
+[
+"재능보다 꾸준한 연습이 중요하다",
+"Steady practice matters more than talent"
+]
+],
+"r":[
+[
+"관객",
+"배우"
+]
+]
+},
+{
+"t":"뉴스와 언론",
+"d":"기사에서 '~다고 밝혔다, ~다고 전했다'는 남의 말을 옮긴 거예요.",
+"w":[
+[
+"언론",
+"the press"
+],
+[
+"기사",
+"news article"
+],
+[
+"기자",
+"reporter"
+],
+[
+"신문",
+"newspaper"
+],
+[
+"방송",
+"broadcast"
+],
+[
+"보도",
+"news coverage"
+],
+[
+"취재",
+"gathering news"
+],
+[
+"사실",
+"fact"
+],
+[
+"소문",
+"rumor"
+],
+[
+"여론",
+"public opinion"
+],
+[
+"광고",
+"advertisement"
+],
+[
+"속보",
+"breaking news"
+],
+[
+"인용",
+"quotation"
+],
+[
+"출처",
+"source"
+],
+[
+"왜곡",
+"distortion"
+],
+[
+"편견",
+"prejudice"
+],
+[
+"객관적",
+"objective"
+],
+[
+"주관적",
+"subjective"
+],
+[
+"폭로",
+"exposure"
+],
+[
+"정정",
+"correction"
+]
+],
+"s":[
+[
+"기자가 사건 현장을 취재했다",
+"The reporter covered the scene of the incident"
+],
+[
+"출처가 없는 기사는 믿기 어렵다",
+"Articles without sources are hard to believe"
+],
+[
+"정부는 새 계획을 밝혔다",
+"The government announced a new plan"
+],
+[
+"사실과 의견을 구별해 읽어야 한다",
+"You must read distinguishing fact from opinion"
+],
+[
+"잘못된 보도를 곧바로 정정했다",
+"They corrected the false report immediately"
+],
+[
+"여론이 빠르게 나빠졌다",
+"Public opinion worsened quickly"
+]
+],
+"r":[
+[
+"사실",
+"소문"
+],
+[
+"객관적",
+"주관적"
+]
+]
+},
+{
+"t":"교육",
+"d":"'교육(敎育)'은 가르칠 교, 기를 육이에요. 가르치고 기른다는 뜻이지요.",
+"w":[
+[
+"교육",
+"education"
+],
+[
+"지식",
+"knowledge"
+],
+[
+"지혜",
+"wisdom"
+],
+[
+"재주",
+"knack"
+],
+[
+"적성",
+"aptitude"
+],
+[
+"진로",
+"career path"
+],
+[
+"평가",
+"evaluation"
+],
+[
+"칭찬",
+"praise"
+],
+[
+"꾸중",
+"scolding"
+],
+[
+"격려",
+"encouragement"
+],
+[
+"창의력",
+"creativity"
+],
+[
+"문해력",
+"literacy"
+],
+[
+"토론",
+"debate"
+],
+[
+"발표",
+"presentation"
+],
+[
+"협동",
+"cooperation"
+],
+[
+"스승",
+"teacher (respectful)"
+],
+[
+"제자",
+"pupil"
+],
+[
+"입학",
+"entering school"
+],
+[
+"기초",
+"foundation"
+],
+[
+"깨닫다",
+"to realize"
+]
+],
+"s":[
+[
+"칭찬 한마디가 아이를 바꾼다",
+"One word of praise changes a child"
+],
+[
+"기초가 튼튼해야 실력이 는다",
+"Skills grow when the foundation is solid"
+],
+[
+"스승은 제자의 질문을 반겼다",
+"The teacher welcomed the pupil's question"
+],
+[
+"적성에 맞는 진로를 찾고 있다",
+"I am looking for a career that fits my aptitude"
+],
+[
+"글을 읽고 나서 토론을 벌였다",
+"We held a debate after reading the text"
+],
+[
+"실패한 뒤에야 중요한 것을 깨달았다",
+"Only after failing did I realize what mattered"
+]
+],
+"r":[
+[
+"칭찬",
+"꾸중"
+],
+[
+"스승",
+"제자"
+],
+[
+"입학",
+"졸업"
+]
+]
+},
+{
+"t":"정치",
+"d":"'민주주의'는 백성 민, 주인 주를 써서 국민이 주인이라는 뜻이에요.",
+"w":[
+[
+"정치",
+"politics"
+],
+[
+"정부",
+"government"
+],
+[
+"국회",
+"National Assembly"
+],
+[
+"대통령",
+"president"
+],
+[
+"선거",
+"election"
+],
+[
+"투표",
+"voting"
+],
+[
+"후보",
+"candidate"
+],
+[
+"공약",
+"campaign pledge"
+],
+[
+"민주주의",
+"democracy"
+],
+[
+"독재",
+"dictatorship"
+],
+[
+"정책",
+"policy"
+],
+[
+"여당",
+"ruling party"
+],
+[
+"야당",
+"opposition party"
+],
+[
+"외교",
+"diplomacy"
+],
+[
+"국민",
+"the people (of a nation)"
+],
+[
+"헌법",
+"constitution"
+],
+[
+"시위",
+"demonstration"
+],
+[
+"협상",
+"negotiation"
+],
+[
+"합의",
+"mutual agreement"
+],
+[
+"임기",
+"term of office"
+]
+],
+"s":[
+[
+"국민은 투표로 대표를 뽑는다",
+"The people choose representatives by voting"
+],
+[
+"후보들은 저마다 공약을 내세웠다",
+"Each candidate put forward pledges"
+],
+[
+"두 나라는 오랜 협상 끝에 합의했다",
+"The two countries agreed after long negotiations"
+],
+[
+"대통령의 임기는 오 년이다",
+"The president's term is five years"
+],
+[
+"시민들이 평화로운 시위를 벌였다",
+"Citizens held a peaceful demonstration"
+],
+[
+"국회에서 새로운 법을 만들었다",
+"The National Assembly made a new law"
+]
+],
+"r":[
+[
+"민주주의",
+"독재"
+],
+[
+"여당",
+"야당"
+]
+]
+},
+{
+"t":"마음과 심리",
+"d":"비슷한 감정도 세기가 달라요. 짜증, 화, 분노의 차례로 세져요.",
+"w":[
+[
+"불안",
+"anxiety"
+],
+[
+"안심",
+"relief"
+],
+[
+"긴장",
+"tension"
+],
+[
+"여유",
+"composure"
+],
+[
+"자신감",
+"confidence"
+],
+[
+"열등감",
+"sense of inferiority"
+],
+[
+"분노",
+"rage"
+],
+[
+"짜증",
+"irritation"
+],
+[
+"질투",
+"jealousy"
+],
+[
+"후회",
+"regret"
+],
+[
+"만족",
+"satisfaction"
+],
+[
+"실망",
+"disappointment"
+],
+[
+"기대",
+"expectation"
+],
+[
+"용기",
+"courage"
+],
+[
+"공포",
+"terror"
+],
+[
+"외로움",
+"loneliness"
+],
+[
+"인내",
+"patience"
+],
+[
+"의지",
+"willpower"
+],
+[
+"위로",
+"comfort"
+],
+[
+"공감",
+"empathy"
+]
+],
+"s":[
+[
+"무사하다는 말에 안심했다",
+"I was relieved to hear they were safe"
+],
+[
+"기대가 크면 실망도 크다",
+"The greater the expectation, the greater the disappointment"
+],
+[
+"친구의 위로가 큰 힘이 되었다",
+"My friend's comfort gave me great strength"
+],
+[
+"그는 용기를 내어 사과했다",
+"He plucked up courage and apologized"
+],
+[
+"지나간 일을 후회해도 소용없다",
+"It is no use regretting the past"
+],
+[
+"발표를 앞두고 몹시 긴장했다",
+"I was very tense before the presentation"
+]
+],
+"r":[
+[
+"불안",
+"안심"
+],
+[
+"긴장",
+"여유"
+],
+[
+"자신감",
+"열등감"
+],
+[
+"만족",
+"실망"
+]
+]
+},
+{
+"t":"사람 사이",
+"d":"'~는 척하다'는 사실과 다르게 꾸미는 모습을 말해요.",
+"w":[
+[
+"관계",
+"relation"
+],
+[
+"신뢰",
+"trust"
+],
+[
+"의심",
+"doubt"
+],
+[
+"오해",
+"misunderstanding"
+],
+[
+"화해",
+"reconciliation"
+],
+[
+"다툼",
+"quarrel"
+],
+[
+"용서",
+"forgiveness"
+],
+[
+"복수",
+"revenge"
+],
+[
+"존중",
+"respect"
+],
+[
+"무시",
+"disregard"
+],
+[
+"거절",
+"refusal"
+],
+[
+"승낙",
+"consent"
+],
+[
+"충고",
+"advice"
+],
+[
+"비난",
+"blame"
+],
+[
+"칭찬하다",
+"to compliment"
+],
+[
+"배신",
+"betrayal"
+],
+[
+"우정",
+"friendship"
+],
+[
+"인연",
+"tie of fate"
+],
+[
+"거리감",
+"sense of distance"
+],
+[
+"첫인상",
+"first impression"
+]
+],
+"s":[
+[
+"사소한 오해가 다툼으로 번졌다",
+"A trivial misunderstanding grew into a quarrel"
+],
+[
+"먼저 사과하면 화해하기 쉽다",
+"It is easy to make up if you apologize first"
+],
+[
+"부탁을 정중하게 거절했다",
+"I politely refused the request"
+],
+[
+"신뢰는 쌓기 어렵고 잃기 쉽다",
+"Trust is hard to build and easy to lose"
+],
+[
+"그는 나를 보고도 모르는 척했다",
+"He saw me but pretended not to know me"
+],
+[
+"첫인상만으로 사람을 판단하지 말자",
+"Let's not judge people by first impressions alone"
+]
+],
+"r":[
+[
+"신뢰",
+"의심"
+],
+[
+"다툼",
+"화해"
+],
+[
+"존중",
+"무시"
+],
+[
+"거절",
+"승낙"
+],
+[
+"용서",
+"복수"
+]
+]
+},
+{
+"t":"변화 말하기",
+"d":"'증가하다'는 글에, '늘다'는 말에 더 어울려요.",
+"w":[
+[
+"변화",
+"change"
+],
+[
+"증가",
+"increase"
+],
+[
+"감소",
+"decrease"
+],
+[
+"확대",
+"expansion"
+],
+[
+"축소",
+"reduction"
+],
+[
+"상승",
+"rise"
+],
+[
+"하락",
+"fall"
+],
+[
+"발전",
+"development"
+],
+[
+"쇠퇴",
+"decline"
+],
+[
+"개선",
+"improvement"
+],
+[
+"악화",
+"worsening"
+],
+[
+"유지",
+"maintenance"
+],
+[
+"중단",
+"suspension"
+],
+[
+"급격히",
+"sharply"
+],
+[
+"점차",
+"gradually"
+],
+[
+"꾸준히",
+"steadily"
+],
+[
+"여전히",
+"still"
+],
+[
+"전환",
+"shift"
+],
+[
+"추세",
+"trend"
+],
+[
+"비율",
+"ratio"
+]
+],
+"s":[
+[
+"혼자 사는 사람이 꾸준히 증가했다",
+"People living alone have steadily increased"
+],
+[
+"환자의 상태가 점차 개선되었다",
+"The patient's condition gradually improved"
+],
+[
+"기온이 급격히 하락하고 있다",
+"The temperature is falling sharply"
+],
+[
+"공사가 비 때문에 중단되었다",
+"Construction was suspended because of rain"
+],
+[
+"두 나라의 관계가 악화되었다",
+"Relations between the two countries worsened"
+],
+[
+"전체 비율은 여전히 낮은 편이다",
+"The overall ratio is still rather low"
+]
+],
+"r":[
+[
+"증가",
+"감소"
+],
+[
+"확대",
+"축소"
+],
+[
+"상승",
+"하락"
+],
+[
+"개선",
+"악화"
+],
+[
+"발전",
+"쇠퇴"
+],
+[
+"급격히",
+"점차"
+]
+]
+},
+{
+"t":"원인과 결과",
+"d":"나쁜 결과에는 '~ 탓에', 좋은 결과에는 '~ 덕분에'를 써요.",
+"w":[
+[
+"원인",
+"cause"
+],
+[
+"영향",
+"influence"
+],
+[
+"계기",
+"turning point"
+],
+[
+"동기",
+"motive"
+],
+[
+"과정",
+"process"
+],
+[
+"배경지식",
+"background knowledge"
+],
+[
+"요인",
+"factor"
+],
+[
+"효과",
+"effect"
+],
+[
+"부작용",
+"side effect"
+],
+[
+"해결",
+"solution"
+],
+[
+"대책",
+"countermeasure"
+],
+[
+"초래하다",
+"to bring about"
+],
+[
+"비롯되다",
+"to originate"
+],
+[
+"미치다",
+"to exert"
+],
+[
+"탓",
+"fault"
+],
+[
+"때문",
+"on account of"
+],
+[
+"우연",
+"coincidence"
+],
+[
+"필연",
+"inevitability"
+],
+[
+"예측",
+"prediction"
+],
+[
+"조건",
+"condition"
+]
+],
+"s":[
+[
+"작은 실수가 큰 사고를 초래했다",
+"A small mistake brought about a big accident"
+],
+[
+"사고의 원인은 아직 밝혀지지 않았다",
+"The cause of the accident is not yet known"
+],
+[
+"그 책이 꿈을 찾는 계기가 되었다",
+"That book became the turning point in finding my dream"
+],
+[
+"날씨는 기분에 영향을 미친다",
+"Weather affects one's mood"
+],
+[
+"과속한 탓에 사고가 났다",
+"The accident happened because of speeding"
+],
+[
+"모든 약에는 부작용이 있을 수 있다",
+"Any medicine can have side effects"
+]
+],
+"r":[
+[
+"원인",
+"결과"
+],
+[
+"우연",
+"필연"
+],
+[
+"효과",
+"부작용"
+]
+]
+},
+{
+"t":"토론하기",
+"d":"반박할 때는 상대 말을 먼저 인정하고 '그러나'로 이으면 좋아요.",
+"w":[
+[
+"논쟁",
+"controversy"
+],
+[
+"논리",
+"logic"
+],
+[
+"모순",
+"contradiction"
+],
+[
+"반박",
+"rebuttal"
+],
+[
+"인정",
+"acknowledgment"
+],
+[
+"비판",
+"criticism"
+],
+[
+"옹호",
+"defending (a view)"
+],
+[
+"전제",
+"premise"
+],
+[
+"쟁점",
+"point at issue"
+],
+[
+"타협",
+"compromise"
+],
+[
+"핵심",
+"core"
+],
+[
+"관점",
+"perspective"
+],
+[
+"입장",
+"stance"
+],
+[
+"대안",
+"alternative"
+],
+[
+"요약",
+"summary"
+],
+[
+"일반화",
+"generalization"
+],
+[
+"오류",
+"error"
+],
+[
+"긍정",
+"affirmation"
+],
+[
+"부정",
+"negation"
+],
+[
+"절충",
+"middle ground"
+]
+],
+"s":[
+[
+"상대의 말을 인정하면서 반박했다",
+"I rebutted while acknowledging their point"
+],
+[
+"그 주장은 앞뒤가 모순된다",
+"That claim contradicts itself"
+],
+[
+"비판만 하지 말고 대안을 내놓자",
+"Let's offer alternatives, not just criticism"
+],
+[
+"핵심을 한 문장으로 요약하세요",
+"Summarize the core in one sentence"
+],
+[
+"관점이 다르면 결론도 달라진다",
+"Different perspectives lead to different conclusions"
+],
+[
+"한 가지 예로 일반화하는 것은 위험하다",
+"It is risky to generalize from a single example"
+]
+],
+"r":[
+[
+"긍정",
+"부정"
+],
+[
+"비판",
+"옹호"
+],
+[
+"인정",
+"반박"
+]
+]
+}
+]
+},
+{
+"t":"우리말의 깊은 맛",
+"d":"한자 성어, 속담, 관용구, 바른 표기",
+"u":[
+{
+"t":"한자 성어 ①",
+"d":"한자 성어는 대개 네 글자예요. 글자의 훈을 알면 뜻이 보여요.",
+"w":[
+[
+"고진감래",
+"고생 끝에 즐거움이 옴"
+],
+[
+"일석이조",
+"한 가지 일로 두 가지 이득을 얻음"
+],
+[
+"설상가상",
+"나쁜 일 위에 나쁜 일이 겹침"
+],
+[
+"금상첨화",
+"좋은 것 위에 좋은 것이 더해짐"
+],
+[
+"유비무환",
+"미리 준비하면 걱정이 없음"
+],
+[
+"과유불급",
+"지나침은 모자람과 같음"
+],
+[
+"다다익선",
+"많을수록 더 좋음"
+],
+[
+"역지사지",
+"처지를 바꾸어 생각함"
+],
+[
+"아전인수",
+"자기에게만 이롭게 생각함"
+],
+[
+"동문서답",
+"물음과 상관없는 엉뚱한 대답"
+],
+[
+"작심삼일",
+"결심이 사흘을 못 감"
+],
+[
+"용두사미",
+"시작은 거창하나 끝이 초라함"
+],
+[
+"타산지석",
+"남의 잘못에서 배움을 얻음"
+],
+[
+"대기만성",
+"큰 인물은 늦게 이루어짐"
+],
+[
+"온고지신",
+"옛것을 익혀 새것을 앎"
+],
+[
+"이심전심",
+"말없이 마음이 서로 통함"
+],
+[
+"우공이산",
+"끈질기게 노력하면 끝내 이룸"
+],
+[
+"새옹지마",
+"인생의 좋고 나쁨은 미리 알 수 없음"
+],
+[
+"십시일반",
+"여럿이 조금씩 보태 한 사람을 도움"
+],
+[
+"결초보은",
+"죽어서도 은혜를 잊지 않고 갚음"
+]
+],
+"s":[
+[
+"길을 잃었는데 설상가상으로 비까지 왔다",
+"나쁜 일이 겹쳤다는 문장"
+],
+[
+"역지사지로 생각하니 친구가 이해되었다",
+"처지를 바꾸어 보았다는 문장"
+],
+[
+"새해 계획이 또 작심삼일로 끝났다",
+"결심이 오래가지 못했다는 문장"
+],
+[
+"십시일반으로 모은 돈을 이웃에게 전했다",
+"여럿이 조금씩 보탰다는 문장"
+],
+[
+"이웃 도시의 사고를 타산지석으로 삼자",
+"남의 잘못에서 배우자는 문장"
+],
+[
+"유비무환이라고 우산을 미리 챙겼다",
+"미리 준비했다는 문장"
+]
+],
+"r":[
+[
+"설상가상",
+"금상첨화"
+],
+[
+"과유불급",
+"다다익선"
+],
+[
+"역지사지",
+"아전인수"
+]
+]
+},
+{
+"t":"한자 성어 ②",
+"d":"이야기에서 나온 성어는 유래를 함께 기억하면 잊지 않아요.",
+"w":[
+[
+"어부지리",
+"둘이 다투는 사이 남이 이익을 봄"
+],
+[
+"조삼모사",
+"눈앞의 차이로 남을 속임"
+],
+[
+"사면초가",
+"사방이 적으로 둘러싸인 외로운 처지"
+],
+[
+"와신상담",
+"뜻을 이루려고 괴로움을 참고 견딤"
+],
+[
+"청출어람",
+"제자가 스승보다 나아짐"
+],
+[
+"형설지공",
+"어려움 속에서도 부지런히 공부함"
+],
+[
+"삼고초려",
+"인재를 얻으려고 정성을 다함"
+],
+[
+"괄목상대",
+"남의 실력이 몰라보게 늚"
+],
+[
+"동고동락",
+"괴로움과 즐거움을 함께함"
+],
+[
+"자업자득",
+"자기가 저지른 일의 대가를 자기가 받음"
+],
+[
+"인과응보",
+"한 일에 따라 그 대가가 돌아옴"
+],
+[
+"적반하장",
+"잘못한 사람이 도리어 화를 냄"
+],
+[
+"감언이설",
+"남을 꾀는 달콤한 말"
+],
+[
+"우유부단",
+"망설이기만 하고 결단하지 못함"
+],
+[
+"오리무중",
+"일의 갈피를 전혀 잡을 수 없음"
+],
+[
+"일취월장",
+"날로 달로 발전함"
+],
+[
+"전화위복",
+"나쁜 일이 바뀌어 좋은 일이 됨"
+],
+[
+"침소봉대",
+"작은 일을 크게 부풀림"
+],
+[
+"표리부동",
+"겉과 속이 다름"
+],
+[
+"살신성인",
+"자기를 희생해 옳은 일을 이룸"
+]
+],
+"s":[
+[
+"형제가 다투는 사이 이웃이 어부지리를 얻었다",
+"엉뚱한 사람이 이익을 봤다는 문장"
+],
+[
+"잘못한 사람이 적반하장으로 큰소리쳤다",
+"잘못하고도 화를 냈다는 문장"
+],
+[
+"우리는 십 년을 동고동락한 사이다",
+"괴로움과 즐거움을 함께했다는 문장"
+],
+[
+"범인의 행방은 아직도 오리무중이다",
+"갈피를 잡을 수 없다는 문장"
+],
+[
+"우유부단한 성격 때문에 기회를 놓쳤다",
+"결단하지 못했다는 문장"
+],
+[
+"한 달 만에 실력이 일취월장했다",
+"빠르게 발전했다는 문장"
+]
+],
+"r":[]
+},
+{
+"t":"속담 ①",
+"d":"속담은 짧은 이야기로 교훈을 전해요. 글자 그대로가 아니라 속뜻을 읽으세요.",
+"w":[
+[
+"티끌 모아 태산",
+"작은 것도 모이면 커짐"
+],
+[
+"등잔 밑이 어둡다",
+"가까이 있는 것을 도리어 모름"
+],
+[
+"식은 죽 먹기",
+"아주 쉬운 일"
+],
+[
+"하늘의 별 따기",
+"이루기 몹시 어려운 일"
+],
+[
+"소 잃고 외양간 고친다",
+"일이 잘못된 뒤에야 손을 씀"
+],
+[
+"돌다리도 두들겨 보고 건너라",
+"잘 아는 일도 조심하라"
+],
+[
+"백지장도 맞들면 낫다",
+"쉬운 일도 함께하면 더 쉬움"
+],
+[
+"원숭이도 나무에서 떨어진다",
+"능숙한 사람도 실수할 때가 있음"
+],
+[
+"가는 날이 장날",
+"뜻하지 않은 일을 공교롭게 만남"
+],
+[
+"꿩 먹고 알 먹기",
+"한 번에 두 가지 이득을 봄"
+],
+[
+"우물 안 개구리",
+"세상 넓은 줄 모르는 사람"
+],
+[
+"그림의 떡",
+"마음에 들어도 가질 수 없는 것"
+],
+[
+"빈 수레가 요란하다",
+"실속 없는 사람이 더 떠듦"
+],
+[
+"세 살 버릇 여든까지 간다",
+"어릴 때 버릇은 고치기 어려움"
+],
+[
+"천 리 길도 한 걸음부터",
+"큰일도 작은 시작에서 비롯됨"
+],
+[
+"낮말은 새가 듣고 밤말은 쥐가 듣는다",
+"어디서든 말을 조심하라"
+],
+[
+"벼는 익을수록 고개를 숙인다",
+"훌륭할수록 겸손함"
+],
+[
+"공든 탑이 무너지랴",
+"정성을 다한 일은 헛되지 않음"
+],
+[
+"사공이 많으면 배가 산으로 간다",
+"나서는 사람이 많으면 일을 그르침"
+],
+[
+"고래 싸움에 새우 등 터진다",
+"강한 자들의 싸움에 약한 자가 해를 입음"
+]
+],
+"s":[
+[
+"표를 구하기가 하늘의 별 따기였다",
+"몹시 어려웠다는 문장"
+],
+[
+"등잔 밑이 어둡다더니 안경이 머리 위에 있었다",
+"가까운 것을 몰랐다는 문장"
+],
+[
+"이 정도 문제는 식은 죽 먹기다",
+"아주 쉽다는 문장"
+],
+[
+"티끌 모아 태산이라고 매일 백 원씩 모았다",
+"조금씩 모았다는 문장"
+],
+[
+"너무 비싸서 나에게는 그림의 떡이다",
+"가질 수 없다는 문장"
+],
+[
+"가는 날이 장날이라고 식당이 문을 닫았다",
+"공교로운 일을 만났다는 문장"
+]
+],
+"r":[
+[
+"식은 죽 먹기",
+"하늘의 별 따기"
+]
+]
+},
+{
+"t":"속담 ②",
+"d":"속담 뒤에 '~더니, ~라고, ~는 격이다'를 붙이면 문장에 잘 녹아들어요.",
+"w":[
+[
+"가는 말이 고와야 오는 말이 곱다",
+"내가 잘 대해야 남도 잘 대함"
+],
+[
+"발 없는 말이 천 리 간다",
+"말은 순식간에 멀리 퍼짐"
+],
+[
+"호랑이도 제 말 하면 온다",
+"이야기하던 사람이 마침 나타남"
+],
+[
+"말 한마디로 천 냥 빚을 갚는다",
+"말을 잘하면 어려운 일도 풀림"
+],
+[
+"아니 땐 굴뚝에 연기 날까",
+"원인이 없으면 결과도 없음"
+],
+[
+"콩 심은 데 콩 나고 팥 심은 데 팥 난다",
+"한 일에 맞는 결과가 나옴"
+],
+[
+"비 온 뒤에 땅이 굳어진다",
+"어려움을 겪은 뒤 더 단단해짐"
+],
+[
+"쥐구멍에도 볕 들 날 있다",
+"힘든 사람에게도 좋은 때가 옴"
+],
+[
+"믿는 도끼에 발등 찍힌다",
+"믿던 사람에게 배신당함"
+],
+[
+"닭 쫓던 개 지붕 쳐다본다",
+"애쓰던 일이 틀어져 어쩔 수 없게 됨"
+],
+[
+"수박 겉 핥기",
+"속은 모르고 겉만 건드림"
+],
+[
+"누워서 침 뱉기",
+"남을 해치려다 자기가 해를 입음"
+],
+[
+"달면 삼키고 쓰면 뱉는다",
+"이로울 때만 가까이함"
+],
+[
+"배보다 배꼽이 더 크다",
+"딸린 것이 본래 것보다 큼"
+],
+[
+"바늘 도둑이 소도둑 된다",
+"작은 나쁜 짓이 큰 죄로 커짐"
+],
+[
+"미운 아이 떡 하나 더 준다",
+"미울수록 더 잘해 줌"
+],
+[
+"구슬이 서 말이라도 꿰어야 보배",
+"좋은 것도 다듬어야 값어치가 있음"
+],
+[
+"개구리 올챙이 적 생각 못 한다",
+"잘된 뒤 어렵던 때를 잊음"
+],
+[
+"울며 겨자 먹기",
+"싫은 일을 억지로 함"
+],
+[
+"병 주고 약 준다",
+"해를 입히고 나서 돕는 척함"
+]
+],
+"s":[
+[
+"호랑이도 제 말 하면 온다더니 네가 왔구나",
+"이야기하던 사람이 나타났다는 문장"
+],
+[
+"수박 겉 핥기로 공부하면 금방 잊는다",
+"겉만 보면 안 된다는 문장"
+],
+[
+"비 온 뒤에 땅이 굳어진다고 사이가 더 좋아졌다",
+"다툰 뒤 단단해졌다는 문장"
+],
+[
+"수리비가 새 값보다 비싸니 배보다 배꼽이 더 크다",
+"딸린 돈이 더 든다는 문장"
+],
+[
+"울며 겨자 먹기로 비싼 표를 샀다",
+"억지로 했다는 문장"
+],
+[
+"믿는 도끼에 발등 찍힌다고 친구에게 속았다",
+"믿던 사람에게 당했다는 문장"
+]
+],
+"r":[]
+},
+{
+"t":"몸으로 말하는 관용구",
+"d":"관용구는 낱말 뜻을 더해도 속뜻이 나오지 않아요. 통째로 익히세요.",
+"w":[
+[
+"발이 넓다",
+"아는 사람이 많음"
+],
+[
+"손이 크다",
+"씀씀이가 넉넉함"
+],
+[
+"입이 무겁다",
+"비밀을 잘 지킴"
+],
+[
+"입이 가볍다",
+"비밀을 쉽게 말함"
+],
+[
+"눈이 높다",
+"웬만한 것에 만족하지 않음"
+],
+[
+"귀가 얇다",
+"남의 말에 쉽게 흔들림"
+],
+[
+"코가 납작해지다",
+"기가 크게 꺾임"
+],
+[
+"어깨가 무겁다",
+"책임이 커서 부담스러움"
+],
+[
+"발 벗고 나서다",
+"적극적으로 앞장섬"
+],
+[
+"손을 떼다",
+"하던 일을 그만둠"
+],
+[
+"손에 땀을 쥐다",
+"몹시 조마조마함"
+],
+[
+"눈코 뜰 새 없다",
+"정신없이 바쁨"
+],
+[
+"입을 모으다",
+"여럿이 같은 의견을 말함"
+],
+[
+"고개를 숙이다",
+"굴복하거나 겸손한 태도를 보임"
+],
+[
+"머리를 맞대다",
+"함께 모여 의논함"
+],
+[
+"발목을 잡다",
+"일을 못 하게 방해함"
+],
+[
+"배가 아프다",
+"남이 잘되어 샘이 남"
+],
+[
+"간이 크다",
+"겁이 없고 대담함"
+],
+[
+"목이 빠지게 기다리다",
+"몹시 애타게 기다림"
+],
+[
+"눈에 밟히다",
+"잊히지 않고 자꾸 떠오름"
+]
+],
+"s":[
+[
+"그는 귀가 얇아서 물건을 잘못 산다",
+"남의 말에 쉽게 흔들린다는 문장"
+],
+[
+"요즘은 눈코 뜰 새 없이 바쁘다",
+"정신없이 바쁘다는 문장"
+],
+[
+"모두 머리를 맞대고 방법을 찾았다",
+"함께 의논했다는 문장"
+],
+[
+"손에 땀을 쥐게 하는 경기였다",
+"조마조마했다는 문장"
+],
+[
+"마을 사람들이 발 벗고 나서서 도왔다",
+"적극적으로 도왔다는 문장"
+],
+[
+"비가 여행의 발목을 잡았다",
+"방해가 되었다는 문장"
+]
+],
+"r":[
+[
+"입이 무겁다",
+"입이 가볍다"
+]
+]
+},
+{
+"t":"마음과 말의 관용구",
+"d":"'마음'은 놓고, 먹고, 쓰고, 졸일 수 있는 재미있는 말이에요.",
+"w":[
+[
+"마음을 놓다",
+"걱정하지 않고 안심함"
+],
+[
+"마음을 먹다",
+"하기로 굳게 정함"
+],
+[
+"마음을 졸이다",
+"초조해하며 걱정함"
+],
+[
+"마음에 들다",
+"좋게 여겨짐"
+],
+[
+"마음이 통하다",
+"생각이 서로 맞음"
+],
+[
+"마음에 걸리다",
+"편하지 않고 걱정됨"
+],
+[
+"애를 먹다",
+"고생을 많이 함"
+],
+[
+"애를 태우다",
+"몹시 걱정하게 함"
+],
+[
+"기가 막히다",
+"어이없거나 아주 훌륭함"
+],
+[
+"기를 쓰다",
+"있는 힘을 다함"
+],
+[
+"열을 올리다",
+"어떤 일에 몹시 힘을 쏟음"
+],
+[
+"바람을 맞다",
+"약속한 사람이 오지 않음"
+],
+[
+"바람을 쐬다",
+"기분을 바꾸려고 밖에 나감"
+],
+[
+"시치미를 떼다",
+"알면서 모르는 체함"
+],
+[
+"찬물을 끼얹다",
+"좋은 분위기를 망침"
+],
+[
+"불을 보듯 뻔하다",
+"결과가 아주 분명함"
+],
+[
+"물 건너가다",
+"이미 끝나 손쓸 수 없음"
+],
+[
+"꼬리를 물다",
+"계속해서 이어짐"
+],
+[
+"뜬구름을 잡다",
+"막연하고 헛된 것을 좇음"
+],
+[
+"말을 돌리다",
+"바로 말하지 않고 다른 이야기를 함"
+]
+],
+"s":[
+[
+"동생이 과자를 먹고도 시치미를 뗐다",
+"모르는 체했다는 문장"
+],
+[
+"한 시간을 기다렸지만 바람을 맞았다",
+"상대가 오지 않았다는 문장"
+],
+[
+"머리가 아파서 잠깐 바람을 쐬었다",
+"밖에 나갔다는 문장"
+],
+[
+"그 말이 즐거운 자리에 찬물을 끼얹었다",
+"분위기를 망쳤다는 문장"
+],
+[
+"결과는 불을 보듯 뻔했다",
+"결과가 분명했다는 문장"
+],
+[
+"올해는 꼭 운동하기로 마음을 먹었다",
+"굳게 정했다는 문장"
+]
+],
+"r":[
+[
+"마음을 놓다",
+"마음을 졸이다"
+]
+]
+},
+{
+"t":"한자어 짝 맞추기",
+"d":"반대되는 한자를 알면 처음 보는 말도 짐작할 수 있어요.",
+"w":[
+[
+"개방",
+"문을 활짝 열어 드나들게 함"
+],
+[
+"폐쇄",
+"문을 닫아 막아 버림"
+],
+[
+"낙관",
+"앞날을 밝게 봄"
+],
+[
+"비관",
+"앞날을 어둡게 봄"
+],
+[
+"능동",
+"스스로 나서서 움직임"
+],
+[
+"수동",
+"남이 시켜야 움직임"
+],
+[
+"구체",
+"눈에 보이듯 뚜렷한 모습을 갖춤"
+],
+[
+"추상",
+"공통된 성질만 뽑아 생각함"
+],
+[
+"단순",
+"복잡하지 않고 간단함"
+],
+[
+"복잡",
+"여러 가지가 얽혀 있음"
+],
+[
+"진보",
+"더 나은 쪽으로 나아감"
+],
+[
+"퇴보",
+"전보다 뒤떨어짐"
+],
+[
+"겸손",
+"자기를 낮추는 태도"
+],
+[
+"교만",
+"잘난 체하며 남을 얕봄"
+],
+[
+"절대",
+"다른 것과 비교할 수 없음"
+],
+[
+"상대",
+"다른 것과 견주어 정해짐"
+],
+[
+"일시",
+"짧은 한때"
+],
+[
+"영구",
+"끝없이 이어짐"
+],
+[
+"우월",
+"남보다 뛰어남"
+],
+[
+"열등",
+"남보다 뒤떨어지는 등급"
+]
+],
+"s":[
+[
+"그는 언제나 결과를 낙관했다",
+"밝게 내다보았다는 문장"
+],
+[
+"수동적인 태도로는 배우기 어렵다",
+"스스로 나서야 한다는 문장"
+],
+[
+"공원이 시민에게 개방되었다",
+"드나들 수 있게 되었다는 문장"
+],
+[
+"단순한 문제가 복잡하게 얽혔다",
+"간단하던 일이 꼬였다는 문장"
+],
+[
+"성공할수록 겸손한 태도가 필요하다",
+"자기를 낮추어야 한다는 문장"
+],
+[
+"설명이 추상적이라 이해하기 어렵다",
+"뚜렷하지 않다는 문장"
+]
+],
+"r":[
+[
+"개방",
+"폐쇄"
+],
+[
+"낙관",
+"비관"
+],
+[
+"능동",
+"수동"
+],
+[
+"구체",
+"추상"
+],
+[
+"단순",
+"복잡"
+],
+[
+"진보",
+"퇴보"
+],
+[
+"겸손",
+"교만"
+],
+[
+"절대",
+"상대"
+],
+[
+"일시",
+"영구"
+],
+[
+"우월",
+"열등"
+]
+]
+},
+{
+"t":"헷갈리는 맞춤법",
+"d":"소리가 비슷한 말은 뜻을 넣어 문장으로 외우면 쉬워요.",
+"w":[
+[
+"낫다",
+"병이 없어지거나 더 좋음"
+],
+[
+"낳다",
+"아이나 알을 몸 밖으로 내놓음"
+],
+[
+"맞추다",
+"서로 대어 보거나 어긋나지 않게 함"
+],
+[
+"맞히다",
+"정답을 골라내거나 목표에 닿게 함"
+],
+[
+"가르치다",
+"지식을 알게 함"
+],
+[
+"가리키다",
+"손가락으로 방향을 보임"
+],
+[
+"잃어버리다",
+"가졌던 물건이 없어짐"
+],
+[
+"잊어버리다",
+"기억이 나지 않음"
+],
+[
+"붙이다",
+"떨어지지 않게 함"
+],
+[
+"부치다",
+"편지나 짐을 보냄"
+],
+[
+"반드시",
+"틀림없이 꼭"
+],
+[
+"반듯이",
+"비뚤지 않고 바르게"
+],
+[
+"이따가",
+"조금 지난 뒤에"
+],
+[
+"있다가",
+"어떤 곳에 머물다가"
+],
+[
+"다르다",
+"같지 않음"
+],
+[
+"틀리다",
+"옳지 않거나 맞지 않음"
+],
+[
+"늘이다",
+"길이를 길게 함"
+],
+[
+"늘리다",
+"수나 양을 많게 함"
+],
+[
+"며칠",
+"몇 날"
+],
+[
+"웬일",
+"어찌 된 일"
+]
+],
+"s":[
+[
+"푹 쉬면 감기가 금방 낫는다",
+"병이 없어진다는 문장"
+],
+[
+"퀴즈의 정답을 모두 맞혔다",
+"정답을 골라냈다는 문장"
+],
+[
+"고향에 계신 할머니께 편지를 부쳤다",
+"편지를 보냈다는 문장"
+],
+[
+"이따가 다시 전화할게요",
+"조금 지난 뒤를 말하는 문장"
+],
+[
+"네가 전화를 다 하다니 웬일이니",
+"어찌 된 일이냐고 묻는 문장"
+],
+[
+"버스에서 지갑을 잃어버렸다",
+"물건이 없어졌다는 문장"
+]
+],
+"r":[
+[
+"낫다",
+"나빠지다"
+],
+[
+"잃어버리다",
+"찾다"
+],
+[
+"다르다",
+"같다"
+]
+]
+},
+{
+"t":"아름다운 순우리말",
+"d":"순우리말은 한자나 외국어에서 오지 않은 본디 우리말이에요.",
+"w":[
+[
+"시나브로",
+"모르는 사이에 조금씩"
+],
+[
+"윤슬",
+"햇빛에 반짝이는 잔물결"
+],
+[
+"미리내",
+"은하수를 이르는 말"
+],
+[
+"가람",
+"강을 이르는 옛말"
+],
+[
+"온누리",
+"온 세상"
+],
+[
+"마루",
+"산이나 지붕의 꼭대기"
+],
+[
+"벗",
+"마음이 통하는 친구"
+],
+[
+"여우비",
+"볕이 난 날 잠깐 내리는 비"
+],
+[
+"함박눈",
+"굵고 탐스럽게 내리는 눈"
+],
+[
+"샛별",
+"새벽 동쪽 하늘에 빛나는 금성"
+],
+[
+"해거름",
+"해가 서쪽으로 넘어갈 무렵"
+],
+[
+"땅거미",
+"해가 진 뒤의 어스름"
+],
+[
+"길라잡이",
+"길을 이끌어 주는 사람"
+],
+[
+"보람",
+"애쓴 뒤에 얻는 흐뭇함"
+],
+[
+"슬기",
+"일을 바르게 헤아리는 재능"
+],
+[
+"한결같다",
+"처음부터 끝까지 변함없음"
+],
+[
+"애틋하다",
+"섭섭하고 안타까워 마음이 쓰임"
+],
+[
+"살갑다",
+"마음씨가 부드럽고 다정함"
+],
+[
+"아리땁다",
+"마음이나 몸가짐이 고움"
+],
+[
+"너나들이",
+"서로 너 나 하며 허물없이 지내는 사이"
+]
+],
+"s":[
+[
+"시나브로 어둠이 마을을 덮었다",
+"모르는 사이에 어두워졌다는 문장"
+],
+[
+"호수에 비친 윤슬이 눈부셨다",
+"물결이 반짝였다는 문장"
+],
+[
+"해거름에 아이들이 집으로 돌아왔다",
+"해 질 무렵을 말하는 문장"
+],
+[
+"밤새 함박눈이 소복이 쌓였다",
+"굵은 눈이 쌓였다는 문장"
+],
+[
+"그는 십 년을 한결같은 마음으로 일했다",
+"변함없었다는 문장"
+],
+[
+"두 사람은 너나들이하는 사이다",
+"허물없이 지낸다는 문장"
+]
+],
+"r":[]
+},
+{
+"t":"소리와 모양을 흉내 내는 말",
+"d":"밝은 모음은 작고 가볍게, 어두운 모음은 크고 무겁게 느껴져요. '졸졸'과 '줄줄'을 견주어 보세요.",
+"w":[
+[
+"멍멍",
+"개가 짖는 소리"
+],
+[
+"야옹",
+"고양이가 우는 소리"
+],
+[
+"꼬끼오",
+"수탉이 우는 소리"
+],
+[
+"졸졸",
+"가는 물이 흐르는 소리"
+],
+[
+"콸콸",
+"많은 물이 쏟아지는 소리"
+],
+[
+"쨍그랑",
+"얇은 그릇이 깨지는 소리"
+],
+[
+"똑똑",
+"문을 가볍게 두드리는 소리"
+],
+[
+"보글보글",
+"국물이 끓는 모양"
+],
+[
+"바삭바삭",
+"마른 것이 부서지는 소리"
+],
+[
+"반짝반짝",
+"작은 빛이 나타났다 사라지는 모양"
+],
+[
+"살금살금",
+"남이 모르게 조심히 걷는 모양"
+],
+[
+"엉금엉금",
+"큰 동작으로 느리게 기는 모양"
+],
+[
+"깡충깡충",
+"짧은 다리로 뛰는 모양"
+],
+[
+"펑펑",
+"눈이나 눈물이 많이 쏟아지는 모양"
+],
+[
+"꾸벅꾸벅",
+"머리를 숙이며 조는 모양"
+],
+[
+"방긋",
+"입을 벌려 소리 없이 웃는 모양"
+],
+[
+"두근두근",
+"놀라거나 설레 가슴이 뛰는 모양"
+],
+[
+"싱글벙글",
+"눈과 입을 움직이며 환하게 웃는 모양"
+],
+[
+"우물쭈물",
+"말이나 행동을 망설이는 모양"
+],
+[
+"차곡차곡",
+"물건을 가지런히 쌓는 모양"
+]
+],
+"s":[
+[
+"찌개가 보글보글 끓고 있다",
+"국물이 끓는다는 문장"
+],
+[
+"고양이가 살금살금 다가왔다",
+"조심히 걸어왔다는 문장"
+],
+[
+"수업 시간에 꾸벅꾸벅 졸았다",
+"머리를 숙이며 졸았다는 문장"
+],
+[
+"발표를 앞두고 가슴이 두근두근 뛰었다",
+"설레거나 떨렸다는 문장"
+],
+[
+"빨래를 차곡차곡 개어 넣었다",
+"가지런히 쌓았다는 문장"
+],
+[
+"우물쭈물하다가 버스를 놓쳤다",
+"망설이다 놓쳤다는 문장"
+]
+],
+"r":[]
+},
+{
+"t":"생각하는 말",
+"d":"뜻이 어려운 말은 반대말과 함께 놓고 보면 또렷해져요.",
+"w":[
+[
+"존재",
+"실제로 있음"
+],
+[
+"본질",
+"무엇을 그것이게 하는 바탕"
+],
+[
+"현상",
+"겉으로 나타나는 모습"
+],
+[
+"이성",
+"따져서 판단하는 능력"
+],
+[
+"감성",
+"느끼고 받아들이는 능력"
+],
+[
+"진리",
+"참된 이치"
+],
+[
+"윤리",
+"사람이 지켜야 할 도리"
+],
+[
+"양심",
+"옳고 그름을 가리는 마음"
+],
+[
+"가치관",
+"무엇이 중요한지 보는 관점"
+],
+[
+"이상",
+"가장 바람직하다고 여기는 상태"
+],
+[
+"현실",
+"지금 실제로 있는 상태"
+],
+[
+"자아",
+"스스로 의식하는 나"
+],
+[
+"타인",
+"나 아닌 다른 사람"
+],
+[
+"성찰",
+"자기를 돌아보고 살핌"
+],
+[
+"통찰",
+"꿰뚫어 봄"
+],
+[
+"회의",
+"의심을 품음"
+],
+[
+"확신",
+"굳게 믿음"
+],
+[
+"유한",
+"끝이 있음"
+],
+[
+"무한",
+"끝이 없음"
+],
+[
+"보편",
+"모든 것에 두루 통함"
+]
+],
+"s":[
+[
+"겉모습이 아니라 본질을 보아야 한다",
+"바탕을 보라는 문장"
+],
+[
+"이상과 현실은 다를 때가 많다",
+"바라는 것과 실제가 다르다는 문장"
+],
+[
+"일기를 쓰며 하루를 성찰했다",
+"자기를 돌아보았다는 문장"
+],
+[
+"인간의 삶은 유한하기에 소중하다",
+"끝이 있어 귀하다는 문장"
+],
+[
+"그는 양심에 따라 사실을 말했다",
+"옳다고 여긴 대로 했다는 문장"
+],
+[
+"이성과 감성의 균형이 필요하다",
+"두 능력이 고르게 필요하다는 문장"
+]
+],
+"r":[
+[
+"본질",
+"현상"
+],
+[
+"이성",
+"감성"
+],
+[
+"이상",
+"현실"
+],
+[
+"자아",
+"타인"
+],
+[
+"회의",
+"확신"
+],
+[
+"유한",
+"무한"
+]
+]
+},
+{
+"t":"글쓰기",
+"d":"한 문단에는 한 가지 생각만 담고, 중심 문장을 앞이나 뒤에 두세요.",
+"w":[
+[
+"문단",
+"한 가지 생각으로 묶인 글 덩어리"
+],
+[
+"문장",
+"생각을 끝맺어 나타낸 말의 단위"
+],
+[
+"서론",
+"글을 여는 첫 부분"
+],
+[
+"본론",
+"주된 내용을 펼치는 부분"
+],
+[
+"결론",
+"글을 맺는 마지막 부분"
+],
+[
+"개요",
+"글의 짜임을 간추린 계획"
+],
+[
+"초고",
+"처음 쓴 원고"
+],
+[
+"퇴고",
+"글을 다듬어 고침"
+],
+[
+"문체",
+"글에 드러나는 말투와 느낌"
+],
+[
+"어휘",
+"낱말의 모음"
+],
+[
+"맥락",
+"앞뒤로 이어진 흐름"
+],
+[
+"간결하다",
+"짧고 깔끔함"
+],
+[
+"장황하다",
+"길고 번거로움"
+],
+[
+"명확하다",
+"분명하고 확실함"
+],
+[
+"모호하다",
+"흐릿하여 분명하지 않음"
+],
+[
+"직유",
+"~처럼으로 빗대는 표현"
+],
+[
+"은유",
+"A는 B라고 넌지시 빗대는 표현"
+],
+[
+"과장",
+"실제보다 부풀림"
+],
+[
+"반어",
+"속마음과 반대로 말함"
+],
+[
+"표절",
+"남의 글을 몰래 따다 씀"
+]
+],
+"s":[
+[
+"좋은 글은 여러 번의 퇴고에서 나온다",
+"다듬어야 한다는 문장"
+],
+[
+"문장이 장황해서 뜻이 흐려졌다",
+"너무 길다는 문장"
+],
+[
+"개요를 짜고 나서 초고를 썼다",
+"계획한 뒤 썼다는 문장"
+],
+[
+"모호한 표현을 명확하게 고쳤다",
+"분명하게 바꾸었다는 문장"
+],
+[
+"맥락을 살피면 모르는 낱말도 짐작된다",
+"앞뒤 흐름을 보라는 문장"
+],
+[
+"남의 글을 쓸 때는 출처를 밝혀야 한다",
+"어디서 왔는지 적으라는 문장"
+]
+],
+"r":[
+[
+"간결하다",
+"장황하다"
+],
+[
+"명확하다",
+"모호하다"
+],
+[
+"서론",
+"결론"
+]
+]
+},
+{
+"t":"문서와 안내문",
+"d":"안내문에 자주 나오는 한자어를 알면 중요한 날짜와 돈을 놓치지 않아요.",
+"w":[
+[
+"금일",
+"오늘"
+],
+[
+"명일",
+"내일"
+],
+[
+"익일",
+"다음 날"
+],
+[
+"작일",
+"어제"
+],
+[
+"당일",
+"바로 그날"
+],
+[
+"사흘",
+"세 날"
+],
+[
+"나흘",
+"네 날"
+],
+[
+"보름",
+"열닷새 동안"
+],
+[
+"기한",
+"미리 정해 둔 때"
+],
+[
+"만료",
+"정한 기간이 끝남"
+],
+[
+"납부",
+"세금이나 요금을 냄"
+],
+[
+"체납",
+"낼 돈을 제때 내지 않음"
+],
+[
+"제출",
+"서류를 내놓음"
+],
+[
+"수령",
+"물건이나 돈을 받음"
+],
+[
+"양해",
+"사정을 이해하고 받아들임"
+],
+[
+"상기",
+"위에 적음"
+],
+[
+"하기",
+"아래에 적음"
+],
+[
+"유의",
+"마음에 두고 조심함"
+],
+[
+"구비",
+"빠짐없이 갖춤"
+],
+[
+"무상",
+"값을 받지 않음"
+]
+],
+"s":[
+[
+"신청서는 금일 오후 여섯 시까지 받습니다",
+"오늘까지라는 안내문"
+],
+[
+"기한 안에 요금을 납부해 주세요",
+"정한 때까지 내라는 안내문"
+],
+[
+"연휴는 사흘 동안 이어진다",
+"세 날 쉰다는 문장"
+],
+[
+"구매한 당일에는 무상으로 바꿔 드립니다",
+"그날은 공짜라는 안내문"
+],
+[
+"불편하시더라도 양해해 주시기 바랍니다",
+"이해해 달라는 안내문"
+],
+[
+"서류를 모두 구비하여 제출하세요",
+"빠짐없이 갖추어 내라는 안내문"
+]
+],
+"r":[
+[
+"금일",
+"명일"
+],
+[
+"납부",
+"체납"
+],
+[
+"제출",
+"수령"
+],
+[
+"상기",
+"하기"
+],
+[
+"무상",
+"유상"
+]
+]
+},
+{
+"t":"외래어와 다듬은 말",
+"d":"외래어는 정해진 표기가 있고, 쉬운 우리말로 다듬어 쓸 수도 있어요.",
+"w":[
+[
+"누리꾼",
+"네티즌을 다듬은 말"
+],
+[
+"댓글",
+"리플을 다듬은 말"
+],
+[
+"갓길",
+"노견을 다듬은 말"
+],
+[
+"나들목",
+"인터체인지를 다듬은 말"
+],
+[
+"길잡이",
+"가이드를 다듬은 말"
+],
+[
+"본보기",
+"모델을 다듬은 말"
+],
+[
+"참살이",
+"웰빙을 다듬은 말"
+],
+[
+"그림말",
+"이모티콘을 다듬은 말"
+],
+[
+"도우미",
+"헬퍼를 다듬은 말"
+],
+[
+"손수제작물",
+"유시시를 다듬은 말"
+],
+[
+"아르바이트",
+"일을 뜻하는 독일어에서 온 말"
+],
+[
+"빵",
+"포르투갈어에서 온 말"
+],
+[
+"피자",
+"이탈리아어에서 온 말"
+],
+[
+"카페",
+"프랑스어에서 온 말"
+],
+[
+"컴퓨터",
+"계산기를 뜻하는 영어에서 온 말"
+],
+[
+"초콜릿",
+"쇼콜렛이 아니라 이렇게 적는 단것"
+],
+[
+"케이크",
+"케익이 아니라 이렇게 적는 빵과자"
+],
+[
+"메시지",
+"메세지가 아니라 이렇게 적는 말"
+],
+[
+"액세서리",
+"악세사리가 아니라 이렇게 적는 꾸미개"
+],
+[
+"주스",
+"쥬스가 아니라 이렇게 적는 마실 것"
+]
+],
+"s":[
+[
+"누리꾼들이 따뜻한 댓글을 남겼다",
+"다듬은 말을 쓴 문장"
+],
+[
+"고장 난 차를 갓길에 세웠다",
+"도로 가장자리를 말하는 문장"
+],
+[
+"다음 나들목에서 빠져나가세요",
+"고속 도로를 나가라는 문장"
+],
+[
+"생일에 초콜릿 케이크를 먹었다",
+"단것을 먹었다는 문장"
+],
+[
+"주말마다 카페에서 아르바이트를 한다",
+"짧은 시간 일한다는 문장"
+],
+[
+"도착하면 메시지를 남겨 주세요",
+"연락을 부탁하는 문장"
+]
+],
+"r":[]
+},
+{
+"t":"마지막 다지기",
+"d":"지금까지 배운 말 가운데 자주 헷갈리는 것만 모았어요. 여기까지 온 당신이 바로 대기만성!",
+"w":[
+[
+"심심한 사과",
+"마음 깊은 곳에서 우러난 사과"
+],
+[
+"고지식하다",
+"융통성 없이 곧음"
+],
+[
+"무운을 빌다",
+"싸움에서 이기는 운을 빎"
+],
+[
+"글피",
+"모레의 다음 날"
+],
+[
+"그저께",
+"어제의 전날"
+],
+[
+"이틀",
+"두 날"
+],
+[
+"닷새",
+"다섯 날"
+],
+[
+"열흘",
+"열 날"
+],
+[
+"결재",
+"윗사람이 안건을 허락함"
+],
+[
+"결제",
+"돈을 치러 거래를 끝냄"
+],
+[
+"계발",
+"슬기나 재능을 일깨움"
+],
+[
+"개발",
+"땅이나 기술을 쓸모 있게 만듦"
+],
+[
+"혼동",
+"서로 다른 것을 같다고 잘못 앎"
+],
+[
+"혼돈",
+"마구 뒤섞여 갈피를 못 잡음"
+],
+[
+"지향",
+"어떤 목표로 뜻이 향함"
+],
+[
+"지양",
+"더 나아지려고 그것을 하지 않음"
+],
+[
+"임대",
+"돈을 받고 빌려줌"
+],
+[
+"임차",
+"돈을 내고 빌림"
+],
+[
+"일절",
+"아주 전혀"
+],
+[
+"일체",
+"모든 것"
+]
+],
+"s":[
+[
+"회사는 고객에게 심심한 사과를 전했다",
+"깊이 사과했다는 문장"
+],
+[
+"부장님께 보고서 결재를 받았다",
+"윗사람이 허락했다는 문장"
+],
+[
+"물건값은 카드로 결제했다",
+"돈을 치렀다는 문장"
+],
+[
+"갈등보다 화합을 지향하는 사회를 바란다",
+"화합 쪽으로 향한다는 문장"
+],
+[
+"지나친 경쟁은 지양해야 한다",
+"하지 말자는 문장"
+],
+[
+"가게에서는 외상을 일절 받지 않는다",
+"전혀 받지 않는다는 문장"
+]
+],
+"r":[
+[
+"지향",
+"지양"
+],
+[
+"임대",
+"임차"
+]
+]
+}
+]
+}
+]
