@@ -112,6 +112,7 @@ body[data-view=dict] .stats{display:none}
 .label{font:400 13px/1.5 "Noto Sans KR",sans-serif;color:var(--muted);margin-bottom:3px}.value{font:500 17px/1.6 var(--serif);margin:0}.sense{margin-bottom:8px}.senseNo{color:var(--seal);font-weight:700;margin-right:5px}
 .ex{margin:10px 0 0;padding-left:12px;border-left:2px solid var(--div)}.ex .value{font-size:16px}.en{font-style:italic;font-size:14px;color:var(--en);margin:1px 0 0}
 .pairs{display:flex;flex-wrap:wrap;gap:0 16px}.pairs button{font:500 17px var(--serif);min-height:40px;text-decoration:underline;text-decoration-color:var(--div);text-underline-offset:5px}.pairs button:hover{color:var(--seal)}
+.given{margin-top:12px}.given summary{cursor:pointer;color:var(--muted);font-size:14px;min-height:32px}.std button{font:inherit;font-weight:700;color:var(--seal);text-decoration:underline}
 .note{font-size:15px;color:#4d483c;margin:0;line-height:1.65}.go{margin-top:10px;min-height:44px;padding:0 18px;border-radius:6px;background:var(--seal);color:#fff}
 .act{display:flex;flex-wrap:wrap;gap:0 18px;border-top:1px solid var(--div);padding-top:6px}.act button,.act a{min-height:44px;display:flex;align-items:center;color:var(--seal);font-size:15px;font-weight:500;text-decoration:none}#star[aria-pressed=true]{font-weight:700;text-decoration:underline;text-underline-offset:4px}
 .err{color:#eca598!important}.src{font-size:13px;color:#98a0a7;margin:auto 0 0;padding-top:44px}.src a{color:inherit}

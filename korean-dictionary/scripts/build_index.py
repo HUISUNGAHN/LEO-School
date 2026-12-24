@@ -3,8 +3,8 @@
 
 사용: python3 -I scripts/build_index.py <korean-dict-nikl 폴더> <libhangul hanja.txt> <data 폴더>
 
-원문의 예문은 (출판물 인용이 섞여 있어) 쓰지 않는다. 뜻풀이는 Claude가 새로 쓸 때
-사실을 확인하는 참고 자료(ref/)로만 쓴다.
+표준국어대사전과 우리말샘의 예문은 (출판물 인용이 섞여 있어) 쓰지 않는다. 뜻풀이와 기초사전 예문은
+ref/에 담아 카드를 쓰고 검사할 때 기준으로 삼는다.
 """
 import io, re, sys, json, glob, os
 from multiprocessing import Pool
@@ -12,17 +12,27 @@ import xml.etree.ElementTree as ET
 
 SRC, HANJA, OUT = sys.argv[1:4]
 SHARDS = 64
-MAXDEF = 80
+MAXDEF = 160
 
 
 def clean(w):
     w = re.sub(r'<[^>]+>', '', w or '')
     w = re.sub(r'(?<=\D)\d\d$', '', w.strip())      # 어깨번호: 가01 -> 가
+    w = re.sub(r'\((이|가|을|를|은|는|에|의|로|도)\)', r'\1', w)   # 발(이) 넓다 -> 발이 넓다
     return re.sub(r'\s+', ' ', w.replace('-', '').replace('^', ' ').replace('ㆍ', '·')).strip()
 
 
+def forms(w):
+    """발이 넓다[너르다] -> [발이 넓다, 발이 너르다], 가뭄에 콩 나듯 (한다) -> [가뭄에 콩 나듯]"""
+    tidy = lambda x: re.sub(r'\s+', ' ', re.sub(r'\([^)]*\)|\[[^\]]*\]', '', x)).strip()
+    out = [tidy(w)]
+    for m in re.finditer(r'(\S+)\[([^\]]+)\]', w):
+        out += [tidy(w[:m.start()] + alt.strip() + w[m.end():]) for alt in m[2].split('/')]
+    return [x for x in dict.fromkeys(out) if x] or [w]
+
+
 def rel(w):
-    return re.sub(r'\d+$', '', clean(w))
+    return forms(re.sub(r'\d+$', '', clean(w)))[0]
 
 
 def items(path, tag):
@@ -36,15 +46,23 @@ def items(path, tag):
 
 def shorten(d):
     d = re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', '', d or '')).strip()
+    d = re.sub(r'(?<=[가-힣])\d\d?(?=’)', '', d)      # ‘충분하다01’의 어근 -> ‘충분하다’의 어근
     return d if len(d) <= MAXDEF else d[:MAXDEF] + '…'
+
+
+# 자료에 섞인 다른 꼴의 한자를 우리나라에서 쓰는 꼴로 맞춘다
+GLYPH = str.maketrans('絕豐艷兔', '絶豊艶兎')
 
 
 def origin(info):
     parts = []
     for o in info.findall('original_language_info'):
-        t = (o.findtext('original_language') or '').strip()
+        lang = o.findtext('language_type') or ''
+        if '병기' in lang:      # 한자를 둘로 적은 말(嫉妬/嫉妒)은 앞의 것만 쓴다
+            break
+        t = (o.findtext('original_language') or '').strip().translate(GLYPH)
         if t and t != 'null':
-            parts.append((t, o.findtext('language_type') or ''))
+            parts.append((t, lang))
     if not parts or all(l == '고유어' for _, l in parts):
         return ''
     # 한자 말고는 언어 이름을 밝힌다
@@ -73,7 +91,7 @@ def stdict(path):
                 defs.append(shorten(s.findtext('definition')))
         unit = wi.findtext('word_unit') or ''
         out.append(dict(w=w, h=origin(wi), p='·'.join(poss) if unit == '단어' else unit,
-                        t=wi.findtext('word_type') or '', d=defs[:3], s=syn, a=ant, o='표준'))
+                        t=wi.findtext('word_type') or '', d=defs[:12], s=syn, a=ant, o='표준'))
     return out
 
 
@@ -101,14 +119,20 @@ def opendict(path):
     return out
 
 
+def hanja_first(h):
+    return h.split('/')[0].strip() if '/' in h and re.search('[\u3400-\u9fff]', h) else h
+
+
 def krdict(path):
     out = []
     f = lambda e, a: next((x.get('val') for x in e.findall('feat') if x.get('att') == a), '')
     for it in items(path, 'LexicalEntry'):
         w = clean(f(it.find('Lemma'), 'writtenForm'))
-        syn, ant, en, defs = [], [], [], []
+        syn, ant, en, defs, exs = [], [], [], [], []
         for s in it.findall('Sense'):
             defs.append(shorten(f(s, 'definition')))
+            # 기초사전 예문은 국립국어원이 직접 쓴 것이라 참고할 수 있다. 문장으로 된 것만 뜻마다 하나씩
+            exs += [f(x, 'example') for x in s.findall('SenseExample') if f(x, 'type') == '문장'][:1]
             for r in s.findall('SenseRelation'):
                 t = f(r, 'type')
                 if t in ('유의어', '비슷한말', '동의어'):
@@ -119,8 +143,8 @@ def krdict(path):
                 if f(q, 'language') == '영어':
                     en += [x.strip() for x in re.split('[;]', f(q, 'lemma')) if x.strip() and 'no equivalent' not in x]
         lv = {'초급': 1, '중급': 2, '고급': 3}.get(f(it, 'vocabularyLevel'), 0)
-        out.append(dict(w=w, h=f(it, 'origin'), p=f(it, 'partOfSpeech').replace('품사 없음', '') or f(it, 'lexicalUnit'),
-                        t='', d=defs[:3], s=syn, a=ant, e=en, l=lv, o='기초'))
+        out.append(dict(w=w, h=hanja_first(f(it, 'origin').translate(GLYPH)), p=f(it, 'partOfSpeech').replace('품사 없음', '') or f(it, 'lexicalUnit'),
+                        t='', d=defs[:12], s=syn, a=ant, e=en, l=lv, x=exs[:3], o='기초'))
     return out
 
 
@@ -134,7 +158,7 @@ bare = lambda h: re.sub(r'[^\u3400-\u9fff\uf900-\ufaff]', '', h)
 
 
 # 한 항목의 칸 순서. 끝의 빈칸은 잘라 낸다. app의 unpack()과 맞춰야 한다.
-FIELDS = 'hptodsael'
+FIELDS = 'hptodsaelkx'
 CODE = {'p': [], 't': ['', '고유어', '한자어', '외래어', '혼종어'], 'o': ['표준', '기초', '우리말샘']}
 
 
@@ -158,6 +182,13 @@ def pack(r):
     return row
 
 
+def alike(a, b):
+    """두 뜻풀이가 두 글자씩 얼마나 겹치는지 0~1"""
+    g = lambda ds: {x[i:i + 2] for d in ds for x in d.split() for i in range(len(x) - 1)}
+    a, b = g(a), g(b)
+    return len(a & b) / max(1, min(len(a), len(b)))
+
+
 def shard(w):
     h = 0
     for c in w.replace(' ', ''):
@@ -178,29 +209,33 @@ if __name__ == '__main__':
     words = {}      # 표제어 -> 동음이의어 목록
     with Pool(4) as pool:
         for (kind, _), rows in zip(jobs, pool.imap(run, jobs)):
-            for r in rows:
-                w = r['w']
-                if not w:
-                    continue
+            for w, r in ((w, dict(r)) for r in rows if r['w'] for w in forms(r['w'])):
                 r['s'], r['a'] = uniq(r['s'], w)[:10], uniq(r['a'], w)[:8]
                 cur = words.get(w)
                 if cur is None:
                     words[w] = [r]
                 elif kind == 'stdict':
-                    cur.append(r)
+                    if not any(c['d'] == r['d'] and c['h'] == r['h'] for c in cur):
+                        cur.append(r)
                 elif kind == 'krdict':
                     # 한자와 품사가 맞는 표준국어대사전 항목에 영어·난이도를 붙인다
-                    same = [c for c in cur if bare(c['h']) == bare(r['h'])]
-                    best = next((c for c in same if c['p'] and (c['p'] in r['p'] or r['p'] in c['p'])), None) or (same[0] if same else None)
+                    # 소리도 한자도 같은 말이 여럿이면(먹다, 배) 뜻풀이가 가장 비슷한 항목을 고른다
+                    same = [c for c in cur if bare(c['h']) == bare(r['h']) and c['o'] == '표준']
+                    score = lambda c: alike(c['d'], r['d']) + (.2 if c['p'] and (c['p'] in r['p'] or r['p'] in c['p']) else 0)
+                    best = max(same, key=score, default=None)
+                    if best is not None and len(same) > 1 and score(best) < .3:
+                        best = None
                     if best is None:
                         cur.append(r)
                     else:
+                        best['k'] = (best.get('k', []) + r['d'])[:12]     # 기초사전의 쉬운 뜻풀이
+                        best['x'] = (best.get('x', []) + r['x'])[:3]
                         best['e'] = uniq(best.get('e', []) + r['e'])
                         best['l'] = min([x for x in (best.get('l'), r['l']) if x] or [0])
                         best['s'] = uniq(r['s'] + best['s'])[:10]
                         best['a'] = uniq(r['a'] + best['a'])[:8]
                 elif cur[0]['o'] == '우리말샘':
-                    cur[0]['d'] = (cur[0]['d'] + r['d'])[:3]
+                    cur[0]['d'] = (cur[0]['d'] + r['d'])[:12]
                     cur[0]['s'] = uniq(cur[0]['s'] + r['s'], w)[:10]
                     cur[0]['a'] = uniq(cur[0]['a'] + r['a'], w)[:8]
 
@@ -215,7 +250,7 @@ if __name__ == '__main__':
         idx[group(w)].append(f"{w}\t{lv or ''}\t{','.join(han)}".rstrip('\t'))
         for r in hs:
             chars.update(bare(r['h']))
-            r.pop('w')
+            r.pop('w', None)
         ref[shard(w)].append([w, [pack(r) for r in hs]])
     for i, rows in enumerate(idx):
         open(f'{OUT}/idx/{i}.txt', 'w', encoding='utf8').write('\n'.join(rows))
