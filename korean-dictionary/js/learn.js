@@ -15,14 +15,14 @@ function drawPath() {
   const locked = !isOpen(sec * SECN) && !s.u.some((_, u) => (sec * SECN + u * NL) in P.done);
   $('secs').innerHTML = C.map((x, i) => `<button data-sec="${i}" aria-pressed="${i === sec}" class="c${i}">${i + 1}<span>${esc(x.t)}</span></button>`).join('');
   $('learn').className = `view c${sec}`;
-  $('path').innerHTML = (locked ? `<div class="jump">${tiger()}<div><h2>${esc(s.t)}</h2><p>앞 섹션을 마치면 열립니다. 이미 아는 내용이면 시험을 보고 건너뛸 수 있어요.</p><button class="big" data-jump="${sec}">시험 보고 건너뛰기</button></div></div>` : '') +
+  $('path').innerHTML = (locked ? `<div class="jump">${leo()}<div><h2>${esc(s.t)}</h2><p>앞 섹션을 마치면 열립니다. 이미 아는 내용이면 시험을 보고 건너뛸 수 있어요.</p><button class="big" data-jump="${sec}">시험 보고 건너뛰기</button></div></div>` : '') +
     s.u.map((u, ui) => {
       const base = sec * SECN + ui * NL, done = KIND.filter((_, l) => (base + l) in P.done).length;
       return `<section class="unit"><header><div><p>섹션 ${sec + 1}, 단원 ${ui + 1}</p><h2>${esc(u.t)}</h2></div><button data-guide="${base}">단원 안내<small>${done}/10</small></button></header><div class="nodes">` +
         KIND.map(([n, ic], l) => {
           const id = base + l, ok = id in P.done, open = isOpen(id), x = [0, 1, 1.6, 1, 0, -1, -1.6, -1, 0, 0][l] * (ui % 2 ? -1 : 1);
           return `<div class="node" style="--x:${x}">${id === next && open ? '<b class="tip">시작</b>' : ''}<button data-lesson="${id}" class="${ok ? 'done' : open ? 'open' : 'lock'}${l === 9 ? ' exam' : ''}" aria-label="${esc(n)}${ok ? ', 끝냄' : open ? '' : ', 잠김'}" ${open ? '' : 'aria-disabled="true"'}>${ico(open ? ic : 'lock')}</button><span>${n}${ok ? ` <i>${'★'.repeat(P.done[id])}</i>` : ''}</span></div>`;
-        }).join('') + `<div class="pal ${ui % 2 ? 'r' : 'l'}">${tiger(done === 10 ? 'joy' : 'hi')}</div></div></section>`;
+        }).join('') + `<div class="pal ${ui % 2 ? 'r' : 'l'}">${leo(done === 10 ? 'joy' : 'hi')}</div></div></section>`;
     }).join('');
 }
 function topbar() {
@@ -85,15 +85,15 @@ function lesson() {
   const q = L.q[L.i];
   if (L.st === 'out') {
     const { n, wait } = points();
-    box.innerHTML = `<div class="stage end">${tiger('sad')}<h2>포인트를 다 썼어요</h2><p>포인트는 한 시간에 하나씩 채워집니다.${n < 1 ? ` 다음 포인트까지 <b id="wait">${clock(wait)}</b> 남았어요.` : ''}</p></div><footer><div><button class="big" data-l="quit">나가기</button></div></footer>`;
+    box.innerHTML = `<div class="stage end">${leo('sad')}<h2>포인트를 다 썼어요</h2><p>포인트는 한 시간에 하나씩 채워집니다.${n < 1 ? ` 다음 포인트까지 <b id="wait">${clock(wait)}</b> 남았어요.` : ''}</p></div><footer><div><button class="big" data-l="quit">나가기</button></div></footer>`;
   } else if (L.st === 'end') {
     const words = [...new Map(L.q.filter(x => x.w).map(x => [x.w[0], x.w])).values()].slice(0, 6);
-    box.innerHTML = `<div class="stage end">${tiger(L.fail ? 'sad' : 'joy')}<h2>${L.fail ? '아쉬워요, 다시 도전해 보세요' : L.id < 0 ? '건너뛰기 성공!' : '레슨을 마쳤어요!'}</h2>${L.fail ? '<p>세 문제까지만 틀려야 통과합니다.</p>' : ''}<div class="score"><p><b>+${L.gain}</b>경험치</p><p><b>${Math.round(100 * L.n / (L.n + L.bad))}%</b>정확도</p><p><b>${points().n}</b>남은 포인트</p></div>${words.length ? `<h3>사전에서 다시 보기</h3><div class="toks">${words.map(w => `<button class="tok" data-look="${esc(w[0])}">${esc(w[0])}</button>`).join('')}</div>` : ''}</div><footer><div><button class="big" data-l="quit">계속하기</button></div></footer>`;
+    box.innerHTML = `<div class="stage end">${leo(L.fail ? 'sad' : 'joy')}<h2>${L.fail ? '아쉬워요, 다시 도전해 보세요' : L.id < 0 ? '건너뛰기 성공!' : '레슨을 마쳤어요!'}</h2>${L.fail ? '<p>세 문제까지만 틀려야 통과합니다.</p>' : ''}<div class="score"><p><b>+${L.gain}</b>경험치</p><p><b>${Math.round(100 * L.n / (L.n + L.bad))}%</b>정확도</p><p><b>${points().n}</b>남은 포인트</p></div>${words.length ? `<h3>사전에서 다시 보기</h3><div class="toks">${words.map(w => `<button class="tok" data-look="${esc(w[0])}">${esc(w[0])}</button>`).join('')}</div>` : ''}</div><footer><div><button class="big" data-l="quit">계속하기</button></div></footer>`;
   } else {
     const said = L.st !== 'ask', full = q.full || q.a;
     const sayBtn = q.say && voice() ? `<button class="say" data-say="${esc(q.say)}" aria-label="소리 듣기">${ico('say')}</button>` : '';
     let body = '';
-    if (q.k === 'card') body = `<div class="flash">${tiger()}<div><p class="kr">${voice() ? `<button class="say" data-say="${esc(q.w[0])}" aria-label="소리 듣기">${ico('say')}</button>` : ''}${esc(q.w[0])}</p><p>${esc(q.w[1])}</p></div></div>`;
+    if (q.k === 'card') body = `<div class="flash">${leo()}<div><p class="kr">${voice() ? `<button class="say" data-say="${esc(q.w[0])}" aria-label="소리 듣기">${ico('say')}</button>` : ''}${esc(q.w[0])}</p><p>${esc(q.w[1])}</p></div></div>`;
     if (q.k === 'pick') body = `<p class="q">${sayBtn}${esc(q.q)}</p>${q.sub ? `<p class="sub">${esc(q.sub)}</p>` : ''}<div class="opts">${q.o.map((o, i) => `<button data-opt="${i}" aria-pressed="${L.sel === i}" ${said ? 'disabled' : ''} class="${said && o === q.a ? 'right' : said && L.sel === i ? 'wrong' : ''}"><kbd>${i + 1}</kbd>${esc(o)}</button>`).join('')}</div>`;
     if (q.k === 'type') body = `<p class="q">${esc(q.q)}</p><p class="sub">${esc(q.hint)}</p><input id="answer" autocomplete="off" spellcheck="false" lang="ko" aria-label="답" placeholder="여기에 쓰세요" value="${esc(L.sel || '')}" ${said ? 'disabled' : ''}>`;
     if (q.k === 'build') body = `<p class="q small">${esc(q.q)}</p><div class="line">${L.put.map(i => `<button class="tok" data-off="${i}" ${said ? 'disabled' : ''}>${esc(q.t[i])}</button>`).join('')}</div>${L.near ? '<p class="near" role="status">낱말은 모두 맞아요. 차례를 다시 살펴보세요. 포인트는 줄지 않았어요.</p>' : ''}<div class="toks">${q.t.map((t, i) => `<button class="tok" data-on="${i}" ${said || L.put.includes(i) ? 'disabled' : ''} ${L.put.includes(i) ? 'data-used' : ''}>${esc(t)}</button>`).join('')}</div>`;
