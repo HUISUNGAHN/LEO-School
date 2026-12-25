@@ -62,7 +62,7 @@ const others = (w, pool, side) => pick(uniq(pool.filter(x => plain(x[0]) !== pla
 const letters = w => !/^(en|fr|de|it|es|pl|pt)/.test(C.tag) || w.includes('{');   // 자판으로 치기 어려운 글자
 const Q = {
   mean: (w, pool) => ({ k: 'pick', ask: t('뜻이 맞는 것을 고르세요', 'What does this mean?'), q: w[0], tq: 1, say: says(w[0]), a: w[1], o: shuffle([w[1], ...others(w, pool, 1)]), w }),
-  word: (w, pool) => ({ k: 'pick', ask: t(`알맞은 ${C.id === 'ko' ? '한국어' : nameOfCourse(C.id)}를 고르세요`.replace(/어\)를/, '어)를'), `Choose the ${nameOfCourse(C.id)}`), q: w[1], a: w[0], to: 1, o: shuffle([w[0], ...others(w, pool, 0)]), w }),
+  word: (w, pool) => ({ k: 'pick', ask: t(`알맞은 ${nameOfCourse(C.id)}를 고르세요`.replace(/어\)를/, '어)를'), `Choose the ${nameOfCourse(C.id)}`), q: w[1], a: w[0], to: 1, o: shuffle([w[0], ...others(w, pool, 0)]), w }),
   hear: (w, pool) => ({ ...Q.mean(w, pool), ask0: Q.mean(w, pool).ask, ask: t('듣고 뜻을 고르세요', 'Listen and choose the meaning'), hear: 1 }),
   // 듣기: 소리를 낼 수 없는 기기에서는 ask0과 글을 보여 준다
   spot: (w, pool) => ({ ...Q.word(w, pool), ask0: Q.word(w, pool).ask, ask: t('들은 말을 고르세요', 'Which word do you hear?'), say: says(w[0]), hear: 1 }),
@@ -71,9 +71,9 @@ const Q = {
   hearBuild: (s, pool) => { const q = Q.build(s, pool); return { ...q, ask0: q.ask, ask: t('들은 문장을 만드세요', 'Build the sentence you hear'), say: says(s[0]), hear: 1 }; },
   type: (w, pool) => {
     const a = says(w[0]);
-    if (C.id === 'ko' ? a.replaceAll(' ', '').length > 6 : a.length > 22) return Q.word(w, pool);
-    if (C.id !== 'ko' && letters(w[0])) return [...a].length < 2 || [...a].length > 12 ? Q.word(w, pool) : { k: 'build', ask: t('글자를 차례로 놓아 낱말을 쓰세요', 'Spell the word'), q: w[1], a: [...a].join('|'), t: shuffle([...a]), sep: '|', w };
-    return { k: 'type', ask: t(`${C.id === 'ko' ? '한국어' : nameOfCourse(C.id)}로 쓰세요`, `Write it in ${nameOfCourse(C.id)}`), q: w[1], hint: C.id === 'ko' ? `첫소리: ${cho(w[0])}` : t('첫 글자: ', 'Starts with: ') + a.replace(/(\S)\S*/g, '$1…'), a, w };
+    if (a.length > 22) return Q.word(w, pool);
+    if (letters(w[0])) return [...a].length < 2 || [...a].length > 12 ? Q.word(w, pool) : { k: 'build', ask: t('글자를 차례로 놓아 낱말을 쓰세요', 'Spell the word'), q: w[1], a: [...a].join('|'), t: shuffle([...a]), sep: '|', w };
+    return { k: 'type', ask: t(`${nameOfCourse(C.id)}로 쓰세요`, `Write it in ${nameOfCourse(C.id)}`), q: w[1], hint: t('첫 글자: ', 'Starts with: ') + a.replace(/(\S)\S*/g, '$1…'), a, w };
   },
   match: ws => { const p = uniq(uniq(ws, x => x[1]), x => plain(x[0])).slice(0, 5); return { k: 'match', ask: t('짝을 맞추세요', 'Match the pairs'), p, r: shuffle(p.map((_, i) => i)) }; },
   build: (s, pool, gist) => {
@@ -81,7 +81,7 @@ const Q = {
     return { k: 'build', ask: gist || s[2] ? t('말을 바른 차례로 놓으세요', 'Put the words in order') : t('이 문장을 만드세요', 'Build this sentence'), q: s[1], a: own.join('|'), t: shuffle([...w, ...(gist || s[2] ? [] : more)]), sep: '|', gap: C.cjk ? '' : ' ', s };
   },
   blank: (s, pool, ws) => {
-    const w = s[0].split(' '), stem = x => plain(x).replace(C.id === 'ko' ? /다$/ : /^(the|der|die|das|le|la|les|il|lo|el|los|las|o|a|os|as) |^l'/i, '');
+    const w = s[0].split(' '), stem = x => plain(x).replace(/^(the|der|die|das|le|la|les|il|lo|el|los|las|o|a|os|as) |^l'/i, '');
     let i = s[2] ? w.findIndex(x => x.toLowerCase().startsWith(s[2].split(' ')[0].toLowerCase())) : w.findIndex(x => ws.some(y => stem(y[0]).length > 1 && plain(x).toLowerCase().startsWith(stem(y[0]).toLowerCase())));
     if (i < 0) i = w.reduce((m, x, j) => plain(x).length > plain(w[m]).length ? j : m, 0);
     const bare = x => x.replace(/[.,!?，。？！、]+$/, ''), own = w.map(x => plain(bare(x))), rest = uniq(pool.filter(x => x !== s).flatMap(x => x[0].split(' ')).map(bare), plain).filter(x => x && !own.includes(plain(x)));
@@ -116,7 +116,7 @@ function makeSubject(sect, level, n) {
     const q = { k: g.k || (g.o ? 'pick' : 'type'), ask: g.ask || 'Choose the right answer', tip: sect.tip, ...g };
     if (g.o) q.o = shuffle(uniq([g.a, ...g.o].map(String))).slice(0), q.a = String(g.a);
     if (q.o?.length > 4) q.o = shuffle([q.a, ...q.o.filter(x => x !== q.a).slice(0, 3)]);
-    out.set(q.key || JSON.stringify([q.q, q.fig]), q);
+    const key = q.key || JSON.stringify([q.q, q.fig]); if (!out.has(key)) out.set(key, EN() ? q : koreanQ(q));
   }
   return [...out.values()];
 }
@@ -127,7 +127,7 @@ function makeTopic(id) {
   const from = u.all ? shuffle(u.mix) : k === 3 ? [u, u, ...shuffle(u.mix.slice(0, i + 1))] : [u];
   const each = Math.ceil(n / from.length), out = shuffle(from.flatMap(x => makeSubject(x, lv, from.length > 1 ? each : n)));
   const q = uniq([...out], x => x.key || JSON.stringify([x.q, x.fig])).slice(0, n);
-  return k === 2 ? q.map(x => ({ ...x, say: aloud([x.ask, x.q].filter(y => y && y !== 'Choose the right answer').join('. ')), loud: 1 })) : q;
+  return k === 2 ? q.map(x => ({ ...x, say: (EN() ? aloud : aloudKo)([x.ask, x.q].filter(y => y && y !== t('알맞은 답을 고르세요', 'Choose the right answer')).join('. ')), loud: 1 })) : q;
 }
 const make = id => C.subject ? makeTopic(id) : makeWords(id);
 function makeJump(n) {   // 건너뛸 자리의 바로 앞 내용에서 고루 낸다
@@ -162,11 +162,11 @@ function study(q) {
   const line = s => `<div class="eg">${sayBtn(says(s[0]))}<div><p>${word(s[0])}</p>${readLine(s[0])}<small>${esc(s[1])}</small></div></div>`;
   if (q.p) return `<p class="lead">${t('이 낱말들을 소리 내어 읽고 뜻을 익혀 보세요.', 'Read these words aloud and learn what they mean.')}</p>${q.p.map(line).join('')}`;
   if (q.w) {
-    const w = q.w, base = plain(w[0]).replace(C.id === 'ko' ? /다$/ : /^\S+ (?=\S+$)|^l'/, '').toLowerCase(), eg = unit(Math.max(0, L.id)).spool?.find(s => says(s[0]).toLowerCase().includes(base));
+    const w = q.w, base = plain(w[0]).replace(/^\S+ (?=\S+$)|^l'/, '').toLowerCase(), eg = unit(Math.max(0, L.id)).spool?.find(s => says(s[0]).toLowerCase().includes(base));
     return `<div class="term">${leo()}<div><p class="kr">${sayBtn(says(w[0]))}${word(w[0])}</p>${readLine(w[0])}<p>${esc(w[1])}</p></div></div>${q.and ? `<p class="lead">${esc(q.and)}</p>` : ''}${eg ? `<h3>${t('이렇게 써요', 'In a sentence')}</h3>${line(eg)}` : ''}`;
   }
   if (q.s) return `<p class="lead">${t('문장을 읽고 뜻을 살펴보세요.', 'Read the sentence and its meaning.')}</p>${line(q.s)}${unit(Math.max(0, L.id)).w ? `<h3>${t('이 세션의 말', 'Words in this section')}</h3><div class="toks">${unit(Math.max(0, L.id)).w.slice(0, 10).map(w => `<span class="tok">${word(w[0])}<small>${esc(w[1])}</small></span>`).join('')}</div>` : ''}`;
-  return `<div class="term">${leo()}<div>${q.tip.split('\n').map(x => `<p>${esc(x)}</p>`).join('')}</div></div>${q.eg ? `<h3>For this question</h3><p class="lead">${esc(q.eg)}</p>` : ''}`;
+  return `<div class="term">${leo()}<div>${q.tip.split('\n').map(x => `<p>${esc(x)}</p>`).join('')}</div></div>${q.eg ? `<h3>${t('이 문제는', 'For this question')}</h3><p class="lead">${esc(q.eg)}</p>` : ''}`;
 }
 const NUM = ['①', '②', '③', '④'];
 function solve(q, s) {
@@ -210,7 +210,6 @@ const flat = s => s.normalize('NFC').toLowerCase().replace(/[\s.,!?~·'’¿¡]/
 const soft = s => flat(s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/ß/g, 'ss').replace(/ł/gi, 'l').replace(/œ/g, 'oe'));
 function sameText(a, b) {
   if (C.subject) { const n = x => String(x).replace(/[\s,£]/g, '').replace('−', '-'); return n(a) !== '' && Number(n(a)) === Number(n(b)); }   // 수를 쓰는 답
-  if (C.id === 'ko') return flat(a) === flat(b);
   const bare = s => s.replace(/^(the|der|die|das|le|la|les|il|lo|i|gli|el|los|las|o|a|os|as|to) |^l['’]/i, '');
   return soft(a) === soft(b) || soft(bare(a.trim())) === soft(bare(b));   // 관사와 억양 부호를 빠뜨린 것은 맞게 보고 바른 꼴을 보여 준다
 }

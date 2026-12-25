@@ -10,7 +10,7 @@ a mãe | o pai | o irmão | a irmã | o filho | a filha | a avó | o avô | o ma
 Minha mãe está em casa | Este é meu irmão | Nossa avó tem oitenta anos | Eu amo minha família
 vermelho | azul | verde | amarelo | preto | branco | marrom | laranja | rosa | cinza
 A maçã é vermelha | O céu é azul | Eu gosto de verde | O gato é preto e branco
-a casa | o quarto | a cozinha | a porta | a janela | a mesa | a cadeira | a cama | a lâmpada | a chave
+a casa | o quarto | a cozinha | a porta | a janela | a mesa | a cadeira | a cama | a luminária | a chave
 A casa é grande | Onde está a chave? | O gato está debaixo da mesa | Abra a janela, por favor
 o cachorro | o gato | o pássaro | o cavalo | a vaca | o porco | o rato | o coelho | o urso | o leão
 O cachorro está dormindo | O pássaro está cantando | Eu tenho um gato | O leão é forte
@@ -45,9 +45,9 @@ Eu estou muito feliz | Você está com fome? | Ele está cansado hoje | Não ten
 a árvore | a flor | o rio | o mar | a floresta | a estrela | a lua | a terra | o fogo | o céu
 A floresta está silenciosa | A lua está brilhante esta noite | O rio é longo | Há muitas estrelas no céu
 a música | o filme | o jogo | o esporte | a canção | a dança | a imagem | o futebol | nadar | cozinhar
-Eu gosto de música | Nós jogamos futebol no domingo | Ela está cantando uma bela canção | Ele sabe nadar
+Eu gosto de música | Nós jogamos futebol aos domingos | Ela está cantando uma bela canção | Ele sabe nadar
 a segunda-feira | a terça-feira | a quarta-feira | a quinta-feira | a sexta-feira | o sábado | o domingo | o fim de semana
-Hoje é terça-feira | Eu não trabalho no sábado | Até sexta-feira
+Hoje é terça-feira | Eu não trabalho aos sábados | Até sexta-feira
 onze | doze | quinze | vinte | cinquenta | cem | mil | zero
 Eu tenho vinte anos | Há doze meses em um ano | Isto custa quinze euros
 quem | o que | onde | quando | por que | como | quanto | qual
@@ -61,13 +61,13 @@ Eu estou cortando a cebola | Nós precisamos de duas batatas | Os coelhos comem 
 janeiro | fevereiro | março | abril | maio | junho | julho | agosto | setembro | outubro | novembro | dezembro
 Meu aniversário é em maio | Faz frio em janeiro | A escola começa em setembro
 acordar | levantar-se | lavar-se | vestir-se | sair | voltar | descansar | deitar-se
-Eu me levanto às sete horas | Ela volta à noite | Nós descansamos no domingo
+Eu me levanto às sete horas | Ela volta à noite | Nós descansamos aos domingos
 a Coreia | o Japão | a China | a França | a Alemanha | a Itália | a Espanha | a Polônia | a Inglaterra | a Índia
 Eu venho da Coreia | Eles moram na Alemanha | A Itália é um país bonito
 o castelo | a torre | a ponte | o palácio | o teatro | a fábrica | o restaurante | o correio
 A ponte é velha | A torre é muito alta | Nós comemos em um restaurante
-a aldeia | o campo | a fazenda | o fazendeiro | a ovelha | a cabra | a galinha | a grama
-O fazendeiro trabalha no campo | A ovelha está comendo grama | A aldeia é pequena
+o vilarejo | o campo | a fazenda | o fazendeiro | a ovelha | a cabra | a galinha | a grama
+O fazendeiro trabalha no campo | A ovelha está comendo grama | O vilarejo é pequeno
 o selo | o envelope | o pacote | o endereço | o cartão-postal | o carteiro | enviar | receber
 Eu estou enviando um pacote | Qual é o seu endereço? | Ela está escrevendo um cartão-postal
 o rosto | o nariz | o cabelo | o dente | a língua | a bochecha | a barba | o sorriso
@@ -85,7 +85,7 @@ A toalha está limpa | Onde fica o banheiro? | Eu preciso de sabonete
 o prato | a xícara | a faca | o garfo | a colher | a panela | a garrafa | a tigela
 A faca está afiada | A xícara está vazia | Há quatro pratos na mesa
 limpar | lavar | varrer | consertar | abrir | fechar | sujo | limpo
-Eu limpo a casa no sábado | Ele está consertando a porta | O chão está sujo
+Eu limpo a casa aos sábados | Ele está consertando a porta | O chão está sujo
 o martelo | o prego | a serra | a chave de fenda | a corda | a escada | a agulha | a tesoura
 Eu preciso de um martelo | A escada é comprida | Onde está a tesoura?
 a madeira | o ferro | o ouro | a prata | a pedra | o vidro | a lã | o couro
@@ -129,7 +129,7 @@ O lago é fundo | A ilha fica longe | O deserto é seco
 a tempestade | o trovão | o relâmpago | a enchente | o terremoto | a neblina | o gelo | o arco-íris
 A tempestade está chegando | Eu tenho medo de trovão | O gelo é frio
 o planeta | o universo | o foguete | o astronauta | o telescópio | a luz | a escuridão | o satélite
-A terra é um planeta | O foguete está voando para a lua | A luz é forte
+A Terra é um planeta | O foguete está voando para a Lua | A luz é forte
 o experimento | o resultado | a energia | a máquina | a descoberta | o cientista | o laboratório | a eletricidade
 O experimento terminou | O cientista trabalha no laboratório | A máquina não funciona
 o rei | a rainha | a guerra | a paz | a batalha | a espada | o império | o século
@@ -137,4 +137,4 @@ O rei tem uma espada | Nós queremos paz | A guerra foi longa
 a verdade | a liberdade | a justiça | a beleza | a sabedoria | a memória | o sonho | a sorte
 Eu tive um sonho | A liberdade é importante | Diga-me a verdade
 sempre | nunca | muitas vezes | às vezes | raramente | já | em breve | de novo
-Eu sempre bebo café de manhã | Ele nunca come carne | Até logo
+Eu sempre bebo café de manhã | Ele nunca come carne | Até breve

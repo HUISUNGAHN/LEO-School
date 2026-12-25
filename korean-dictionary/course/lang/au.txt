@@ -50,7 +50,7 @@ ute = pick-up truck = 소형 짐차 = The dog rides in the ute
 milk bar = small corner shop = 동네 구멍가게 = Buy bread at the milk bar
 op shop = charity shop = 자선 중고 가게 = I found this at an op shop
 uni = university = 대학교 = She is studying at uni
-footpath = pavement = 인도 = Ride on the road, not the footpath
+footpath = pavement = 인도 = The footpath is wet after the rain
 the city = the town centre = 시내 = I work in the city
 beach break = waves over sand = 모랫바닥에서 부서지는 파도 = This beach break is good for surfing
 # In the bush = 자연 속
@@ -61,7 +61,7 @@ creek = stream = 개울 = The creek is dry in summer
 station = very large farm = 아주 큰 목장 = He works on a cattle station
 paddock = field = 목초지 = The horses are in the paddock
 swag = roll-up bed for camping = 야영용 침낭 = I slept in a swag
-billy = metal pot for boiling water = 야영용 물통 = Put the billy on the fire
+billy = metal pot for boiling water = 야영용 주전자 = Put the billy on the fire
 bushwalking = hiking = 야외 걷기 = We go bushwalking every weekend
 bushfire = wildfire = 산불 = The bushfire is under control
 # Animals = 동물

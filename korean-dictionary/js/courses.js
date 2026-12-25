@@ -1,6 +1,7 @@
 /* 코스 목록과 기본어. 화면 글은 t('한국어', 'English')로 고른다. */
 const EN = () => P.base === 'en';
 const t = (ko, en) => EN() ? en : ko;
+const SITE = () => t('리오 스쿨', 'LEO SCHOOL');
 const plain = s => s.replace(/\{[^}]*\}/g, '');
 const reading = s => (s.match(/\{([^}]*)\}/g) || []).map(x => x.slice(1, -1)).join(' ');
 
@@ -10,12 +11,11 @@ const LANG = {
   fr: ['불어', 'French', 'FR', 'fr-FR'], de: ['독일어', 'German', 'DE', 'de-DE'], it: ['이탈리아어', 'Italian', 'IT', 'it-IT'], es: ['스페인어', 'Spanish', 'ES', 'es-ES'], pl: ['폴란드어', 'Polish', 'PL', 'pl-PL'],
   'zh-Hans': ['중국어(간체)', 'Chinese (Simplified)', '简', 'zh-CN'], 'zh-Hant': ['중국어(번체)', 'Chinese (Traditional)', '繁', 'zh-TW'], pt: ['포르투갈어', 'Portuguese', 'PT', 'pt-BR'],
   he: ['유대어(히브리어)', 'Hebrew', 'עב', 'he-IL'], la: ['라틴어', 'Latin', 'LA', 'it-IT'], ja: ['일본어', 'Japanese', '日', 'ja-JP'], kr: ['한국어', 'Korean', '한', 'ko-KR'],
-  ko: ['한국어 깊이 배우기', 'Korean', '한', 'ko-KR'],
   math: ['수학', 'Maths', '÷×'], music: ['음악', 'Music', '♪'], chess: ['체스', 'Chess', ico('play')], checkers: ['체커스', 'Checkers', ico('disc')], rummy: ['럼미', 'Rummy', 'A♠'],
 };
 const WORLD = ['fr', 'de', 'it', 'es', 'pl', 'zh-Hans', 'zh-Hant', 'pt', 'he', 'la', 'ja'];
-const LISTS = { ko: ['gb', 'us', 'in', 'au', ...WORLD, 'ko'], en: ['kr', 'us', 'in', 'au', ...WORLD, 'math', 'music', 'chess', 'checkers', 'rummy'] };
-const SUBJECT = ['math', 'music', 'chess', 'checkers', 'rummy'];
+const SUBJECT = ['music', 'math', 'chess', 'checkers', 'rummy'];   // 특별 코스
+const LISTS = { ko: ['gb', 'us', 'in', 'au', ...WORLD, ...SUBJECT], en: ['kr', 'us', 'in', 'au', ...WORLD, ...SUBJECT] };
 const nameOfCourse = id => LANG[id][EN() ? 1 : 0];
 // 지역 영어는 기본어에 따라 짜임이 달라 기록을 따로 둔다
 const storeKey = id => EN() && ['us', 'in', 'au'].includes(id) ? id + '-en' : id;
@@ -48,16 +48,12 @@ function split4(x, parts, nw, ns) {
 }
 function review(topics, k) { const w = topics.flatMap(x => x.w.filter((_, i) => i % 2 === k)), s = topics.flatMap(x => x.s.filter((_, i) => i % 2 === k)); return { t: again_(k + 1), w, s, pool: topics.flatMap(x => x.w), spool: topics.flatMap(x => x.s), dialect: topics[0].dialect }; }
 async function loadCourse(id) {
-  const base = { id, tag: SUBJECT.includes(id) ? 'en-GB' : LANG[id][3], cjk: /^(zh|ja)/.test(id), rtl: id === 'he', label: EN() ? ['Unit', 'Session'] : ['단원', '세션'] };
+  const base = { id, tag: SUBJECT.includes(id) ? t('ko-KR', 'en-GB') : LANG[id][3], cjk: /^(zh|ja)/.test(id), rtl: id === 'he', label: EN() ? ['Unit', 'Session'] : ['단원', '세션'] };
   const tens = a => Array.from({ length: 10 }, (_, i) => a.slice(i * 7, i * 7 + 7));
-  if (id === 'ko') {   // 75개 주제를 네 세션씩 나누면 꼭 300세션이다
-    const d = await file('course.json'), all = d.flatMap((x, i) => x.u.flatMap(u => split4({ t: u.t, tip: u.d, w: u.w, s: u.s, r: u.r, gist: i === 4 }, 4, k => u.w.slice(k * 5, k * 5 + 5), k => k < 3 ? u.s.slice(k * 2, k * 2 + 2) : u.s)));
-    return { ...base, units: Array.from({ length: 10 }, (_, i) => ({ t: `${d[i >> 1].t} ${i % 2 ? '②' : '①'}`, s: all.slice(i * 30, i * 30 + 30) })) };
-  }
   if (id === 'chess') BANK = await file('games/chess.json');
   if (SUBJECT.includes(id)) {
-    const all = SUBJECTS[id].flatMap(([, ...s]) => s.map(([x, tip, gen, a]) => ({ t: x, tip, gen, a })));
-    return { ...base, subject: true, units: tens(all).map((g, i) => ({ t: TEN[id][i], s: [...g.flatMap(x => [0, 1, 2, 3].map(k => ({ ...x, t: `${x.t} ${k + 1}`, lv: k * 2, mix: g }))), ...[0, 1].map(k => ({ t: again_(k + 1), tip: g.map(x => `${x.t}: ${x.tip.split('\n')[0]}`).join('\n'), lv: 5 + k, mix: g, all: true }))] })) };
+    const ko = EN() ? null : KO_SESSIONS[id].split('\n').map(l => l.split(/ = (.*)/)), all = SUBJECTS[id].flatMap(([, ...s]) => s).map(([x, tip, gen, a], i) => ({ t: ko ? ko[i][0] : x, tip: ko ? ko[i][1].replace(/~/g, '\n') : tip, gen, a }));
+    return { ...base, subject: true, units: tens(all).map((g, i) => ({ t: (ko ? KO_TEN : TEN)[id][i], s: [...g.flatMap(x => [0, 1, 2, 3].map(k => ({ ...x, t: `${x.t} ${k + 1}`, lv: k * 2, mix: g }))), ...[0, 1].map(k => ({ t: again_(k + 1), tip: g.map(x => `${x.t}: ${x.tip.split('\n')[0]}`).join('\n'), lv: 5 + k, mix: g, all: true }))] })) };
   }
   const b = await file('lang/base.json'), g = EN() ? 'en' : 'ko', L10 = ['us', 'in', 'au'].includes(id);
   if (L10 && EN()) {
@@ -73,17 +69,16 @@ async function loadCourse(id) {
   return { ...base, units: tens(topics).map((x, i) => ({ t: t(...TEN.lang[i]), s: [...x.flatMap(y => split4(y, 4)), review(x, 0), review(x, 1)] })) };
 }
 
-/* 기록은 c['v2:코스']에 적는다. 예전 짜임(3,500레슨, 한국어 750레슨)으로 배운 만큼은 처음 열 때 새 짜임의 같은 주제로 옮긴다. */
+/* 기록은 c['v2:코스']에 적는다. 예전 짜임(3,500레슨)으로 배운 만큼은 처음 열 때 새 짜임의 같은 주제로 옮긴다. */
 function record_(id) {
   const k = storeKey(id), key_ = 'v2:' + k; if (P.c[key_]) return P.c[key_];
   const out = Array(4500).fill('0'), old = P.c[k], fill = (from, size, part) => { for (let i = 0; i < Math.floor(size * part + 1e-9); i++) out[from + i] = '3'; };
   let skip = 0;
-  if (id === 'ko') { for (let i = 0; i < 75; i++) fill(i * 60, 60, Array.from({ length: 10 }, (_, j) => P.done[i * 10 + j] ? 1 : 0).reduce((x, y) => x + y) / 10); skip = (P.skip || 0) * 6; }
-  else if (old) {
+  if (old) {
     const place = i => k.endsWith('-en') ? [Math.floor(i / 14) * 900 + i % 14 * 30, 30] : [Math.floor(i / 7) * 450 + i % 7 * 60, 60];
     for (let i = 0; i < 70; i++) fill(...place(i), old.d.slice(i * 50, i * 50 + 50).replace(/0/g, '').length / 50);
     skip = old.skip ? Math.floor(place(Math.min(69, old.skip))[0] / 150) : 0;
   }
   return P.c[key_] = { d: out.join('').replace(/0+$/, ''), skip };
 }
-const doneOf = id => (P.c['v2:' + storeKey(id)] || (P.c[storeKey(id)] || id === 'ko' ? record_(id) : { d: '' })).d.replace(/0/g, '').length;
+const doneOf = id => (P.c['v2:' + storeKey(id)] || (P.c[storeKey(id)] ? record_(id) : { d: '' })).d.replace(/0/g, '').length;

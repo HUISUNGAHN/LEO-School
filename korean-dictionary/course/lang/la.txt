@@ -8,7 +8,7 @@ unus | duo | tres | quattuor | quinque | sex | septem | octo | novem | decem
 Duos liberos habeo | Tria mala sunt | Quinta hora est | Illa decem libros habet
 mater | pater | frater | soror | filius | filia | avia | avus | maritus | uxor
 Mater mea domi est | Hic est frater meus | Avia nostra octoginta annos nata est | Familiam meam amo
-ruber | caeruleus | viridis | flavus | niger | albus | fuscus | luteus | roseus | canus
+ruber | caeruleus | viridis | flavus | niger | albus | fuscus | aurantius | roseus | canus
 Malum rubrum est | Caelum caeruleum est | Color viridis mihi placet | Feles nigra et alba est
 domus | conclave | culina | ianua | fenestra | mensa | sella | lectus | lucerna | clavis
 Domus magna est | Ubi est clavis? | Feles sub mensa est | Aperi fenestram, quaeso
@@ -35,11 +35,11 @@ Rationem, quaeso | Ius calidum est | Indicem ciborum velim | Septima hora cenamu
 sinistrorsum | dextrorsum | recta | hic | ibi | prope | procul | septentrio | meridies | angulus
 Flecte sinistrorsum | Perge recta | Non procul hinc est | Taberna in angulo est
 caput | manus | pes | oculus | auris | os | cor | medicus | medicamentum | dolor
-Caput mihi dolet | Medico mihi opus est | Illa hodie aegrota est | Lava manus
+Caput mihi dolet | Medico mihi opus est | Illa hodie aegra est | Lava manus
 liber | stilus | charta | lectio | quaestio | responsum | verbum | lingua | probatio | classis
 Quaestionem habeo | Probatio difficilis est | Linguam novam discimus | Responsum rectum est
-officium | munus | collega | dominus | conventus | epistula | telephonum | computatrum | machinator | nosocoma
-Conventus nona hora incipit | Dominus meus benignus est | Illa in officio laborat | Epistulam scribo
+officium | munus | collega | praefectus | conventus | epistula | telephonum | computatrum | machinator | nosocoma
+Conventus nona hora incipit | Praefectus meus benignus est | Illa in officio laborat | Epistulam scribo
 laetus | tristis | fessus | iratus | timidus | esuriens | sitiens | amor | spes | gaudium
 Laetissimus sum | Esurisne? | Ille hodie fessus est | Noli timere
 arbor | flos | flumen | mare | silva | stella | luna | terra | ignis | caelum
@@ -91,7 +91,7 @@ Malleo mihi opus est | Scalae longae sunt | Ubi sunt forfices?
 lignum | ferrum | aurum | argentum | lapis | vitrum | lana | corium
 Mensa e ligno facta est | Anulus ex auro factus est | Ferrum grave est
 circulus | quadratum | triangulum | linea | rotundus | longus | brevis | latus
-Mensa rotunda est | Via lata est | Circulum pingo
+Mensa rotunda est | Via lata est | Circulum describo
 durus | mollis | gravis | levis | celer | tardus | plenus | vacuus
 Lapis durus est | Lagoena plena est | Testudo tarda est
 dare | capere | invenire | quaerere | ponere | portare | adiuvare | exspectare
@@ -135,6 +135,6 @@ Experimentum finitum est | Vir doctus in laboratorio laborat | Machina non opera
 rex | regina | bellum | pax | proelium | gladius | imperium | saeculum
 Rex gladium habet | Pacem volumus | Bellum longum erat
 veritas | libertas | iustitia | pulchritudo | sapientia | memoria | somnium | fortuna
-Somnium habui | Libertas magni momenti est | Dic mihi veritatem
+Somnium vidi | Libertas magni momenti est | Dic mihi veritatem
 semper | numquam | saepe | interdum | raro | iam | mox | iterum
 Mane semper cafeum bibo | Ille numquam carnem edit | Mox te videbo

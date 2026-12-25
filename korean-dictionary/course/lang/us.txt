@@ -106,10 +106,10 @@ defense = defence = 방어 = The team has a strong defense
 license = licence = 면허 = She lost her driver's license
 practice = practise = 연습하다 = I practice every day
 catalog = catalogue = 목록 = Look in the catalog
-dialog = dialogue = 대화 = The dialog is funny
+story = storey = 건물의 층 = Her office is on the second story
 gray = grey = 회색 = The sky is gray
 # Spelling: single and double letters = 철자 3
-traveling = travelling = 여행하기 = We are traveling next week
+traveling = travelling = 여행하는 = We are traveling next week
 canceled = cancelled = 취소된 = The game was canceled
 jewelry = jewellery = 장신구 = She sells jewelry
 pajamas = pyjamas = 잠옷 = He is still in his pajamas
@@ -132,7 +132,7 @@ y'all = you all = 너희 모두 = Are y'all coming to dinner?
 gotten = got = 얻은, 된 = It has gotten cold
 # People and work = 사람과 일
 mom = mum = 엄마 = My mom called me
-attorney = solicitor = 변호사 = Talk to your attorney
+attorney = lawyer = 변호사 = Talk to your attorney
 real estate agent = estate agent = 부동산 중개인 = The real estate agent showed us a house
 bartender = barman = 바텐더 = The bartender knows us
 mailman = postman = 우편집배원 = The mailman is here

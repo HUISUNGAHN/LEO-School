@@ -66,8 +66,8 @@
 אני מקוריאה{ani mikore'a} | הם גרים בגרמניה{hem garim begermanya} | איטליה היא ארץ יפה{italya hi eretz yafa}
 טירה{tira} | מגדל{migdal} | גשר{gesher} | ארמון{armon} | תיאטרון{te'atron} | מפעל{mif'al} | מסעדה{mis'ada} | דואר{do'ar}
 הגשר ישן{hagesher yashan} | המגדל גבוה מאוד{hamigdal gavoha me'od} | אנחנו אוכלים במסעדה{anachnu ochlim bemis'ada}
-כפר{kfar} | שדה{sade} | חווה{chava} | חקלאי{chakla'i} | כבשה{kivsa} | עז{ez} | תרנגולת{tarnegolet} | דשא{deshe}
-החקלאי עובד בשדה{hachakla'i oved basade} | הכבשה אוכלת דשא{hakivsa ochelet deshe} | הכפר קטן{hakfar katan}
+כפר{kfar} | שדה{sade} | חווה{chava} | חקלאי{chakla'i} | כבשה{kivsa} | עז{ez} | תרנגולת{tarnegolet} | עשב{esev}
+החקלאי עובד בשדה{hachakla'i oved basade} | הכבשה אוכלת עשב{hakivsa ochelet esev} | הכפר קטן{hakfar katan}
 בול{bul} | מעטפה{ma'atafa} | חבילה{chavila} | כתובת{ktovet} | גלויה{gluya} | דוור{davar} | לשלוח{lishlo'ach} | לקבל{lekabel}
 אני שולח חבילה{ani shole'ach chavila} | מה הכתובת שלך?{ma haktovet shelcha?} | היא כותבת גלויה{hi kotevet gluya}
 פנים{panim} | אף{af} | שיער{se'ar} | שן{shen} | לשון{lashon} | לחי{lechi} | זקן{zakan} | חיוך{chiyuch}
@@ -135,6 +135,6 @@
 מלך{melech} | מלכה{malka} | מלחמה{milchama} | שלום{shalom} | קרב{krav} | חרב{cherev} | אימפריה{imperya} | מאה שנים{me'a shanim}
 למלך יש חרב{lamelech yesh cherev} | אנחנו רוצים שלום{anachnu rotzim shalom} | המלחמה הייתה ארוכה{hamilchama hayta aruka}
 אמת{emet} | חופש{chofesh} | צדק{tzedek} | יופי{yofi} | חוכמה{chochma} | זיכרון{zikaron} | חלום{chalom} | מזל{mazal}
-חלמתי חלום{chalamti chalom} | חופש חשוב{chofesh chashuv} | תגיד לי את האמת{tagid li et ha'emet}
+חלמתי חלום{chalamti chalom} | החופש חשוב{hachofesh chashuv} | תגיד לי את האמת{tagid li et ha'emet}
 תמיד{tamid} | אף פעם{af pa'am} | לעתים קרובות{le'itim krovot} | לפעמים{lif'amim} | לעתים רחוקות{le'itim rechokot} | כבר{kvar} | בקרוב{bekarov} | שוב{shuv}
 אני תמיד שותה קפה בבוקר{ani tamid shote kafe baboker} | הוא אף פעם לא אוכל בשר{hu af pa'am lo ochel basar} | נתראה בקרוב{nitra'e bekarov}

@@ -121,7 +121,7 @@ Das Gemälde ist berühmt | Ich lese einen langen Roman | Die Geschichte ist wah
 der Elefant | der Tiger | der Affe | der Wolf | der Fuchs | der Hirsch | die Schlange | die Giraffe
 Der Elefant ist sehr groß | Der Wolf lebt im Wald | Der Affe frisst eine Banane
 der Fisch | der Wal | der Delfin | der Hai | die Krabbe | die Biene | die Ameise | der Schmetterling
-Der Wal lebt im Meer | Die Biene ist auf der Blume | Der Schmetterling ist schön
+Der Wal lebt im Meer | Die Biene sitzt auf der Blume | Der Schmetterling ist schön
 das Blatt | die Wurzel | der Samen | der Ast | die Rose | der Garten | wachsen | die Eiche
 Die Blätter sind grün | Im Garten gibt es Rosen | Der Baum wächst
 die Insel | der See | die Wüste | das Tal | der Hügel | die Küste | der Wasserfall | die Höhle

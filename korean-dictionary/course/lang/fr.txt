@@ -1,5 +1,5 @@
 salut | au revoir | s'il vous plaît | merci | oui | non | désolé | bonjour | bonne nuit | le nom
-Bonjour, comment allez-vous ? | Je vais bien, merci | Je m'appelle Leo | Enchanté de vous rencontrer
+Bonjour, comment allez-vous ? | Je vais bien, merci | Je m'appelle Leo | Enchanté de faire votre connaissance
 l'homme | la femme | le garçon | la fille | l'ami | l'enfant | le professeur | l'étudiant | le voisin | la personne
 Le garçon est mon ami | La femme est professeure | Je suis étudiant | Qui est cet homme ?
 l'eau | le pain | le lait | le café | le thé | la pomme | l'œuf | le riz | la viande | le fromage
@@ -10,7 +10,7 @@ la mère | le père | le frère | la sœur | le fils | la fille | la grand-mère
 Ma mère est à la maison | C'est mon frère | Notre grand-mère a quatre-vingts ans | J'aime ma famille
 rouge | bleu | vert | jaune | noir | blanc | marron | orange | rose | gris
 La pomme est rouge | Le ciel est bleu | J'aime le vert | Le chat est noir et blanc
-la maison | la chambre | la cuisine | la porte | la fenêtre | la table | la chaise | le lit | la lampe | la clé
+la maison | la pièce | la cuisine | la porte | la fenêtre | la table | la chaise | le lit | la lampe | la clé
 La maison est grande | Où est la clé ? | Le chat est sous la table | Ouvrez la fenêtre, s'il vous plaît
 le chien | le chat | l'oiseau | le cheval | la vache | le cochon | la souris | le lapin | l'ours | le lion
 Le chien dort | L'oiseau chante | J'ai un chat | Le lion est fort
@@ -129,12 +129,12 @@ Le lac est profond | L'île est loin | Le désert est sec
 la tempête | le tonnerre | l'éclair | l'inondation | le tremblement de terre | le brouillard | la glace | l'arc-en-ciel
 La tempête arrive | J'ai peur du tonnerre | La glace est froide
 la planète | l'univers | la fusée | l'astronaute | le télescope | la lumière | l'obscurité | le satellite
-La terre est une planète | La fusée vole vers la lune | La lumière est forte
+La Terre est une planète | La fusée vole vers la Lune | La lumière est forte
 l'expérience | le résultat | l'énergie | la machine | la découverte | le scientifique | le laboratoire | l'électricité
 L'expérience est terminée | Le scientifique travaille au laboratoire | La machine ne marche pas
 le roi | la reine | la guerre | la paix | la bataille | l'épée | l'empire | le siècle
 Le roi a une épée | Nous voulons la paix | La guerre a été longue
 la vérité | la liberté | la justice | la beauté | la sagesse | la mémoire | le rêve | la chance
 J'ai fait un rêve | La liberté est importante | Dites-moi la vérité
-toujours | jamais | souvent | parfois | rarement | déjà | bientôt | encore
+toujours | jamais | souvent | parfois | rarement | déjà | bientôt | de nouveau
 Je bois toujours du café le matin | Il ne mange jamais de viande | À bientôt

@@ -52,7 +52,7 @@ PUNCT = re.compile(r'[，。？！]')
 NEUTRAL = dict(x.split(':') for x in """谢谢:xiè xie|对不起:duì bu qǐ|早上:zǎo shang|早上好:zǎo shang hǎo|晚上:wǎn shang|名字:míng zi|朋友:péng you|学生:xué sheng|丈夫:zhàng fu|妻子:qī zi
 窗户:chuāng hu|穿衣服:chuān yī fu|休息:xiū xi|护士:hù shi|月亮:yuè liang|头发:tóu fa|眼睛:yǎn jing|聪明:cōng ming|叔叔:shū shu|告诉:gào su|知道:zhī dao|故事:gù shi|星星:xīng xing|狐狸:hú li
 胡萝卜:hú luó bo|红萝卜:hóng luó bo|葡萄:pú tao|蘑菇:mó gu|咳嗽:ké sou|认识:rèn shi|喜欢:xǐ huan|戒指:jiè zhi|脏:zāng|跑得:pǎo de|清楚:qīng chu|消息:xiāo xi|运气:yùn qi|哪里:nǎ li|这里:zhè li|那里:nà li
-什么时候:shén me shí hou|有时候:yǒu shí hou|钥匙:yào shi|便宜:pián yi|舌头:shé tou|石头:shí tou|木头:mù tou|老鼠:lǎo shǔ|牙齿:yá chǐ|桌子上:zhuō zi shang|街上:jiē shang|墙上:qiáng shang|沙发上:shā fā shang|花上:huā shang|天上:tiān shang|那只:nà zhī|睡觉:shuì jiào""".replace('\n', '|').split('|'))
+什么时候:shén me shí hou|有时候:yǒu shí hou|钥匙:yào shi|便宜:pián yi|舌头:shé tou|石头:shí tou|木头:mù tou|老鼠:lǎo shǔ|牙齿:yá chǐ|桌子上:zhuō zi shang|街上:jiē shang|墙上:qiáng shang|沙发上:shā fā shang|花上:huā shang|天上:tiān shang|那只:nà zhī|睡觉:shuì jiào|耳朵:ěr duo|玻璃:bō li|玻璃杯:bō li bēi|玫瑰:méi gui|金子:jīn zi""".replace('\n', '|').split('|'))
 twp, hans = OpenCC('s2tw'), OpenCC('t2s')
 # 번체 코스는 대만에서 쓰는 낱말로 바꾼다
 TAIWAN = [x.split('=') for x in '早上好=早安 利奥=里歐 奶酪=乳酪 橙子=柳橙 橙色=橘色 土豆=馬鈴薯 西红柿=番茄 胡萝卜=紅蘿蔔 卷心菜=高麗菜 连衣裙=洋裝 公共汽车=公車 自行车=腳踏車 出租车=計程車 晚点=誤點 酒店=飯店 账单=帳單 结账=結帳 圆珠笔=原子筆 螺丝刀=螺絲起子 剃须刀=刮鬍刀 互联网=網際網路 屏幕=螢幕 文件=檔案 信息=訊息 宇航员=太空人 邮递员=郵差 意大利=義大利 拐角=轉角 药店=藥局 账户=帳戶'.split()]
@@ -61,7 +61,7 @@ TAIWAN = [x.split('=') for x in '早上好=早安 利奥=里歐 奶酪=乳酪 �
 def taiwan(t):
     for a, b in TAIWAN:
         t = t.replace(a, b)
-    return re.sub('鍾', '鐘', twp.convert(t)).replace('管絃', '管弦')
+    return re.sub('鍾', '鐘', twp.convert(t)).replace('管絃', '管弦').replace('裡歐', '里歐').replace('海里', '海裡')
 
 
 def pinyin(token):
@@ -70,6 +70,8 @@ def pinyin(token):
         return token
     key = hans.convert(core)
     p = NEUTRAL[key].split(' ') if key in NEUTRAL else lazy_pinyin(key, style=Style.TONE)
+    if len(key) > 1 and key[-1] == '里' and len(p) == len(key):
+        p[-1] = 'li'  # '안'을 뜻하는 里는 가볍게 읽는다
     # 병음은 사전 표기를 따라 성조 변화를 적지 않는다
     p = [{'一': 'yī', '不': 'bù'}.get(c, x) if key not in NEUTRAL else x for c, x in zip(key, p)] if len(p) == len(key) else p
     out = p[0] + ''.join(("'" if x[0] in 'aāáǎàeēéěèoōóǒò' else '') + x for x in p[1:])
@@ -81,7 +83,8 @@ zh = lambda t: ' '.join(pinyin(x) for x in t.split(' '))
 
 def romaja(t):
     # 꾸러미가 하지 않는 비음화와 유음화를 국어의 로마자 표기법에 맞게 보탠다
-    r = Romanizer(t).romanize()
+    r = Romanizer(t.replace('읽고', '일고').replace('알약', '알략').replace('~', '')).romanize().strip()
+    r = re.sub(r'(?<=[kpt])h', '', r) if re.search(r'[가-힣]*[^가-힣]?[하한합]', t) else r  # 용언의 ㅎ은 앞 받침과 어울려 거센소리가 된다
     for a, b in (('ngr', 'ngn'), ('lr', 'll'), ('k(?=[nm])', 'ng'), ('p(?=[nm])', 'm'), ('t(?=[nm])', 'n')):
         r = re.sub(a, b, r)
     return f'{t}{{{r}}}'

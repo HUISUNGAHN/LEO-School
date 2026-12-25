@@ -9,13 +9,13 @@ function boardHtml(cell, { sel, said, a = [], tap, hl = [], flip } = {}) {
     return tap ? `<button class="${cls}" data-sq="${s}" ${said ? 'disabled' : ''} aria-label="${s}${label ? ', ' + label : ''}">${edge}${inner}</button>` : `<div class="${cls}">${edge}${inner}</div>`;
   }).join('')}</div>`;
 }
-const chessCell = b => i => b[i] === '.' ? ['', ''] : [`<b class="man ${Chess.white(b[i]) ? 'w' : 'k'}">${GLYPH[b[i].toLowerCase()]}</b>`, `${Chess.white(b[i]) ? 'white' : 'black'} ${PIECE[b[i].toLowerCase()]}`];
-const discCell = b => i => b[i] ? [`<b class="disc ${b[i] > 0 ? 'me' : 'you'}">${Math.abs(b[i]) === 2 ? '♛' : ''}</b>`, `${b[i] > 0 ? 'red' : 'black'} ${Math.abs(b[i]) === 2 ? 'king' : 'man'}`] : ['', ''];
+const chessCell = b => i => b[i] === '.' ? ['', ''] : [`<b class="man ${Chess.white(b[i]) ? 'w' : 'k'}">${GLYPH[b[i].toLowerCase()]}</b>`, (n => t(`${Chess.white(b[i]) ? '백' : '흑'} ${toKo(n)}`, `${Chess.white(b[i]) ? 'white' : 'black'} ${n}`))(PIECE[b[i].toLowerCase()])];
+const discCell = b => i => b[i] ? [`<b class="disc ${b[i] > 0 ? 'me' : 'you'}">${Math.abs(b[i]) === 2 ? '♛' : ''}</b>`, t(`${b[i] > 0 ? '빨강' : '검정'} ${Math.abs(b[i]) === 2 ? '왕' : '말'}`, `${b[i] > 0 ? 'red' : 'black'} ${Math.abs(b[i]) === 2 ? 'king' : 'man'}`)] : ['', ''];
 const cardHtml = (c, { act, on } = {}) => { const tag = act ? 'button' : 'span'; return `<${tag} class="card-p ${'HD'.includes(Rummy.suit(c)) ? 'rd' : ''}" ${act ? `data-${act}="${c}" aria-pressed="${!!on}"` : ''}>${Rummy.name(c)}</${tag}>`; };
 Object.assign(FIG, {
   chess: ({ fen, hl }, tap) => boardHtml(chessCell(Chess.parse(fen).b), { ...tap, tap: !!tap, hl }),
   checkers: ({ b, hl }, tap) => boardHtml(discCell(b), { ...tap, tap: !!tap, hl }),
-  cards: ({ rows }) => `<div class="rows">${rows.map(([name, cs]) => `<div>${name ? `<small>${esc(name)}</small>` : ''}<p>${cs.map(c => cardHtml(c)).join('')}</p></div>`).join('')}</div>`,
+  cards: ({ rows }) => `<div class="rows">${rows.map(([name, cs]) => `<div>${name ? `<small>${esc(t(toKo(name), name))}</small>` : ''}<p>${cs.map(c => cardHtml(c)).join('')}</p></div>`).join('')}</div>`,
 });
 // 조건에 맞는 문제가 나올 때까지 되풀이하고, 끝내 안 나오면 쉬운 문제로 바꾼다
 const until = (f, back) => { for (let i = 0; i < 40; i++) { const q = f(i); if (q) return q; } return back(); };

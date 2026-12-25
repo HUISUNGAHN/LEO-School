@@ -165,7 +165,7 @@ const GEN = {
     return { ask: num ? 'Work out the answer' : 'Choose the right answer', key: q + r, q, a: num ? dec(r) : r, o: num ? near(r) : o, eg };
   },
   music: ([f, ...a], v) => MUSIC[f](a, v),
-  fact: ([l, ask, back]) => factQ(FACTS[l], ask, back),
+  fact: ([l, ask, back]) => factQ((EN() ? FACTS : KO_LIST)[l], ask, back),
 };
 const row = g => (title, tip, ...a) => [title, tip, g, a];
 const facts = (title, tip, l, ask = 'What does this mean?', back = 'Which one is described here?') => [title, tip, 'fact', [l, ask, back]];
@@ -200,10 +200,10 @@ const noteHead = (x, y, k, down) => {
 };
 const REST = { 'whole note': '<path d="M-14 -10h28" stroke="currentColor" stroke-width="1.8"/><rect x="-8" y="-10" width="16" height="7" fill="currentColor"/>', 'half note': '<path d="M-14 0h28" stroke="currentColor" stroke-width="1.8"/><rect x="-8" y="-7" width="16" height="7" fill="currentColor"/>', 'quarter note': `<path d="M-4 -20l8 11-7 8 8 11q-10-5-7 6" ${INK.replace('1.8', '3')}/>`, 'eighth note': `<circle cx="-4" cy="-9" r="3.5" fill="currentColor"/><path d="M-4 -7q7 1 10-5L-1 14" ${INK}/>`, 'sixteenth note': `<circle cx="-4" cy="-9" r="3.5" fill="currentColor"/><circle cx="-7" cy="1" r="3.5" fill="currentColor"/><path d="M-4 -7q7 1 10-5L-1 18M-7 3q7 1 10-5" ${INK}/>` };
 const FIG = {
-  rhythm: ({ n }) => `<svg class="fig" viewBox="0 0 ${n.length * 52 + 20} 80" role="img" aria-label="${n.map(([k, dot, rest]) => (dot ? 'dotted ' : '') + (rest ? k.replace('note', 'rest') : k)).join(', ')}">${n.map(([k, dot, rest], i) => { const x = 36 + 52 * i; return rest ? `<g transform="translate(${x} 42)">${REST[k]}</g>` : noteHead(x, 58, k) + (dot ? `<circle cx="${x + 16}" cy="56" r="2.6" fill="currentColor"/>` : ''); }).join('')}</svg>`,
+  rhythm: ({ n }) => `<svg class="fig" viewBox="0 0 ${n.length * 52 + 20} 80" role="img" aria-label="${n.map(([k, dot, rest]) => (dot ? t('점', 'dotted ') : '') + (x => t(toKo(x), x))(rest ? k.replace('note', 'rest') : k)).join(', ')}">${n.map(([k, dot, rest], i) => { const x = 36 + 52 * i; return rest ? `<g transform="translate(${x} 42)">${REST[k]}</g>` : noteHead(x, 58, k) + (dot ? `<circle cx="${x + 16}" cy="56" r="2.6" fill="currentColor"/>` : ''); }).join('')}</svg>`,
   staff: ({ clef, n }) => {
     const low = stepOf(LINE[clef][0]), y = s => 88 - (s - low) * 6, w = 140 + 56 * n.length;
-    return `<svg class="fig" viewBox="0 0 ${w} 130" role="img" aria-label="${clef} staff">${[0, 1, 2, 3, 4].map(i => `<path d="M4 ${88 - 12 * i}H${w - 4}" stroke="currentColor" stroke-width="1.4"/>`).join('')}<text x="12" y="${clef === 'treble' ? 84 : 72}" font-size="${clef === 'treble' ? 52 : 42}" fill="currentColor" class="clef">${clef === 'treble' ? '𝄞' : '𝄢'}</text><text x="8" y="126" font-size="13" fill="currentColor">${clef} clef</text>${n.map((x, i) => {
+    return `<svg class="fig" viewBox="0 0 ${w} 130" role="img" aria-label="${t(`${toKo(clef)}표 오선`, `${clef} staff`)}">${[0, 1, 2, 3, 4].map(i => `<path d="M4 ${88 - 12 * i}H${w - 4}" stroke="currentColor" stroke-width="1.4"/>`).join('')}<text x="12" y="${clef === 'treble' ? 84 : 72}" font-size="${clef === 'treble' ? 52 : 42}" fill="currentColor" class="clef">${clef === 'treble' ? '𝄞' : '𝄢'}</text><text x="8" y="126" font-size="13" fill="currentColor">${t(`${toKo(clef)}표`, `${clef} clef`)}</text>${n.map((x, i) => {
       const s = stepOf(x), cx = 104 + 56 * i, extra = []; for (let k = low - 2; k >= s; k -= 2) extra.push(y(k)); for (let k = low + 10; k <= s; k += 2) extra.push(y(k));
       return extra.map(v => `<path d="M${cx - 14} ${v}h28" stroke="currentColor" stroke-width="1.4"/>`).join('') + noteHead(cx, y(s), 'quarter note', s >= low + 4);
     }).join('')}</svg>`;
@@ -211,9 +211,9 @@ const FIG = {
   keys: ({ on, from = [], wide }) => {
     const white = [], black = []; for (let i = 60, x = 0; i <= (wide ? 83 : 71); i++) if ([1, 3, 6, 8, 10].includes(i % 12)) black.push([i, x * 34 - 11]); else white.push([i, x++ * 34]);
     const c = (i, base) => on.includes(i) ? '#1c9ade' : from.includes(i) ? '#ffc800' : base;
-    return `<svg class="fig" viewBox="-2 -2 ${white.length * 34 + 4} 124" role="img" aria-label="piano keyboard">${white.map(([i, x]) => `<rect x="${x}" width="34" height="120" rx="4" fill="${c(i, '#fff')}" stroke="#777"/>`).join('')}${black.map(([i, x]) => `<rect x="${x}" width="22" height="74" rx="3" fill="${c(i, '#222')}" stroke="#222"/>`).join('')}</svg>`;
+    return `<svg class="fig" viewBox="-2 -2 ${white.length * 34 + 4} 124" role="img" aria-label="${t('피아노 건반', 'piano keyboard')}">${white.map(([i, x]) => `<rect x="${x}" width="34" height="120" rx="4" fill="${c(i, '#fff')}" stroke="#777"/>`).join('')}${black.map(([i, x]) => `<rect x="${x}" width="22" height="74" rx="3" fill="${c(i, '#222')}" stroke="#222"/>`).join('')}</svg>`;
   },
-  tune: ({ n }) => `<button class="listen" data-tune="${esc(JSON.stringify(n))}">${ico('say')}Play the sound</button>`,
+  tune: ({ n }) => `<button class="listen" data-tune="${esc(JSON.stringify(n))}">${ico('say')}${t('소리 듣기', 'Play the sound')}</button>`,
 };
 let audio = null;
 function playTune(json) {

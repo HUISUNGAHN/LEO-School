@@ -61,7 +61,7 @@ Corto la cebolla | Necesitamos dos patatas | Los conejos comen zanahorias
 enero | febrero | marzo | abril | mayo | junio | julio | agosto | septiembre | octubre | noviembre | diciembre
 Mi cumpleaños es en mayo | En enero hace frío | La escuela empieza en septiembre
 despertarse | levantarse | lavarse | vestirse | salir | volver | descansar | acostarse
-Me levanto a las siete | Ella vuelve por la tarde | Descansamos el domingo
+Me levanto a las siete | Ella vuelve por la tarde | Descansamos los domingos
 Corea | Japón | China | Francia | Alemania | Italia | España | Polonia | Inglaterra | India
 Vengo de Corea | Ellos viven en Alemania | Italia es un país hermoso
 el castillo | la torre | el puente | el palacio | el teatro | la fábrica | el restaurante | la oficina de correos
@@ -97,7 +97,7 @@ La piedra es dura | La botella está llena | La tortuga es lenta
 dar | tomar | encontrar | buscar | poner | llevar | ayudar | esperar
 ¿Puede ayudarme? | Espero el autobús | Ella lleva un bolso pesado
 el cumpleaños | la boda | la fiesta | la tarta | la vela | el invitado | la invitación | la Navidad
-Hoy es mi cumpleaños | Los invitados llegan | La tarta está dulce
+Hoy es mi cumpleaños | Los invitados llegan | La tarta es dulce
 el cocinero | el panadero | el abogado | el soldado | el pintor | el escritor | el cantante | el juez
 El panadero hace pan | Mi tío es abogado | El escritor escribe un libro
 el tío | la tía | el primo | el sobrino | la sobrina | el nieto | los padres | el bebé
@@ -111,7 +111,7 @@ La policía busca al ladrón | El hombre es inocente | La ley es clara
 el periódico | la revista | las noticias | el periodista | la radio | la televisión | el anuncio | el programa
 Leo el periódico cada mañana | Mi padre ve la televisión | Las noticias son buenas
 internet | la pantalla | el teclado | la contraseña | el archivo | el mensaje | la batería | el robot
-He olvidado mi contraseña | La batería está vacía | Ella escribe un mensaje
+He olvidado mi contraseña | La batería está descargada | Ella escribe un mensaje
 el balón | el equipo | el jugador | ganar | perder | correr | el tenis | la carrera
 Nuestro equipo ha ganado | Él corre rápido | El jugador tiene el balón
 el piano | la guitarra | el violín | el tambor | la flauta | la trompeta | el concierto | la orquesta
@@ -127,9 +127,9 @@ Las hojas son verdes | Hay rosas en el jardín | El árbol crece
 la isla | el lago | el desierto | el valle | la colina | la costa | la cascada | la cueva
 El lago es profundo | La isla está lejos | El desierto es seco
 la tormenta | el trueno | el relámpago | la inundación | el terremoto | la niebla | el hielo | el arcoíris
-La tormenta llega | Tengo miedo del trueno | El hielo está frío
+La tormenta llega | Tengo miedo a los truenos | El hielo está frío
 el planeta | el universo | el cohete | el astronauta | el telescopio | la luz | la oscuridad | el satélite
-La tierra es un planeta | El cohete vuela a la luna | La luz es fuerte
+La Tierra es un planeta | El cohete vuela a la Luna | La luz es fuerte
 el experimento | el resultado | la energía | la máquina | el descubrimiento | el científico | el laboratorio | la electricidad
 El experimento ha terminado | El científico trabaja en el laboratorio | La máquina no funciona
 el rey | la reina | la guerra | la paz | la batalla | la espada | el imperio | el siglo

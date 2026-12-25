@@ -3,7 +3,7 @@ Buongiorno, come sta? | Sto bene, grazie | Mi chiamo Leo | Piacere di conoscerla
 l'uomo | la donna | il ragazzo | la ragazza | l'amico | il bambino | l'insegnante | lo studente | il vicino | la persona
 Il ragazzo è mio amico | La donna è un'insegnante | Io sono uno studente | Chi è quell'uomo?
 l'acqua | il pane | il latte | il caffè | il tè | la mela | l'uovo | il riso | la carne | il formaggio
-Io bevo l'acqua | Lei mangia una mela | Vogliamo caffè e pane | Lui non beve latte
+Io bevo acqua | Lei mangia una mela | Vogliamo caffè e pane | Lui non beve latte
 uno | due | tre | quattro | cinque | sei | sette | otto | nove | dieci
 Ho due figli | Ci sono tre mele | Sono le cinque | Lei ha dieci libri
 la madre | il padre | il fratello | la sorella | il figlio | la figlia | la nonna | il nonno | il marito | la moglie
@@ -26,7 +26,7 @@ la città | la strada | il negozio | la scuola | l'ospedale | la banca | il parc
 La banca è vicino al parco | Andiamo al museo | La scuola è in questa strada | C'è un ospedale qui?
 la macchina | l'autobus | il treno | la bicicletta | l'aereo | la nave | il taxi | la stazione | il biglietto | l'autista
 Il treno è in ritardo | Vado al lavoro in autobus | Un biglietto per Parigi, per favore | Dov'è la stazione?
-l'aeroporto | l'albergo | il passaporto | la valigia | la mappa | la spiaggia | la montagna | il paese | la vacanza | la macchina fotografica
+l'aeroporto | l'albergo | il passaporto | la valigia | la mappa | la spiaggia | la montagna | il paese | le vacanze | la macchina fotografica
 Ho perso il passaporto | L'albergo è vicino al mare | Domani viaggiamo | Ho bisogno di una mappa
 i soldi | il prezzo | il mercato | economico | costoso | nuovo | vecchio | grande | piccolo | il regalo
 Quanto costa questo? | È troppo costoso | Compro un regalo | Ha qualcosa di più piccolo?
@@ -80,8 +80,8 @@ alto | basso | giovane | vecchio | bello | forte | intelligente | gentile
 Mio fratello è alto | L'insegnante è gentile | Sua figlia è intelligente
 il divano | l'armadio | la libreria | lo specchio | il tappeto | la tenda | la scrivania | l'orologio
 Lo specchio è sulla parete | Sono seduto sul divano | L'orologio è vecchio
-il sapone | l'asciugamano | lo spazzolino | la doccia | la vasca da bagno | il pettine | il gabinetto | il rasoio
-L'asciugamano è pulito | Dov'è il gabinetto? | Ho bisogno del sapone
+il sapone | l'asciugamano | lo spazzolino | la doccia | la vasca da bagno | il pettine | il bagno | il rasoio
+L'asciugamano è pulito | Dov'è il bagno? | Ho bisogno di sapone
 il piatto | la tazza | il coltello | la forchetta | il cucchiaio | la pentola | la bottiglia | la ciotola
 Il coltello è affilato | La tazza è vuota | Ci sono quattro piatti sul tavolo
 pulire | lavare | spazzare | riparare | aprire | chiudere | sporco | pulito
@@ -96,8 +96,8 @@ duro | morbido | pesante | leggero | veloce | lento | pieno | vuoto
 La pietra è dura | La bottiglia è piena | La tartaruga è lenta
 dare | prendere | trovare | cercare | mettere | portare | aiutare | aspettare
 Può aiutarmi? | Aspetto l'autobus | Lei porta una borsa pesante
-il compleanno | il matrimonio | la festa | la torta | la candela | l'ospite | l'invito | il Natale
-Oggi è il mio compleanno | Gli ospiti arrivano | La torta è dolce
+il compleanno | il matrimonio | la festa | la torta | la candela | l'invitato | l'invito | il Natale
+Oggi è il mio compleanno | Gli invitati arrivano | La torta è dolce
 il cuoco | il fornaio | l'avvocato | il soldato | il pittore | lo scrittore | il cantante | il giudice
 Il fornaio fa il pane | Mio zio è avvocato | Lo scrittore scrive un libro
 lo zio | la zia | il cugino | il nipote | la nipote | il nipotino | i genitori | il neonato
@@ -127,9 +127,9 @@ Le foglie sono verdi | Ci sono rose nel giardino | L'albero cresce
 l'isola | il lago | il deserto | la valle | la collina | la costa | la cascata | la grotta
 Il lago è profondo | L'isola è lontana | Il deserto è secco
 la tempesta | il tuono | il fulmine | l'alluvione | il terremoto | la nebbia | il ghiaccio | l'arcobaleno
-La tempesta arriva | Ho paura del tuono | Il ghiaccio è freddo
+La tempesta arriva | Ho paura dei tuoni | Il ghiaccio è freddo
 il pianeta | l'universo | il razzo | l'astronauta | il telescopio | la luce | l'oscurità | il satellite
-La terra è un pianeta | Il razzo vola verso la luna | La luce è forte
+La Terra è un pianeta | Il razzo vola verso la Luna | La luce è forte
 l'esperimento | il risultato | l'energia | la macchina | la scoperta | lo scienziato | il laboratorio | l'elettricità
 L'esperimento è finito | Lo scienziato lavora nel laboratorio | La macchina non funziona
 il re | la regina | la guerra | la pace | la battaglia | la spada | l'impero | il secolo

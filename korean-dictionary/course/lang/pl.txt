@@ -1,15 +1,15 @@
 cześć | do widzenia | proszę | dziękuję | tak | nie | przepraszam | dzień dobry | dobranoc | imię
 Dzień dobry, jak się pan ma? | Mam się dobrze, dziękuję | Mam na imię Leo | Miło mi pana poznać
-mężczyzna | kobieta | chłopiec | dziewczyna | przyjaciel | dziecko | nauczyciel | student | sąsiad | osoba
+mężczyzna | kobieta | chłopiec | dziewczynka | przyjaciel | dziecko | nauczyciel | student | sąsiad | osoba
 Chłopiec jest moim przyjacielem | Kobieta jest nauczycielką | Jestem studentem | Kim jest ten mężczyzna?
 woda | chleb | mleko | kawa | herbata | jabłko | jajko | ryż | mięso | ser
 Piję wodę | Ona je jabłko | Chcemy kawę i chleb | On nie pije mleka
 jeden | dwa | trzy | cztery | pięć | sześć | siedem | osiem | dziewięć | dziesięć
-Mam dwoje dzieci | Są trzy jabłka | Jest piąta godzina | Ona ma dziesięć książek
+Mam dwoje dzieci | Są trzy jabłka | Jest piąta | Ona ma dziesięć książek
 matka | ojciec | brat | siostra | syn | córka | babcia | dziadek | mąż | żona
-Moja matka jest w domu | To jest mój brat | Nasza babcia ma osiemdziesiąt lat | Kocham moją rodzinę
+Moja matka jest w domu | To jest mój brat | Nasza babcia ma osiemdziesiąt lat | Kocham swoją rodzinę
 czerwony | niebieski | zielony | żółty | czarny | biały | brązowy | pomarańczowy | różowy | szary
-Jabłko jest czerwone | Niebo jest niebieskie | Lubię zielony | Kot jest czarny i biały
+Jabłko jest czerwone | Niebo jest niebieskie | Lubię kolor zielony | Kot jest czarno-biały
 dom | pokój | kuchnia | drzwi | okno | stół | krzesło | łóżko | lampa | klucz
 Dom jest duży | Gdzie jest klucz? | Kot jest pod stołem | Proszę otworzyć okno
 pies | kot | ptak | koń | krowa | świnia | mysz | królik | niedźwiedź | lew
@@ -21,11 +21,11 @@ Dzisiaj jest poniedziałek | Przyjdę jutro | Która jest godzina? | Do zobaczen
 słońce | deszcz | śnieg | wiatr | chmura | gorący | zimny | wiosna | lato | zima
 Pada deszcz | Dzisiaj jest zimno | Lubię lato | Jutro będzie padać śnieg
 koszula | spodnie | spódnica | sukienka | buty | kapelusz | płaszcz | skarpetki | okulary | torba
-Koszula jest nowa | Szukam moich butów | Ona ma na sobie czerwoną sukienkę | Ten płaszcz jest za duży
+Koszula jest nowa | Szukam swoich butów | Ona ma na sobie czerwoną sukienkę | Ten płaszcz jest za duży
 miasto | ulica | sklep | szkoła | szpital | bank | park | biblioteka | muzeum | kościół
 Bank jest blisko parku | Idziemy do muzeum | Szkoła jest na tej ulicy | Czy jest tu szpital?
 samochód | autobus | pociąg | rower | samolot | statek | taksówka | stacja | bilet | kierowca
-Pociąg jest spóźniony | Jeżdżę do pracy autobusem | Poproszę bilet do Paryża | Gdzie jest stacja?
+Pociąg ma opóźnienie | Jeżdżę do pracy autobusem | Poproszę bilet do Paryża | Gdzie jest stacja?
 lotnisko | hotel | paszport | walizka | mapa | plaża | góra | kraj | wakacje | aparat fotograficzny
 Zgubiłem paszport | Hotel jest nad morzem | Jutro podróżujemy | Potrzebuję mapy
 pieniądze | cena | rynek | tani | drogi | nowy | stary | duży | mały | prezent
@@ -127,9 +127,9 @@ Liście są zielone | W ogrodzie są róże | Drzewo rośnie
 wyspa | jezioro | pustynia | dolina | wzgórze | wybrzeże | wodospad | jaskinia
 Jezioro jest głębokie | Wyspa jest daleko | Pustynia jest sucha
 burza | grzmot | błyskawica | powódź | trzęsienie ziemi | mgła | lód | tęcza
-Nadchodzi burza | Boję się grzmotu | Lód jest zimny
+Nadchodzi burza | Boję się grzmotów | Lód jest zimny
 planeta | wszechświat | rakieta | astronauta | teleskop | światło | ciemność | satelita
-Ziemia jest planetą | Rakieta leci na księżyc | Światło jest silne
+Ziemia jest planetą | Rakieta leci na Księżyc | Światło jest silne
 eksperyment | wynik | energia | maszyna | odkrycie | naukowiec | laboratorium | elektryczność
 Eksperyment jest zakończony | Naukowiec pracuje w laboratorium | Maszyna nie działa
 król | królowa | wojna | pokój | bitwa | miecz | imperium | wiek
