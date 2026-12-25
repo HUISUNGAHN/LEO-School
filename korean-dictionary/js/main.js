@@ -1,4 +1,4 @@
-/* 홈과 화면 전환, 기본어와 코스 고르기, 광고 */
+/* 홈과 화면 전환, 기본어와 코스 고르기, 기다리기 */
 const VIEWS = ['home', 'learn', 'play', 'dict'];
 let view = 'home';
 const badge = id => `<i class="badge" aria-hidden="true">${LANG[id][2]}</i>`;
@@ -16,7 +16,7 @@ function home() {
   const max = Math.max(20, ...week.map(x => x.x)), per = NS * NL;
   const recs = [...P.log.filter(x => x.game || LISTS[P.base || 'ko'].includes(x.c || 'ko')).map(logRow), ...(EN() ? [] : [...saved]).map(([k, v]) => { const { w, i } = unkey(k), m = made.get(k) || mine.get(w); return { at: v.at, h: `<button data-word="${esc(w)}" data-i="${i}">${ico('dict')}<span><b>${esc(w)}</b><small>${esc(m?.en || '사전에서 찾아봄')}</small></span>` }; })].sort((a, b) => b.at - a.at).slice(0, 12);
   const stars = [...saved].filter(([, v]) => v.star);
-  $('home').innerHTML = `<div class="home-top">${baseSwitch()}<button class="ghost" data-bell="box">${ico('bell')}${t('알림', 'Reminders')}</button><button class="ghost" data-hello>${t('시작 화면', 'Welcome')}</button></div><div class="hero c${id < 0 ? 0 : at(id).s}"><div class="hey"><h2 class="bubble">HI IM LEO</h2>${leo(pt ? n ? 'joy' : 'hi' : 'sad')}</div><div><p>${esc(nameOfCourse(C.id))}${id < 0 ? '' : `<br>${esc(levelName(id))}`}</p><h3>${id < 0 ? t('모든 레슨을 마쳤어요. 정말 대단해요!', 'You finished every lesson. Amazing!') : esc(nameOf(id))}</h3>${pt ? id < 0 ? '' : `<button class="big" id="cont">${n ? t('이어서 배우기', 'Continue') : t('배우기 시작', 'Start learning')}</button>` : `<p>${t('다음 포인트까지', 'Next point in')} <b class="waits">${clock(wait)}</b></p><button class="big" data-ad>${t('광고 보고 채우기', 'Watch an ad to refill')}</button>`}</div></div>
+  $('home').innerHTML = `<div class="home-top">${baseSwitch()}<button class="ghost" data-bell="box">${ico('bell')}${t('알림', 'Reminders')}</button><button class="ghost" data-hello>${t('시작 화면', 'Welcome')}</button></div><div class="hero c${id < 0 ? 0 : at(id).s}"><div class="hey"><h2 class="bubble">HI IM LEO</h2>${leo(pt ? n ? 'joy' : 'hi' : 'sad')}</div><div><p>${esc(nameOfCourse(C.id))}${id < 0 ? '' : `<br>${esc(levelName(id))}`}</p><h3>${id < 0 ? t('모든 레슨을 마쳤어요. 정말 대단해요!', 'You finished every lesson. Amazing!') : esc(nameOf(id))}</h3>${pt ? id < 0 ? '' : `<button class="big" id="cont">${n ? t('이어서 배우기', 'Continue') : t('배우기 시작', 'Start learning')}</button>` : `<p>${t('다음 포인트까지', 'Next point in')} <b class="waits">${clock(wait)}</b></p><button class="big" data-rest>${t('기다리고 채우기', 'Wait to refill')}</button>`}</div></div>
   <section><h2>${t('배울 수 있는 코스', 'Courses')}</h2>${courseGrid()}</section>
   <div class="cols"><section><h2>${t('최근 기록', 'Recent activity')}</h2>${recs.length ? `<ul class="recs">${recs.map(r => `<li>${r.h}<time>${ago(r.at)}</time></button></li>`).join('')}</ul>` : `<p class="empty">${t('아직 기록이 없어요. 레슨을 마치거나 대결을 하면 여기에 모입니다.', 'Nothing yet. Finish a lesson or play a match and it will appear here.')}</p>`}</section>
   <div><section><h2>${t('이번 주 XP', 'XP this week')}</h2><div class="week">${week.map(x => `<div><b>${x.x || ''}</b><i style="height:${Math.round(84 * x.x / max) + 4}px" class="${x.x ? 'on' : ''}"></i><span>${x.d}</span></div>`).join('')}</div></section>
@@ -28,7 +28,7 @@ function home() {
 function rail() {
   const x = P.days[day(Date.now())] || 0, goal = goalOf(), { n, wait } = points();
   $('rail').innerHTML = `<div class="stats">${statsHtml()}</div><section class="box"><h2>${t('오늘의 목표', 'Daily goal')}</h2><p>${t(`XP ${goal} 얻기`, `Earn ${goal} XP`)}</p><div class="goal">${ico('xp')}<div class="bar"><i style="width:${Math.min(100, 100 * x / goal)}%"></i></div><b>${Math.min(x, goal)}/${goal}</b></div></section>
-  <section class="box"><h2>${t('포인트', 'Points')} ${n}/${MAX}</h2><div class="pips">${[...Array(MAX)].map((_, i) => `<i class="${i < n ? 'on' : ''}">${ico('pt')}</i>`).join('')}</div><p>${n < MAX ? `${t('다음 포인트까지', 'Next point in')} <b class="waits">${clock(wait)}</b>` : t('가득 차 있어요.', 'Your points are full.')}<br>${t('레슨을 마칠 때마다 10XP와 1포인트를 받아요.', 'Every lesson earns 10 XP and 1 point.')}</p><button class="ghost" data-ad ${n < MAX ? '' : 'disabled'}>${ico('ad')}${t('광고 보고 가득 채우기', 'Watch an ad to refill')}</button></section>
+  <section class="box"><h2>${t('포인트', 'Points')} ${n}/${MAX}</h2><div class="pips">${[...Array(MAX)].map((_, i) => `<i class="${i < n ? 'on' : ''}">${ico('pt')}</i>`).join('')}</div><p>${n < MAX ? `${t('다음 포인트까지', 'Next point in')} <b class="waits">${clock(wait)}</b>` : t('가득 차 있어요.', 'Your points are full.')}<br>${t('레슨을 마칠 때마다 10XP와 1포인트를 받아요.', 'Every lesson earns 10 XP and 1 point.')}</p><button class="ghost" data-rest ${n < MAX ? '' : 'disabled'}>${ico('clock')}${t('기다리고 가득 채우기', 'Wait to refill')}</button></section>
   <section class="box"><h2>${t('공부 알림', 'Reminders')}</h2><p>${bell.on ? t(`매일 ${bell.time}에 리오가 알려 줘요.`, `LEO reminds you every day at ${bell.time}.`) : t('리오가 공부할 시간을 알려 줄 수 있어요.', 'LEO can remind you to practise.')}</p><button class="ghost" data-bell="box">${ico('bell')}${t('알림 정하기', 'Set reminders')}</button></section>
   <section class="box"><h2>${t('AI와 대결', 'Play the AI')}</h2><div class="trio">${GAMES.map(g => `<button data-game="${g}">${badge(g)}<b>${esc(nameOfCourse(g))}</b></button>`).join('')}</div></section>`;
 }
@@ -54,30 +54,32 @@ async function change(id, base) {
   try { await openCourse(id); } catch { P.base = old[0]; alertBox(t('코스를 불러오지 못했어요', 'Could not load this course'), t('인터넷 연결을 확인하고 다시 눌러 주세요.', 'Check your connection and try again.')); return false; }
   saveP(); route(); return true;
 }
-function alertBox(h, p) { $('ad').innerHTML = `<form method="dialog" class="notice">${leo('sad')}<h2>${esc(h)}</h2><p>${esc(p)}</p><button class="big">${t('확인', 'OK')}</button></form>`; if (!$('ad').open) $('ad').showModal(); }
+function alertBox(h, p) { $('rest').innerHTML = `<form method="dialog" class="notice">${leo('sad')}<h2>${esc(h)}</h2><p>${esc(p)}</p><button class="big">${t('확인', 'OK')}</button></form>`; if (!$('rest').open) $('rest').showModal(); }
 
-/* 광고: 이 페이지는 바깥 광고를 불러올 수 없어 LEO LEARNING의 자체 홍보를 보여 준다. 끝까지 보면 포인트가 가득 찬다. */
-const AD_TIME = 15; let adTimer = 0;
-const PROMO = () => [[t('언어 열다섯 가지', 'Fifteen languages'), t('영국, 미국, 인도, 호주 영어부터 라틴어까지 LEO와 함께 배워요.', 'From Korean and Japanese to Latin, learn them all with LEO.'), 'joy', 2], [t('AI와 체스 한 판', 'A game of chess?'), t('체스, 체커스, 럼미에서 AI와 겨뤄 보세요.', 'Play chess, checkers and rummy against the AI.'), 'hi', 1], [t('하루 다섯 레슨', 'Five lessons a day'), t('레슨 하나에 10XP와 1포인트. 조금씩 매일 해 봐요.', 'Each lesson earns 10 XP and 1 point. A little every day adds up.'), 'joy', 3]];
-function showAd() {
-  if (points().n >= MAX) { $('ad').innerHTML = `<form method="dialog" class="notice">${leo('joy')}<h2>${t('포인트가 가득 차 있어요', 'Your points are full')}</h2><p>${t('포인트를 쓴 다음에 광고를 보면 7개까지 채울 수 있어요.', 'Come back after using some and an ad will refill them to 7.')}</p><button class="big">${t('확인', 'OK')}</button></form>`; $('ad').showModal(); return; }
-  let left = AD_TIME; clearInterval(adTimer);
-  const list = PROMO(), paint = () => {
-    const k = Math.min(list.length - 1, Math.floor((AD_TIME - left) / (AD_TIME / list.length))), [h, p, mood, c] = list[k];
-    $('ad').innerHTML = `<div class="spot c${c}"><header><span>${t('광고 · LEO LEARNING 자체 홍보', 'Ad · LEO LEARNING house promo')}</span><button data-ad-x>${left ? t('그만 보기', 'Skip, no reward') : t('닫기', 'Close')}</button></header><div class="scene">${leo(mood)}<h2>${esc(h)}</h2><p>${esc(p)}</p></div><footer><div class="bar"><i style="width:${100 * (AD_TIME - left) / AD_TIME}%"></i></div><button class="big" data-ad-ok ${left ? 'disabled' : ''}>${left ? t(`${left}초 뒤에 받기`, `Reward in ${left} s`) : t('포인트 가득 채우기', 'Refill my points')}</button></footer></div>`;
-  };
-  paint(); if (!$('ad').open) $('ad').showModal();
-  adTimer = setInterval(() => { if (document.hidden) return; left--; paint(); if (left <= 0) clearInterval(adTimer); }, 1000);
+/* 기다리기: 리오와 15초를 함께 기다리면 포인트가 가득 찬다. 화면을 가리면 시간이 멈춘다. */
+const WAIT_S = 15; let restTimer = 0;
+function showRest() {
+  const box = $('rest'); clearInterval(restTimer);
+  if (points().n >= MAX) { box.innerHTML = `<form method="dialog" class="notice">${leo('joy')}<h2>${t('포인트가 가득 차 있어요', 'Your points are full')}</h2><p>${t('포인트를 쓴 다음에 기다리면 7개까지 다시 채울 수 있어요.', 'After you use some, wait here to refill them to 7.')}</p><button class="big">${t('확인', 'OK')}</button></form>`; if (!box.open) box.showModal(); return; }
+  let left = WAIT_S;
+  box.innerHTML = `<div class="notice rest">${leo('hi')}<h2>${t('리오와 함께 기다려요', 'Wait with LEO')}</h2><p>${t(`${WAIT_S}초만 쉬면 포인트가 가득 차요.`, `Rest for ${WAIT_S} seconds to refill your points.`)}</p><b class="count" role="timer">${left}</b><div class="bar"><i style="width:0"></i></div><div class="acts"><button class="ghost" data-rest-x>${t('그만 기다리기', 'Stop waiting')}</button><button class="big" data-rest-ok disabled>${t('포인트 받기', 'Get my points')}</button></div></div>`;
+  if (!box.open) box.showModal();
+  restTimer = setInterval(() => {
+    if (document.hidden) return; left--;
+    box.querySelector('.count').textContent = left; box.querySelector('.bar i').style.width = `${100 * (WAIT_S - left) / WAIT_S}%`;
+    if (left > 0) return; clearInterval(restTimer);
+    box.querySelector('h2').textContent = t('다 기다렸어요!', 'All done!'); box.querySelector('[data-rest-ok]').disabled = false;
+  }, 1000);
 }
-$('ad').addEventListener('close', () => clearInterval(adTimer));
-$('ad').addEventListener('click', e => {
+$('rest').addEventListener('close', () => clearInterval(restTimer));
+$('rest').addEventListener('click', e => {
   const b = e.target.closest('button'); if (!b) return;
-  if ('adX' in b.dataset) $('ad').close();
-  if ('adOk' in b.dataset) { P.pts = { n: MAX, at: Date.now() }; saveP(); $('ad').close(); if (L?.st === 'out') { const id = L.id; L = null; begin(id); } else if (!L) route(); else topbar(); }
+  if ('restX' in b.dataset) $('rest').close();
+  if ('restOk' in b.dataset) { P.pts = { n: MAX, at: Date.now() }; saveP(); $('rest').close(); if (L?.st === 'out') { const id = L.id; L = null; begin(id); } else if (!L) route(); else topbar(); }
 });
 document.addEventListener('click', e => {
   const b = e.target.closest('button'); if (!b) return; const d = b.dataset;
-  if ('ad' in d) showAd();
+  if ('rest' in d) showRest();
   else if ('hello' in d) openStart();
   else if ('courses' in d) chooser();
   else if (d.base) { if (d.base !== (P.base || 'ko')) change(0, d.base).then(() => { if ($('pick').open) chooser(); else if (O) { O.course = C.id; O.picked = false; drawStart(true); } }); e.preventDefault(); }

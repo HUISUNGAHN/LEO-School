@@ -144,9 +144,9 @@ dl{margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 20p
 .melds{display:flex;flex-wrap:wrap;gap:10px;min-height:76px;border:2px dashed #ffffff60;border-radius:14px;padding:10px;align-items:center}.melds button{display:flex;align-items:center;gap:0;border-radius:10px;padding:5px}.melds .card-p{width:36px;height:50px;font-size:15px}.melds .card-p+.card-p{margin-left:-5px}.melds small{margin-left:6px;color:#e3f5ec}.melds .fit{box-shadow:0 0 0 3px #ffd83a}
 .hand{display:flex;flex-wrap:wrap;gap:7px;justify-content:center;margin-top:18px;padding-top:12px}.hand .card-p{width:52px;height:72px;font-size:20px}.hand [aria-pressed=true]{transform:translateY(-10px);border-color:#ffd83a;box-shadow:0 0 0 3px #ffd83a}
 .table .acts{justify-content:center}.table .big:disabled{background:#0f5638;color:#a8cfbc;box-shadow:none}.table .near{color:#ffe08a;text-align:center;margin:12px 0 0}.big.red{background:#d4323b;box-shadow:0 4px 0 #a3232b}
-/* 고르기 창과 광고 */
+/* 고르기 창과 기다리기 */
 #pick{width:min(760px,calc(100vw - 24px))}.notice{text-align:center;padding:26px!important;display:grid;justify-items:center;gap:10px}.notice p{margin:0 0 8px}
-.spot header{position:static;padding:10px 14px 10px 18px;font-size:14px;color:var(--mute)}.spot header button{width:auto;height:44px;padding:0 10px;font-weight:700}.scene{background:var(--c);color:#fff;text-align:center;padding:30px 22px 34px;display:grid;justify-items:center;gap:8px;min-height:310px;align-content:center}.scene p{margin:0;font-size:18px}.scene .leo{width:150px;height:150px}.spot footer{padding:18px;display:grid;gap:14px}.spot .bar i{transition:width 1s linear}
+.rest{gap:12px}.rest .leo{width:150px;height:150px;animation:nod 3.4s ease-in-out infinite}.rest .count{font:400 56px/1 var(--round);color:light-dark(#3c8f00,#7fd63a)}.rest .bar{width:100%;flex:none}.rest .bar i{background:#58cc02;transition:width 1s linear}.rest .acts{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:8px}
 /* 사전: 어휘 카드의 먹빛 바탕과 종이 카드 */
 body[data-view=dict] main{background:#232c36}
 body[data-view=dict] .stats{display:none}
@@ -199,3 +199,4 @@ body{grid-template-columns:repeat(4,minmax(0,1fr))}nav h1,main{grid-column:1/-1}
 .begin-in>footer{position:sticky;bottom:0;background:var(--bg);border-top:2px solid var(--line);margin:0 -18px;padding:16px 18px;display:flex;justify-content:space-between;gap:12px}.begin-in>footer .big{min-width:150px}
 .bell{display:grid;gap:12px;justify-items:start}.bell label{display:flex;flex-wrap:wrap;align-items:center;gap:12px;font-weight:700}.bell input{height:50px;border:2px solid var(--line);border-radius:12px;background:var(--soft);padding:0 12px;font-size:19px;font-weight:700}.bell small{color:var(--mute);font-size:15px}.bell .near{margin:0}
 @media(max-width:680px){.home-top .ghost{flex:1}.home-top .base{flex-basis:100%}.host{gap:14px}.choices{grid-template-columns:minmax(0,1fr)}.choice{flex-wrap:wrap;gap:4px 14px}.s-hello>footer{flex-direction:column-reverse}}
+.acts button{display:inline-flex;align-items:center;justify-content:center;gap:8px}
