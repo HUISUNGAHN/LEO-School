@@ -26,7 +26,7 @@ function drawStart(talk) {
   const ok = s === 'hello' || s === 'bell' || (s === 'course' ? O.picked : s === 'why' ? O.why : s === 'know' ? O.know !== null : O.goal);
   box.innerHTML = `<div class="begin-in s-${s}"><header>${n ? `<button data-go="back" aria-label="${t('뒤로', 'Back')}">${ico('back')}</button><div class="bar"><i style="width:${100 * n / (STEPS.length - 1)}%"></i></div>` : `<b class="logo">LEO LEARNING</b>`}</header>
     <div class="host ${talk ? 'talk' : ''}">${leo(O.reply || s === 'ready' ? 'joy' : 'hi')}<p class="bubble" aria-live="polite" aria-label="${esc(line)}"><span aria-hidden="true">${esc(line)}</span></p></div><div class="begin-body">${body}</div>
-    ${s === 'ready' ? '' : `<footer>${s === 'hello' ? `<button class="ghost" data-go="skip">${had ? t('이어서 배우기', 'Continue where I left off') : t('먼저 둘러보기', 'Look around first')}</button>` : '<span></span>'}<button class="big" data-go="next" ${ok ? '' : 'disabled'}>${s === 'hello' ? t('시작하기', 'Get started') : s === 'bell' && !bell.on ? t('나중에 하기', 'Maybe later') : t('계속하기', 'Continue')}</button></footer>`}</div>`;
+    ${s === 'ready' ? '' : `<footer>${s === 'hello' && had ? `<button class="ghost" data-go="skip">${t('이어서 배우기', 'Continue where I left off')}</button>` : '<span></span>'}<button class="big" data-go="next" ${ok ? '' : 'disabled'}>${s === 'hello' ? t('시작하기', 'Get started') : s === 'bell' && !bell.on ? t('나중에 하기', 'Maybe later') : t('계속하기', 'Continue')}</button></footer>`}</div>`;
   clearInterval(typing);
   if (talk && !matchMedia('(prefers-reduced-motion:reduce)').matches) {   // 리오가 말하듯 글자가 하나씩 나온다
     const el = box.querySelector('.bubble span'), chars = [...line]; let i = 0; el.innerHTML = `<u>${esc(line)}</u>`;
