@@ -1,0 +1,140 @@
+hola | adiós | por favor | gracias | sí | no | lo siento | buenos días | buenas noches | el nombre
+Buenos días, ¿cómo está? | Estoy bien, gracias | Me llamo Leo | Mucho gusto en conocerle
+el hombre | la mujer | el chico | la chica | el amigo | el niño | el profesor | el estudiante | el vecino | la persona
+El chico es mi amigo | La mujer es profesora | Yo soy estudiante | ¿Quién es ese hombre?
+el agua | el pan | la leche | el café | el té | la manzana | el huevo | el arroz | la carne | el queso
+Yo bebo agua | Ella come una manzana | Queremos café y pan | Él no bebe leche
+uno | dos | tres | cuatro | cinco | seis | siete | ocho | nueve | diez
+Tengo dos hijos | Hay tres manzanas | Son las cinco | Ella tiene diez libros
+la madre | el padre | el hermano | la hermana | el hijo | la hija | la abuela | el abuelo | el marido | la esposa
+Mi madre está en casa | Este es mi hermano | Nuestra abuela tiene ochenta años | Amo a mi familia
+rojo | azul | verde | amarillo | negro | blanco | marrón | naranja | rosa | gris
+La manzana es roja | El cielo es azul | Me gusta el verde | El gato es blanco y negro
+la casa | la habitación | la cocina | la puerta | la ventana | la mesa | la silla | la cama | la lámpara | la llave
+La casa es grande | ¿Dónde está la llave? | El gato está debajo de la mesa | Abra la ventana, por favor
+el perro | el gato | el pájaro | el caballo | la vaca | el cerdo | el ratón | el conejo | el oso | el león
+El perro duerme | El pájaro canta | Tengo un gato | El león es fuerte
+comer | beber | ir | venir | ver | hablar | leer | escribir | dormir | trabajar
+Leo un libro | Ellos trabajan todos los días | ¿Habla inglés? | Queremos dormir
+hoy | mañana | ayer | ahora | el día | la noche | la semana | el mes | el año | la hora
+Hoy es lunes | Vengo mañana | ¿Qué hora es? | Nos vemos la próxima semana
+el sol | la lluvia | la nieve | el viento | la nube | caliente | frío | la primavera | el verano | el invierno
+Está lloviendo | Hoy hace frío | Me gusta el verano | Mañana va a nevar
+la camisa | los pantalones | la falda | el vestido | los zapatos | el sombrero | el abrigo | los calcetines | las gafas | el bolso
+La camisa es nueva | Busco mis zapatos | Ella lleva un vestido rojo | Este abrigo es demasiado grande
+la ciudad | la calle | la tienda | la escuela | el hospital | el banco | el parque | la biblioteca | el museo | la iglesia
+El banco está cerca del parque | Vamos al museo | La escuela está en esta calle | ¿Hay un hospital aquí?
+el coche | el autobús | el tren | la bicicleta | el avión | el barco | el taxi | la estación | el billete | el conductor
+El tren llega tarde | Voy al trabajo en autobús | Un billete para París, por favor | ¿Dónde está la estación?
+el aeropuerto | el hotel | el pasaporte | la maleta | el mapa | la playa | la montaña | el país | las vacaciones | la cámara
+He perdido mi pasaporte | El hotel está junto al mar | Mañana viajamos | Necesito un mapa
+el dinero | el precio | el mercado | barato | caro | nuevo | viejo | grande | pequeño | el regalo
+¿Cuánto cuesta esto? | Es demasiado caro | Compro un regalo | ¿Tiene algo más pequeño?
+el menú | el desayuno | el almuerzo | la cena | la sopa | la ensalada | la sal | el azúcar | el vaso | la cuenta
+La cuenta, por favor | La sopa está caliente | Quisiera el menú | Cenamos a las siete
+a la izquierda | a la derecha | todo recto | aquí | allí | cerca | lejos | el norte | el sur | la esquina
+Gire a la izquierda | Siga todo recto | No está lejos de aquí | La tienda está en la esquina
+la cabeza | la mano | el pie | el ojo | la oreja | la boca | el corazón | el médico | la medicina | el dolor
+Me duele la cabeza | Necesito un médico | Ella está enferma hoy | Lávese las manos
+el libro | el bolígrafo | el papel | la lección | la pregunta | la respuesta | la palabra | el idioma | el examen | la clase
+Tengo una pregunta | El examen es difícil | Aprendemos un idioma nuevo | La respuesta es correcta
+la oficina | el empleo | el colega | el jefe | la reunión | la carta | el teléfono | el ordenador | el ingeniero | la enfermera
+La reunión empieza a las nueve | Mi jefe es amable | Ella trabaja en una oficina | Escribo una carta
+feliz | triste | cansado | enfadado | asustado | hambriento | sediento | el amor | la esperanza | la alegría
+Estoy muy feliz | ¿Tiene hambre? | Él está cansado hoy | No tenga miedo
+el árbol | la flor | el río | el mar | el bosque | la estrella | la luna | la tierra | el fuego | el cielo
+El bosque está tranquilo | La luna brilla esta noche | El río es largo | Hay muchas estrellas en el cielo
+la música | la película | el juego | el deporte | la canción | el baile | la imagen | el fútbol | nadar | cocinar
+Me gusta la música | Jugamos al fútbol los domingos | Ella canta una canción bonita | Él sabe nadar
+el lunes | el martes | el miércoles | el jueves | el viernes | el sábado | el domingo | el fin de semana
+Hoy es martes | No trabajo los sábados | Nos vemos el viernes
+once | doce | quince | veinte | cincuenta | cien | mil | cero
+Tengo veinte años | Hay doce meses en un año | Esto cuesta quince euros
+quién | qué | dónde | cuándo | por qué | cómo | cuánto | cuál
+¿Qué es esto? | ¿Cuándo viene? | ¿Por qué está triste?
+y | o | pero | con | sin | en | debajo de | porque
+Un té con leche, por favor | Un café sin azúcar | Estoy cansado, pero feliz
+el plátano | la naranja | la uva | la fresa | el limón | la pera | el melocotón | la cereza
+El limón es amarillo | Compro fresas | Esta pera está dulce
+la patata | el tomate | la cebolla | la zanahoria | la col | el ajo | el pepino | la seta
+Corto la cebolla | Necesitamos dos patatas | Los conejos comen zanahorias
+enero | febrero | marzo | abril | mayo | junio | julio | agosto | septiembre | octubre | noviembre | diciembre
+Mi cumpleaños es en mayo | En enero hace frío | La escuela empieza en septiembre
+despertarse | levantarse | lavarse | vestirse | salir | volver | descansar | acostarse
+Me levanto a las siete | Ella vuelve por la tarde | Descansamos el domingo
+Corea | Japón | China | Francia | Alemania | Italia | España | Polonia | Inglaterra | India
+Vengo de Corea | Ellos viven en Alemania | Italia es un país hermoso
+el castillo | la torre | el puente | el palacio | el teatro | la fábrica | el restaurante | la oficina de correos
+El puente es viejo | La torre es muy alta | Comemos en un restaurante
+el pueblo | el campo | la granja | el granjero | la oveja | la cabra | la gallina | la hierba
+El granjero trabaja en el campo | La oveja come hierba | El pueblo es pequeño
+el sello | el sobre | el paquete | la dirección | la postal | el cartero | enviar | recibir
+Envío un paquete | ¿Cuál es su dirección? | Ella escribe una postal
+la cara | la nariz | el pelo | el diente | la lengua | la mejilla | la barba | la sonrisa
+Él tiene barba | Su pelo es largo | El niño tiene una nariz pequeña
+la fiebre | la tos | el resfriado | el paciente | la farmacia | la pastilla | sano | enfermo
+Tengo fiebre | ¿Dónde está la farmacia? | El paciente duerme
+las matemáticas | la historia | la geografía | la física | la química | la biología | la música | el arte
+Me gusta la historia | Las matemáticas son difíciles | Aprendemos química
+alto | bajo | joven | viejo | hermoso | fuerte | listo | amable
+Mi hermano es alto | El profesor es amable | Su hija es lista
+el sofá | el armario | la estantería | el espejo | la alfombra | la cortina | el escritorio | el reloj
+El espejo está en la pared | Estoy sentado en el sofá | El reloj es viejo
+el jabón | la toalla | el cepillo de dientes | la ducha | la bañera | el peine | el baño | la maquinilla de afeitar
+La toalla está limpia | ¿Dónde está el baño? | Necesito jabón
+el plato | la taza | el cuchillo | el tenedor | la cuchara | la olla | la botella | el cuenco
+El cuchillo está afilado | La taza está vacía | Hay cuatro platos en la mesa
+limpiar | lavar | barrer | reparar | abrir | cerrar | sucio | limpio
+Limpio la casa los sábados | Él repara la puerta | El suelo está sucio
+el martillo | el clavo | la sierra | el destornillador | la cuerda | la escalera | la aguja | las tijeras
+Necesito un martillo | La escalera es larga | ¿Dónde están las tijeras?
+la madera | el hierro | el oro | la plata | la piedra | el vidrio | la lana | el cuero
+La mesa es de madera | El anillo es de oro | El hierro es pesado
+el círculo | el cuadrado | el triángulo | la línea | redondo | largo | corto | ancho
+La mesa es redonda | La calle es ancha | Dibujo un círculo
+duro | blando | pesado | ligero | rápido | lento | lleno | vacío
+La piedra es dura | La botella está llena | La tortuga es lenta
+dar | tomar | encontrar | buscar | poner | llevar | ayudar | esperar
+¿Puede ayudarme? | Espero el autobús | Ella lleva un bolso pesado
+el cumpleaños | la boda | la fiesta | la tarta | la vela | el invitado | la invitación | la Navidad
+Hoy es mi cumpleaños | Los invitados llegan | La tarta está dulce
+el cocinero | el panadero | el abogado | el soldado | el pintor | el escritor | el cantante | el juez
+El panadero hace pan | Mi tío es abogado | El escritor escribe un libro
+el tío | la tía | el primo | el sobrino | la sobrina | el nieto | los padres | el bebé
+Mi tía vive en España | El bebé llora | Mis padres son mayores
+preguntar | responder | contar | escuchar | entender | saber | olvidar | pensar
+No entiendo | Escuche, por favor | He olvidado su nombre
+la moneda | la tarjeta de crédito | la cuenta | la deuda | pagar | comprar | vender | ahorrar
+Pago con tarjeta | Él vende libros viejos | Ella ahorra dinero
+la policía | el ladrón | el tribunal | la ley | la cárcel | el testigo | culpable | inocente
+La policía busca al ladrón | El hombre es inocente | La ley es clara
+el periódico | la revista | las noticias | el periodista | la radio | la televisión | el anuncio | el programa
+Leo el periódico cada mañana | Mi padre ve la televisión | Las noticias son buenas
+internet | la pantalla | el teclado | la contraseña | el archivo | el mensaje | la batería | el robot
+He olvidado mi contraseña | La batería está vacía | Ella escribe un mensaje
+el balón | el equipo | el jugador | ganar | perder | correr | el tenis | la carrera
+Nuestro equipo ha ganado | Él corre rápido | El jugador tiene el balón
+el piano | la guitarra | el violín | el tambor | la flauta | la trompeta | el concierto | la orquesta
+Ella toca el piano | El concierto empieza a las ocho | El tambor es ruidoso
+el cuadro | la estatua | el artista | la novela | el poema | la historia | el autor | la página
+El cuadro es famoso | Leo una novela larga | La historia es verdadera
+el elefante | el tigre | el mono | el lobo | el zorro | el ciervo | la serpiente | la jirafa
+El elefante es muy grande | El lobo vive en el bosque | El mono come un plátano
+el pez | la ballena | el delfín | el tiburón | el cangrejo | la abeja | la hormiga | la mariposa
+La ballena vive en el mar | La abeja está en la flor | La mariposa es hermosa
+la hoja | la raíz | la semilla | la rama | la rosa | el jardín | crecer | el roble
+Las hojas son verdes | Hay rosas en el jardín | El árbol crece
+la isla | el lago | el desierto | el valle | la colina | la costa | la cascada | la cueva
+El lago es profundo | La isla está lejos | El desierto es seco
+la tormenta | el trueno | el relámpago | la inundación | el terremoto | la niebla | el hielo | el arcoíris
+La tormenta llega | Tengo miedo del trueno | El hielo está frío
+el planeta | el universo | el cohete | el astronauta | el telescopio | la luz | la oscuridad | el satélite
+La tierra es un planeta | El cohete vuela a la luna | La luz es fuerte
+el experimento | el resultado | la energía | la máquina | el descubrimiento | el científico | el laboratorio | la electricidad
+El experimento ha terminado | El científico trabaja en el laboratorio | La máquina no funciona
+el rey | la reina | la guerra | la paz | la batalla | la espada | el imperio | el siglo
+El rey tiene una espada | Queremos la paz | La guerra fue larga
+la verdad | la libertad | la justicia | la belleza | la sabiduría | la memoria | el sueño | la suerte
+Tuve un sueño | La libertad es importante | Dígame la verdad
+siempre | nunca | a menudo | a veces | raramente | ya | pronto | otra vez
+Siempre bebo café por la mañana | Él nunca come carne | Hasta pronto

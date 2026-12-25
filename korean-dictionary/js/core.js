@@ -7,7 +7,7 @@ const once = f => { const m = new Map(); return k => { if (!m.has(k)) m.set(k, f
 const local = (k, v) => { try { if (v === undefined) return JSON.parse(localStorage.getItem(k) || 'null'); localStorage.setItem(k, JSON.stringify(v)); } catch { return null; } };
 const use = n => window.claude?.use ? window.claude.use(n).catch(() => null) : Promise.resolve(null);
 const day = t => { const d = new Date(t); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`; };
-const ago = t => { const m = Math.floor((Date.now() - t) / 6e4); return m < 1 ? '방금' : m < 60 ? `${m}분 전` : m < 1440 ? `${Math.floor(m / 60)}시간 전` : m < 10080 ? `${Math.floor(m / 1440)}일 전` : day(t).replaceAll('-', '. '); };
+const ago = then => { const m = Math.floor((Date.now() - then) / 6e4); return m < 1 ? t('방금', 'now') : m < 60 ? t(`${m}분 전`, `${m} min ago`) : m < 1440 ? t(`${Math.floor(m / 60)}시간 전`, `${Math.floor(m / 60)} h ago`) : m < 10080 ? t(`${Math.floor(m / 1440)}일 전`, `${Math.floor(m / 1440)} d ago`) : day(then).replaceAll('-', '. '); };
 
 /* 낱말 기록: made는 Claude가 쓴 풀이, saved는 본 때와 저장 표시 */
 const mine = new Map(), made = new Map(), saved = new Map();
@@ -18,14 +18,21 @@ for (const [k, v] of local('dict-made') || []) made.set(k, v);
 for (const [k, v] of local('dict-saved') || []) saved.set(k, v);
 const keepLocal = () => { local('dict-made', [...made].slice(-300)); local('dict-saved', [...saved]); };
 
-/* 배움 기록. done: 레슨 번호(0~749) -> 별 개수 */
+/* 배움 기록. 한국어 깊이 배우기(ko)는 done(레슨 번호 -> 별 개수)과 skip에,
+   다른 코스는 c[코스] = { d: 레슨마다 별 개수를 한 글자씩 이은 줄, skip }에 적는다. base는 기본어, cur는 기본어별로 고른 코스. */
 const MAX = 7, HOUR = 36e5;
-const fresh = () => ({ v: 1, done: {}, skip: 0, xp: 0, days: {}, pts: { n: MAX, at: 0 }, log: [], at: 0 });
+const fresh = () => ({ v: 1, done: {}, skip: 0, c: {}, base: '', cur: {}, play: {}, xp: 0, days: {}, pts: { n: MAX, at: 0 }, log: [], at: 0 });
 let P = { ...fresh(), ...(local('learn') || {}) };
 function merge(a, b) {
   const top = (x, y) => { const o = { ...x }; for (const k in y) o[k] = Math.max(o[k] || 0, y[k]); return o; };
   const log = new Map([...arr(a.log), ...arr(b.log)].map(x => [x.at, x]));
-  return { v: 1, done: top(a.done, b.done), skip: Math.max(a.skip || 0, b.skip || 0), xp: Math.max(a.xp || 0, b.xp || 0), days: top(a.days, b.days),
+  const c = {}, x = a.c || {}, y = b.c || {}, play = {}, newer = (a.at || 0) >= (b.at || 0) ? a : b;
+  for (const k of new Set([...Object.keys(x), ...Object.keys(y)])) {
+    const p = x[k]?.d || '', q = y[k]?.d || '';
+    c[k] = { d: Array.from({ length: Math.max(p.length, q.length) }, (_, i) => Math.max(p[i] || 0, q[i] || 0)).join(''), skip: Math.max(x[k]?.skip || 0, y[k]?.skip || 0) };
+  }
+  for (const k of new Set([...Object.keys(a.play || {}), ...Object.keys(b.play || {})])) play[k] = [0, 1, 2].map(i => Math.max(a.play?.[k]?.[i] || 0, b.play?.[k]?.[i] || 0));
+  return { v: 1, c, play, base: newer.base || a.base || b.base || '', cur: { ...a.cur, ...b.cur, ...newer.cur }, done: top(a.done, b.done), skip: Math.max(a.skip || 0, b.skip || 0), xp: Math.max(a.xp || 0, b.xp || 0), days: top(a.days, b.days),
     pts: (a.at || 0) >= (b.at || 0) ? a.pts : b.pts, log: [...log.values()].sort((x, y) => x.at - y.at).slice(-200), at: Math.max(a.at || 0, b.at || 0) };
 }
 // 가득 차지 않았을 때 at부터 한 시간마다 하나씩 찬다
@@ -44,7 +51,9 @@ function lose() {
   saveP();
   return P.pts.n;
 }
-const clock = ms => { const s = Math.ceil(ms / 1000); return `${Math.floor(s / 60)}분 ${String(s % 60).padStart(2, '0')}초`; };
+// 포인트를 n개 보탠다. 7개를 넘지 않는다.
+function gain(n) { points(); P.pts.n = Math.min(MAX, P.pts.n + n); }
+const clock = ms => { const s = Math.ceil(ms / 1000); const m = Math.floor(s / 60), r = String(s % 60).padStart(2, '0'); return t(`${m}분 ${r}초`, `${m}:${r}`); };
 function streak() {
   let n = 0; const d = new Date();
   if (!P.days[day(d)]) d.setDate(d.getDate() - 1);
@@ -86,7 +95,8 @@ const leo = (mood = 'hi') => {
   return `<svg class="leo" viewBox="0 0 120 120" aria-hidden="true"><path d="M50 111v3M70 111v3" stroke="#ffab2e" stroke-width="9" stroke-linecap="round"/><path d="${wing}" fill="#8f5f3c"/><path d="${wing}" fill="#8f5f3c" transform="matrix(-1 0 0 1 120 0)"/><path d="M60 68c24 0 37 9 37 23 0 13-14 21-37 21s-37-8-37-21c0-14 13-23 37-23z" fill="#b98056"/><ellipse cx="60" cy="98" rx="22" ry="13" fill="#ffe9c9"/><path d="M49 98q3.500 4 7 0M64 98q3.500 4 7 0M56.500 104q3.500 4 7 0" stroke="#d9a877" stroke-width="2.400" fill="none" stroke-linecap="round"/><path d="M17 11c1-5 6-6 10-3l16 10h34l16-10c4-3 9-2 10 3 1 8-1 15-4 21 6 7 9 14 9 23 0 21-20 33-48 33S12 76 12 55c0-9 3-16 9-23-3-6-5-13-4-21z" fill="#b98056"/><path d="M51 18h18l-9 13z" fill="#8f5f3c"/><path d="M60 40c5-9 12-12 20-12 14 0 23 11 23 25 0 17-15 28-43 28S17 70 17 53c0-14 9-25 23-25 8 0 15 3 20 12z" fill="#fff4e0"/>${eye(38)}${eye(82)}<ellipse cx="29" cy="71" rx="7" ry="4.500" fill="#ffb3a7"/><ellipse cx="91" cy="71" rx="7" ry="4.500" fill="#ffb3a7"/>${mood === 'sad' ? '<path d="M27 64q-6 9 0 12 6-3 0-12" fill="#6cc3f5"/>' : ''}<path d="M55 61q5-4 10 0 1 1 0 3l-4 6q-1 1-2 0l-4-6q-1-2 0-3z" fill="#ffab2e"/><path d="M28 83q32 13 64 0 4 0 3 5-1 4-5 5-30 9-60 0-4-1-5-5-1-5 3-5z" fill="#f25f55"/><path d="M75 91l12-3 3 15q-5 4-11 3z" fill="#d9463d"/></svg>`;
 };
 const ICON = {
-  home: '<path d="M4 12l8-8 8 8v8h-6v-6h-4v6H4z"/>', learn: '<path d="M12 5L1 10l11 5 11-5zM5 13.500V18c4 3 10 3 14 0v-4.500l-7 3.200z"/>', dict: '<path d="M5 3h12a2 2 0 012 2v16H7a3 3 0 01-3-3V4zm2 13a1.500 1.500 0 000 3h10v-3zM8 7v2h8V7z"/>',
+  disc: '<path d="M12 4c5 0 9 2.500 9 5.500v5c0 3-4 5.500-9 5.500s-9-2.500-9-5.500v-5C3 6.500 7 4 12 4zm0 2C8 6 5 7.700 5 9.500S8 13 12 13s7-1.700 7-3.500S16 6 12 6z"/>',
+  play: '<path d="M12 2a4 4 0 012.600 7H16v2h-1.500c.200 3 1 5 3 7H6.500c2-2 2.800-4 3-7H8V9h1.400A4 4 0 0112 2zM5 19h14v3H5z"/>', ad: '<path d="M3 5h18v14H3zm7 3.500v7l6-3.500z"/>', book: '<path d="M3 5c3-1 6-1 8 .5v14C9 18 6 18 3 19zm18 0c-3-1-6-1-8 .5v14c2-1.500 5-1.500 8-.5z"/>', ear: '<path d="M12 2a7 7 0 017 7c0 4-4 5-4 9a4 4 0 01-8 0h2.500a1.500 1.500 0 003 0c0-5 4-6 4-9a4.500 4.500 0 00-9 0H5a7 7 0 017-7z"/>', home: '<path d="M4 12l8-8 8 8v8h-6v-6h-4v6H4z"/>', learn: '<path d="M12 5L1 10l11 5 11-5zM5 13.500V18c4 3 10 3 14 0v-4.500l-7 3.200z"/>', dict: '<path d="M5 3h12a2 2 0 012 2v16H7a3 3 0 01-3-3V4zm2 13a1.500 1.500 0 000 3h10v-3zM8 7v2h8V7z"/>',
   pt: '<path d="M12 2l3 7 7 3-7 3-3 7-3-7-7-3 7-3z"/>', fire: '<path d="M12 2c1 5 7 7 7 13a7 7 0 01-14 0c0-3 2-4 3-7 1 1 2 2 2 3 1-3 1-6 2-9z"/>', xp: '<path d="M13 2L4 14h7l-1 8 10-13h-7z"/>',
   word: '<path d="M5 4h14v4h-2V7h-3.500v10H16v2H8v-2h2.500V7H7v1H5z"/>', sent: '<path d="M3 4h18v12H11l-5 5v-5H3z"/>', pair: '<path d="M3 6h8v12H3zM13 6h8v12h-8z"/>', pen: '<path d="M4 17L15 6l3 3L7 20H4zM16 5l2-2 3 3-2 2z"/>', exam: '<path d="M6 3h12v2h4v3c0 3-2 5-4.500 5A6 6 0 0113 16v3h4v2H7v-2h4v-3a6 6 0 01-4.500-3C4 13 2 11 2 8V5h4z"/>', ok: '<path d="M9 19l-6-6 2.500-2.500L9 14 18.500 4.500 21 7z"/>', lock: '<path d="M6 10V8a6 6 0 0112 0v2h1v11H5V10zm3 0h6V8a3 3 0 00-6 0z"/>', say: '<path d="M4 9v6h4l6 5V4L8 9zM17 8c2 2 2 6 0 8l1.500 1.500c3-3 3-8 0-11z"/>', x: '<path d="M5 7.500L7.500 5 12 9.500 16.500 5 19 7.500 14.500 12l4.500 4.500-2.500 2.500L12 14.500 7.500 19 5 16.500 9.500 12z"/>'
 };

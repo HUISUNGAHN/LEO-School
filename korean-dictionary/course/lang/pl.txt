@@ -1,0 +1,140 @@
+cześć | do widzenia | proszę | dziękuję | tak | nie | przepraszam | dzień dobry | dobranoc | imię
+Dzień dobry, jak się pan ma? | Mam się dobrze, dziękuję | Mam na imię Leo | Miło mi pana poznać
+mężczyzna | kobieta | chłopiec | dziewczyna | przyjaciel | dziecko | nauczyciel | student | sąsiad | osoba
+Chłopiec jest moim przyjacielem | Kobieta jest nauczycielką | Jestem studentem | Kim jest ten mężczyzna?
+woda | chleb | mleko | kawa | herbata | jabłko | jajko | ryż | mięso | ser
+Piję wodę | Ona je jabłko | Chcemy kawę i chleb | On nie pije mleka
+jeden | dwa | trzy | cztery | pięć | sześć | siedem | osiem | dziewięć | dziesięć
+Mam dwoje dzieci | Są trzy jabłka | Jest piąta godzina | Ona ma dziesięć książek
+matka | ojciec | brat | siostra | syn | córka | babcia | dziadek | mąż | żona
+Moja matka jest w domu | To jest mój brat | Nasza babcia ma osiemdziesiąt lat | Kocham moją rodzinę
+czerwony | niebieski | zielony | żółty | czarny | biały | brązowy | pomarańczowy | różowy | szary
+Jabłko jest czerwone | Niebo jest niebieskie | Lubię zielony | Kot jest czarny i biały
+dom | pokój | kuchnia | drzwi | okno | stół | krzesło | łóżko | lampa | klucz
+Dom jest duży | Gdzie jest klucz? | Kot jest pod stołem | Proszę otworzyć okno
+pies | kot | ptak | koń | krowa | świnia | mysz | królik | niedźwiedź | lew
+Pies śpi | Ptak śpiewa | Mam kota | Lew jest silny
+jeść | pić | iść | przychodzić | widzieć | mówić | czytać | pisać | spać | pracować
+Czytam książkę | Oni pracują codziennie | Czy mówi pan po angielsku? | Chcemy spać
+dzisiaj | jutro | wczoraj | teraz | dzień | noc | tydzień | miesiąc | rok | godzina
+Dzisiaj jest poniedziałek | Przyjdę jutro | Która jest godzina? | Do zobaczenia w przyszłym tygodniu
+słońce | deszcz | śnieg | wiatr | chmura | gorący | zimny | wiosna | lato | zima
+Pada deszcz | Dzisiaj jest zimno | Lubię lato | Jutro będzie padać śnieg
+koszula | spodnie | spódnica | sukienka | buty | kapelusz | płaszcz | skarpetki | okulary | torba
+Koszula jest nowa | Szukam moich butów | Ona ma na sobie czerwoną sukienkę | Ten płaszcz jest za duży
+miasto | ulica | sklep | szkoła | szpital | bank | park | biblioteka | muzeum | kościół
+Bank jest blisko parku | Idziemy do muzeum | Szkoła jest na tej ulicy | Czy jest tu szpital?
+samochód | autobus | pociąg | rower | samolot | statek | taksówka | stacja | bilet | kierowca
+Pociąg jest spóźniony | Jeżdżę do pracy autobusem | Poproszę bilet do Paryża | Gdzie jest stacja?
+lotnisko | hotel | paszport | walizka | mapa | plaża | góra | kraj | wakacje | aparat fotograficzny
+Zgubiłem paszport | Hotel jest nad morzem | Jutro podróżujemy | Potrzebuję mapy
+pieniądze | cena | rynek | tani | drogi | nowy | stary | duży | mały | prezent
+Ile to kosztuje? | To jest za drogie | Kupuję prezent | Czy ma pan mniejszy?
+menu | śniadanie | obiad | kolacja | zupa | sałatka | sól | cukier | szklanka | rachunek
+Poproszę rachunek | Zupa jest gorąca | Poproszę menu | Jemy kolację o siódmej
+w lewo | w prawo | prosto | tutaj | tam | blisko | daleko | północ | południe | róg
+Proszę skręcić w lewo | Proszę iść prosto | To niedaleko stąd | Sklep jest na rogu
+głowa | ręka | stopa | oko | ucho | usta | serce | lekarz | lekarstwo | ból
+Boli mnie głowa | Potrzebuję lekarza | Ona jest dzisiaj chora | Proszę umyć ręce
+książka | długopis | papier | lekcja | pytanie | odpowiedź | słowo | język | egzamin | klasa
+Mam pytanie | Egzamin jest trudny | Uczymy się nowego języka | Odpowiedź jest poprawna
+biuro | praca | kolega z pracy | szef | spotkanie | list | telefon | komputer | inżynier | pielęgniarka
+Spotkanie zaczyna się o dziewiątej | Mój szef jest miły | Ona pracuje w biurze | Piszę list
+szczęśliwy | smutny | zmęczony | zły | przestraszony | głodny | spragniony | miłość | nadzieja | radość
+Jestem bardzo szczęśliwy | Czy jest pan głodny? | On jest dzisiaj zmęczony | Proszę się nie bać
+drzewo | kwiat | rzeka | morze | las | gwiazda | księżyc | ziemia | ogień | niebo
+Las jest cichy | Księżyc jest dziś w nocy jasny | Rzeka jest długa | Na niebie jest dużo gwiazd
+muzyka | film | gra | sport | piosenka | taniec | obraz | piłka nożna | pływać | gotować
+Lubię muzykę | W niedzielę gramy w piłkę nożną | Ona śpiewa piękną piosenkę | On umie pływać
+poniedziałek | wtorek | środa | czwartek | piątek | sobota | niedziela | weekend
+Dzisiaj jest wtorek | W sobotę nie pracuję | Do zobaczenia w piątek
+jedenaście | dwanaście | piętnaście | dwadzieścia | pięćdziesiąt | sto | tysiąc | zero
+Mam dwadzieścia lat | Rok ma dwanaście miesięcy | To kosztuje piętnaście euro
+kto | co | gdzie | kiedy | dlaczego | jak | ile | który
+Co to jest? | Kiedy pan przyjdzie? | Dlaczego jest pan smutny?
+i | lub | ale | z | bez | w | pod | ponieważ
+Poproszę herbatę z mlekiem | Kawa bez cukru | Jestem zmęczony, ale szczęśliwy
+banan | pomarańcza | winogrono | truskawka | cytryna | gruszka | brzoskwinia | wiśnia
+Cytryna jest żółta | Kupuję truskawki | Ta gruszka jest słodka
+ziemniak | pomidor | cebula | marchewka | kapusta | czosnek | ogórek | grzyb
+Kroję cebulę | Potrzebujemy dwóch ziemniaków | Króliki jedzą marchewki
+styczeń | luty | marzec | kwiecień | maj | czerwiec | lipiec | sierpień | wrzesień | październik | listopad | grudzień
+Moje urodziny są w maju | W styczniu jest zimno | Szkoła zaczyna się we wrześniu
+budzić się | wstawać | myć się | ubierać się | wychodzić | wracać | odpoczywać | kłaść się spać
+Wstaję o siódmej | Ona wraca wieczorem | W niedzielę odpoczywamy
+Korea | Japonia | Chiny | Francja | Niemcy | Włochy | Hiszpania | Polska | Anglia | Indie
+Pochodzę z Korei | Oni mieszkają w Niemczech | Włochy to piękny kraj
+zamek | wieża | most | pałac | teatr | fabryka | restauracja | poczta
+Most jest stary | Wieża jest bardzo wysoka | Jemy w restauracji
+wieś | pole | gospodarstwo | rolnik | owca | koza | kura | trawa
+Rolnik pracuje na polu | Owca je trawę | Wieś jest mała
+znaczek | koperta | paczka | adres | pocztówka | listonosz | wysyłać | otrzymywać
+Wysyłam paczkę | Jaki jest pana adres? | Ona pisze pocztówkę
+twarz | nos | włosy | ząb | język | policzek | broda | uśmiech
+On ma brodę | Jej włosy są długie | Dziecko ma mały nos
+gorączka | kaszel | przeziębienie | pacjent | apteka | tabletka | zdrowy | chory
+Mam gorączkę | Gdzie jest apteka? | Pacjent śpi
+matematyka | historia | geografia | fizyka | chemia | biologia | muzyka | sztuka
+Lubię historię | Matematyka jest trudna | Uczymy się chemii
+wysoki | niski | młody | stary | piękny | silny | mądry | miły
+Mój brat jest wysoki | Nauczyciel jest miły | Jej córka jest mądra
+kanapa | szafa | regał | lustro | dywan | zasłona | biurko | zegar
+Lustro wisi na ścianie | Siedzę na kanapie | Zegar jest stary
+mydło | ręcznik | szczoteczka do zębów | prysznic | wanna | grzebień | toaleta | maszynka do golenia
+Ręcznik jest czysty | Gdzie jest toaleta? | Potrzebuję mydła
+talerz | filiżanka | nóż | widelec | łyżka | garnek | butelka | miska
+Nóż jest ostry | Filiżanka jest pusta | Na stole są cztery talerze
+sprzątać | myć | zamiatać | naprawiać | otwierać | zamykać | brudny | czysty
+W sobotę sprzątam dom | On naprawia drzwi | Podłoga jest brudna
+młotek | gwóźdź | piła | śrubokręt | lina | drabina | igła | nożyczki
+Potrzebuję młotka | Drabina jest długa | Gdzie są nożyczki?
+drewno | żelazo | złoto | srebro | kamień | szkło | wełna | skóra
+Stół jest z drewna | Pierścionek jest ze złota | Żelazo jest ciężkie
+koło | kwadrat | trójkąt | linia | okrągły | długi | krótki | szeroki
+Stół jest okrągły | Droga jest szeroka | Rysuję koło
+twardy | miękki | ciężki | lekki | szybki | wolny | pełny | pusty
+Kamień jest twardy | Butelka jest pełna | Żółw jest powolny
+dawać | brać | znajdować | szukać | kłaść | nieść | pomagać | czekać
+Czy może mi pan pomóc? | Czekam na autobus | Ona niesie ciężką torbę
+urodziny | ślub | przyjęcie | ciasto | świeca | gość | zaproszenie | Boże Narodzenie
+Dzisiaj są moje urodziny | Goście przyjeżdżają | Ciasto jest słodkie
+kucharz | piekarz | prawnik | żołnierz | malarz | pisarz | piosenkarz | sędzia
+Piekarz robi chleb | Mój wujek jest prawnikiem | Pisarz pisze książkę
+wujek | ciocia | kuzyn | siostrzeniec | siostrzenica | wnuk | rodzice | niemowlę
+Moja ciocia mieszka w Hiszpanii | Niemowlę płacze | Moi rodzice są starzy
+pytać | odpowiadać | opowiadać | słuchać | rozumieć | wiedzieć | zapominać | myśleć
+Nie rozumiem | Proszę posłuchać | Zapomniałem jego imienia
+moneta | karta kredytowa | konto | dług | płacić | kupować | sprzedawać | oszczędzać
+Płacę kartą | On sprzedaje stare książki | Ona oszczędza pieniądze
+policja | złodziej | sąd | prawo | więzienie | świadek | winny | niewinny
+Policja szuka złodzieja | Mężczyzna jest niewinny | Prawo jest jasne
+gazeta | czasopismo | wiadomości | dziennikarz | radio | telewizja | reklama | program
+Codziennie rano czytam gazetę | Mój ojciec ogląda telewizję | Wiadomości są dobre
+internet | ekran | klawiatura | hasło | plik | wiadomość | bateria | robot
+Zapomniałem hasła | Bateria jest rozładowana | Ona pisze wiadomość
+piłka | drużyna | gracz | wygrywać | przegrywać | biegać | tenis | wyścig
+Nasza drużyna wygrała | On biega szybko | Gracz ma piłkę
+fortepian | gitara | skrzypce | bęben | flet | trąbka | koncert | orkiestra
+Ona gra na fortepianie | Koncert zaczyna się o ósmej | Bęben jest głośny
+obraz | posąg | artysta | powieść | wiersz | opowieść | autor | strona
+Obraz jest sławny | Czytam długą powieść | Opowieść jest prawdziwa
+słoń | tygrys | małpa | wilk | lis | jeleń | wąż | żyrafa
+Słoń jest bardzo duży | Wilk żyje w lesie | Małpa je banana
+ryba | wieloryb | delfin | rekin | krab | pszczoła | mrówka | motyl
+Wieloryb żyje w morzu | Pszczoła jest na kwiecie | Motyl jest piękny
+liść | korzeń | nasiono | gałąź | róża | ogród | rosnąć | dąb
+Liście są zielone | W ogrodzie są róże | Drzewo rośnie
+wyspa | jezioro | pustynia | dolina | wzgórze | wybrzeże | wodospad | jaskinia
+Jezioro jest głębokie | Wyspa jest daleko | Pustynia jest sucha
+burza | grzmot | błyskawica | powódź | trzęsienie ziemi | mgła | lód | tęcza
+Nadchodzi burza | Boję się grzmotu | Lód jest zimny
+planeta | wszechświat | rakieta | astronauta | teleskop | światło | ciemność | satelita
+Ziemia jest planetą | Rakieta leci na księżyc | Światło jest silne
+eksperyment | wynik | energia | maszyna | odkrycie | naukowiec | laboratorium | elektryczność
+Eksperyment jest zakończony | Naukowiec pracuje w laboratorium | Maszyna nie działa
+król | królowa | wojna | pokój | bitwa | miecz | imperium | wiek
+Król ma miecz | Chcemy pokoju | Wojna była długa
+prawda | wolność | sprawiedliwość | piękno | mądrość | pamięć | sen | szczęście
+Miałem sen | Wolność jest ważna | Proszę powiedzieć mi prawdę
+zawsze | nigdy | często | czasami | rzadko | już | wkrótce | znowu
+Rano zawsze piję kawę | On nigdy nie je mięsa | Do zobaczenia wkrótce

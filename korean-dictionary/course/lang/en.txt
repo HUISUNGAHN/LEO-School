@@ -1,0 +1,140 @@
+hello | goodbye | please | thank you | yes | no | sorry | good morning | good night | name
+Good morning, how are you? | I am fine, thank you | My name is Leo | Nice to meet you
+man | woman | boy | girl | friend | child | teacher | student | neighbour | person
+The boy is my friend | The woman is a teacher | I am a student | Who is that man?
+water | bread | milk | coffee | tea | apple | egg | rice | meat | cheese
+I drink water | She eats an apple | We want coffee and bread | He does not drink milk
+one | two | three | four | five | six | seven | eight | nine | ten
+I have two children | There are three apples | It is five o'clock | She has ten books
+mother | father | brother | sister | son | daughter | grandmother | grandfather | husband | wife
+My mother is at home | This is my brother | Our grandmother is eighty years old | I love my family
+red | blue | green | yellow | black | white | brown | orange | pink | grey
+The apple is red | The sky is blue | I like green | The cat is black and white
+house | room | kitchen | door | window | table | chair | bed | lamp | key
+The house is big | Where is the key? | The cat is under the table | Open the window, please
+dog | cat | bird | horse | cow | pig | mouse | rabbit | bear | lion
+The dog is sleeping | The bird is singing | I have a cat | The lion is strong
+to eat | to drink | to go | to come | to see | to speak | to read | to write | to sleep | to work
+I am reading a book | They work every day | Do you speak English? | We want to sleep
+today | tomorrow | yesterday | now | day | night | week | month | year | hour
+Today is Monday | I am coming tomorrow | What time is it? | See you next week
+sun | rain | snow | wind | cloud | hot | cold | spring | summer | winter
+It is raining | It is cold today | I like summer | It will snow tomorrow
+shirt | trousers | skirt | dress | shoes | hat | coat | socks | glasses | bag
+The shirt is new | I am looking for my shoes | She is wearing a red dress | This coat is too big
+city | street | shop | school | hospital | bank | park | library | museum | church
+The bank is near the park | We are going to the museum | The school is on this street | Is there a hospital here?
+car | bus | train | bicycle | plane | ship | taxi | station | ticket | driver
+The train is late | I go to work by bus | A ticket to Paris, please | Where is the station?
+airport | hotel | passport | suitcase | map | beach | mountain | country | holiday | camera
+I have lost my passport | The hotel is by the sea | We are travelling tomorrow | I need a map
+money | price | market | cheap | expensive | new | old | big | small | gift
+How much does this cost? | It is too expensive | I am buying a gift | Do you have a smaller one?
+menu | breakfast | lunch | dinner | soup | salad | salt | sugar | glass | bill
+The bill, please | The soup is hot | I would like the menu | We eat dinner at seven o'clock
+left | right | straight on | here | there | near | far | north | south | corner
+Turn left | Go straight on | It is not far from here | The shop is on the corner
+head | hand | foot | eye | ear | mouth | heart | doctor | medicine | pain
+My head hurts | I need a doctor | She is ill today | Wash your hands
+book | pen | paper | lesson | question | answer | word | language | exam | class
+I have a question | The exam is difficult | We are learning a new language | The answer is correct
+office | job | colleague | boss | meeting | letter | telephone | computer | engineer | nurse
+The meeting starts at nine o'clock | My boss is friendly | She works in an office | I am writing a letter
+happy | sad | tired | angry | afraid | hungry | thirsty | love | hope | joy
+I am very happy | Are you hungry? | He is tired today | Do not be afraid
+tree | flower | river | sea | forest | star | moon | earth | fire | sky
+The forest is quiet | The moon is bright tonight | The river is long | There are many stars in the sky
+music | film | game | sport | song | dance | picture | football | to swim | to cook
+I like music | We play football on Sunday | She is singing a beautiful song | He can swim
+Monday | Tuesday | Wednesday | Thursday | Friday | Saturday | Sunday | weekend
+Today is Tuesday | I do not work on Saturday | See you on Friday
+eleven | twelve | fifteen | twenty | fifty | hundred | thousand | zero
+I am twenty years old | There are twelve months in a year | This costs fifteen euros
+who | what | where | when | why | how | how much | which
+What is this? | When are you coming? | Why are you sad?
+and | or | but | with | without | in | under | because
+Tea with milk, please | Coffee without sugar | I am tired, but happy
+banana | orange | grape | strawberry | lemon | pear | peach | cherry
+The lemon is yellow | I am buying strawberries | This pear is sweet
+potato | tomato | onion | carrot | cabbage | garlic | cucumber | mushroom
+I am cutting the onion | We need two potatoes | Rabbits eat carrots
+January | February | March | April | May | June | July | August | September | October | November | December
+My birthday is in May | It is cold in January | School starts in September
+to wake up | to get up | to wash | to get dressed | to go out | to come back | to rest | to go to bed
+I get up at seven o'clock | She comes back in the evening | We rest on Sunday
+Korea | Japan | China | France | Germany | Italy | Spain | Poland | England | India
+I come from Korea | They live in Germany | Italy is a beautiful country
+castle | tower | bridge | palace | theatre | factory | restaurant | post office
+The bridge is old | The tower is very high | We eat in a restaurant
+village | field | farm | farmer | sheep | goat | hen | grass
+The farmer works in the field | The sheep is eating grass | The village is small
+stamp | envelope | parcel | address | postcard | postman | to send | to receive
+I am sending a parcel | What is your address? | She is writing a postcard
+face | nose | hair | tooth | tongue | cheek | beard | smile
+He has a beard | Her hair is long | The child has a small nose
+fever | cough | cold (illness) | patient | pharmacy | tablet | healthy | ill
+I have a fever | Where is the pharmacy? | The patient is sleeping
+mathematics | history | geography | physics | chemistry | biology | music | art
+I like history | Mathematics is difficult | We are learning chemistry
+tall | short (person) | young | old | beautiful | strong | clever | kind
+My brother is tall | The teacher is kind | Her daughter is clever
+sofa | wardrobe | bookshelf | mirror | carpet | curtain | desk | clock
+The mirror is on the wall | I am sitting on the sofa | The clock is old
+soap | towel | toothbrush | shower | bath | comb | toilet | razor
+The towel is clean | Where is the toilet? | I need soap
+plate | cup | knife | fork | spoon | pot | bottle | bowl
+The knife is sharp | The cup is empty | There are four plates on the table
+to clean | to wash | to sweep | to repair | to open | to close | dirty | clean
+I clean the house on Saturday | He is repairing the door | The floor is dirty
+hammer | nail | saw | screwdriver | rope | ladder | needle | scissors
+I need a hammer | The ladder is long | Where are the scissors?
+wood | iron | gold | silver | stone | glass | wool | leather
+The table is made of wood | The ring is made of gold | Iron is heavy
+circle | square | triangle | line | round | long | short | wide
+The table is round | The road is wide | I am drawing a circle
+hard | soft | heavy | light | fast | slow | full | empty
+The stone is hard | The bottle is full | The tortoise is slow
+to give | to take | to find | to look for | to put | to carry | to help | to wait
+Can you help me? | I am waiting for the bus | She is carrying a heavy bag
+birthday | wedding | party | cake | candle | guest | invitation | Christmas
+Today is my birthday | The guests are arriving | The cake is sweet
+cook | baker | lawyer | soldier | painter | writer | singer | judge
+The baker makes bread | My uncle is a lawyer | The writer is writing a book
+uncle | aunt | cousin | nephew | niece | grandson | parents | baby
+My aunt lives in Spain | The baby is crying | My parents are old
+to ask | to answer | to tell | to listen | to understand | to know | to forget | to think
+I do not understand | Listen, please | I have forgotten his name
+coin | credit card | account | debt | to pay | to buy | to sell | to save
+I am paying by card | He sells old books | She is saving money
+police | thief | court | law | prison | witness | guilty | innocent
+The police are looking for the thief | The man is innocent | The law is clear
+newspaper | magazine | news | journalist | radio | television | advertisement | programme
+I read the newspaper every morning | My father is watching television | The news is good
+internet | screen | keyboard | password | file | message | battery | robot
+I have forgotten my password | The battery is empty | She is writing a message
+ball | team | player | to win | to lose | to run | tennis | race
+Our team has won | He runs fast | The player has the ball
+piano | guitar | violin | drum | flute | trumpet | concert | orchestra
+She plays the piano | The concert begins at eight o'clock | The drum is loud
+painting | statue | artist | novel | poem | story | author | page
+The painting is famous | I am reading a long novel | The story is true
+elephant | tiger | monkey | wolf | fox | deer | snake | giraffe
+The elephant is very big | The wolf lives in the forest | The monkey is eating a banana
+fish | whale | dolphin | shark | crab | bee | ant | butterfly
+The whale lives in the sea | The bee is on the flower | The butterfly is beautiful
+leaf | root | seed | branch | rose | garden | to grow | oak
+The leaves are green | There are roses in the garden | The tree is growing
+island | lake | desert | valley | hill | coast | waterfall | cave
+The lake is deep | The island is far away | The desert is dry
+storm | thunder | lightning | flood | earthquake | fog | ice | rainbow
+The storm is coming | I am afraid of thunder | The ice is cold
+planet | universe | rocket | astronaut | telescope | light | darkness | satellite
+The earth is a planet | The rocket is flying to the moon | The light is strong
+experiment | result | energy | machine | discovery | scientist | laboratory | electricity
+The experiment is finished | The scientist works in the laboratory | The machine does not work
+king | queen | war | peace | battle | sword | empire | century
+The king has a sword | We want peace | The war was long
+truth | freedom | justice | beauty | wisdom | memory | dream | luck
+I had a dream | Freedom is important | Tell me the truth
+always | never | often | sometimes | rarely | already | soon | again
+I always drink coffee in the morning | He never eats meat | See you soon

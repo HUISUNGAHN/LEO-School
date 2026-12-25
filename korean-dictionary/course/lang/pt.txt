@@ -1,0 +1,140 @@
+olá | tchau | por favor | obrigado | sim | não | desculpe | bom dia | boa noite | o nome
+Bom dia, como vai? | Eu estou bem, obrigado | Meu nome é Leo | Prazer em conhecê-lo
+o homem | a mulher | o menino | a menina | o amigo | a criança | o professor | o estudante | o vizinho | a pessoa
+O menino é meu amigo | A mulher é professora | Eu sou estudante | Quem é aquele homem?
+a água | o pão | o leite | o café | o chá | a maçã | o ovo | o arroz | a carne | o queijo
+Eu bebo água | Ela come uma maçã | Nós queremos café e pão | Ele não bebe leite
+um | dois | três | quatro | cinco | seis | sete | oito | nove | dez
+Eu tenho dois filhos | Há três maçãs | São cinco horas | Ela tem dez livros
+a mãe | o pai | o irmão | a irmã | o filho | a filha | a avó | o avô | o marido | a esposa
+Minha mãe está em casa | Este é meu irmão | Nossa avó tem oitenta anos | Eu amo minha família
+vermelho | azul | verde | amarelo | preto | branco | marrom | laranja | rosa | cinza
+A maçã é vermelha | O céu é azul | Eu gosto de verde | O gato é preto e branco
+a casa | o quarto | a cozinha | a porta | a janela | a mesa | a cadeira | a cama | a lâmpada | a chave
+A casa é grande | Onde está a chave? | O gato está debaixo da mesa | Abra a janela, por favor
+o cachorro | o gato | o pássaro | o cavalo | a vaca | o porco | o rato | o coelho | o urso | o leão
+O cachorro está dormindo | O pássaro está cantando | Eu tenho um gato | O leão é forte
+comer | beber | ir | vir | ver | falar | ler | escrever | dormir | trabalhar
+Eu estou lendo um livro | Eles trabalham todos os dias | Você fala inglês? | Nós queremos dormir
+hoje | amanhã | ontem | agora | o dia | a noite | a semana | o mês | o ano | a hora
+Hoje é segunda-feira | Eu venho amanhã | Que horas são? | Até a próxima semana
+o sol | a chuva | a neve | o vento | a nuvem | quente | frio | a primavera | o verão | o inverno
+Está chovendo | Hoje está frio | Eu gosto do verão | Amanhã vai nevar
+a camisa | a calça | a saia | o vestido | os sapatos | o chapéu | o casaco | as meias | os óculos | a bolsa
+A camisa é nova | Estou procurando meus sapatos | Ela está usando um vestido vermelho | Este casaco é grande demais
+a cidade | a rua | a loja | a escola | o hospital | o banco | o parque | a biblioteca | o museu | a igreja
+O banco fica perto do parque | Nós vamos ao museu | A escola fica nesta rua | Há um hospital aqui?
+o carro | o ônibus | o trem | a bicicleta | o avião | o navio | o táxi | a estação | a passagem | o motorista
+O trem está atrasado | Eu vou para o trabalho de ônibus | Uma passagem para Paris, por favor | Onde fica a estação?
+o aeroporto | o hotel | o passaporte | a mala | o mapa | a praia | a montanha | o país | as férias | a câmera
+Eu perdi meu passaporte | O hotel fica à beira-mar | Nós viajamos amanhã | Eu preciso de um mapa
+o dinheiro | o preço | o mercado | barato | caro | novo | velho | grande | pequeno | o presente
+Quanto custa isto? | É caro demais | Eu estou comprando um presente | Você tem um menor?
+o cardápio | o café da manhã | o almoço | o jantar | a sopa | a salada | o sal | o açúcar | o copo | a conta
+A conta, por favor | A sopa está quente | Eu gostaria do cardápio | Nós jantamos às sete horas
+à esquerda | à direita | em frente | aqui | lá | perto | longe | o norte | o sul | a esquina
+Vire à esquerda | Siga em frente | Não é longe daqui | A loja fica na esquina
+a cabeça | a mão | o pé | o olho | a orelha | a boca | o coração | o médico | o remédio | a dor
+Minha cabeça dói | Eu preciso de um médico | Ela está doente hoje | Lave as mãos
+o livro | a caneta | o papel | a lição | a pergunta | a resposta | a palavra | a língua | o exame | a turma
+Eu tenho uma pergunta | O exame é difícil | Nós estamos aprendendo uma nova língua | A resposta está certa
+o escritório | o emprego | o colega | o chefe | a reunião | a carta | o telefone | o computador | o engenheiro | a enfermeira
+A reunião começa às nove horas | Meu chefe é simpático | Ela trabalha em um escritório | Eu estou escrevendo uma carta
+feliz | triste | cansado | zangado | assustado | faminto | sedento | o amor | a esperança | a alegria
+Eu estou muito feliz | Você está com fome? | Ele está cansado hoje | Não tenha medo
+a árvore | a flor | o rio | o mar | a floresta | a estrela | a lua | a terra | o fogo | o céu
+A floresta está silenciosa | A lua está brilhante esta noite | O rio é longo | Há muitas estrelas no céu
+a música | o filme | o jogo | o esporte | a canção | a dança | a imagem | o futebol | nadar | cozinhar
+Eu gosto de música | Nós jogamos futebol no domingo | Ela está cantando uma bela canção | Ele sabe nadar
+a segunda-feira | a terça-feira | a quarta-feira | a quinta-feira | a sexta-feira | o sábado | o domingo | o fim de semana
+Hoje é terça-feira | Eu não trabalho no sábado | Até sexta-feira
+onze | doze | quinze | vinte | cinquenta | cem | mil | zero
+Eu tenho vinte anos | Há doze meses em um ano | Isto custa quinze euros
+quem | o que | onde | quando | por que | como | quanto | qual
+O que é isto? | Quando você vem? | Por que você está triste?
+e | ou | mas | com | sem | em | debaixo de | porque
+Um chá com leite, por favor | Um café sem açúcar | Estou cansado, mas feliz
+a banana | a laranja | a uva | o morango | o limão | a pera | o pêssego | a cereja
+O limão é amarelo | Eu estou comprando morangos | Esta pera está doce
+a batata | o tomate | a cebola | a cenoura | o repolho | o alho | o pepino | o cogumelo
+Eu estou cortando a cebola | Nós precisamos de duas batatas | Os coelhos comem cenouras
+janeiro | fevereiro | março | abril | maio | junho | julho | agosto | setembro | outubro | novembro | dezembro
+Meu aniversário é em maio | Faz frio em janeiro | A escola começa em setembro
+acordar | levantar-se | lavar-se | vestir-se | sair | voltar | descansar | deitar-se
+Eu me levanto às sete horas | Ela volta à noite | Nós descansamos no domingo
+a Coreia | o Japão | a China | a França | a Alemanha | a Itália | a Espanha | a Polônia | a Inglaterra | a Índia
+Eu venho da Coreia | Eles moram na Alemanha | A Itália é um país bonito
+o castelo | a torre | a ponte | o palácio | o teatro | a fábrica | o restaurante | o correio
+A ponte é velha | A torre é muito alta | Nós comemos em um restaurante
+a aldeia | o campo | a fazenda | o fazendeiro | a ovelha | a cabra | a galinha | a grama
+O fazendeiro trabalha no campo | A ovelha está comendo grama | A aldeia é pequena
+o selo | o envelope | o pacote | o endereço | o cartão-postal | o carteiro | enviar | receber
+Eu estou enviando um pacote | Qual é o seu endereço? | Ela está escrevendo um cartão-postal
+o rosto | o nariz | o cabelo | o dente | a língua | a bochecha | a barba | o sorriso
+Ele tem barba | O cabelo dela é comprido | A criança tem um nariz pequeno
+a febre | a tosse | o resfriado | o paciente | a farmácia | o comprimido | saudável | doente
+Eu estou com febre | Onde fica a farmácia? | O paciente está dormindo
+a matemática | a história | a geografia | a física | a química | a biologia | a música | a arte
+Eu gosto de história | A matemática é difícil | Nós estamos aprendendo química
+alto | baixo | jovem | velho | bonito | forte | inteligente | gentil
+Meu irmão é alto | O professor é gentil | A filha dela é inteligente
+o sofá | o guarda-roupa | a estante | o espelho | o tapete | a cortina | a escrivaninha | o relógio
+O espelho está na parede | Eu estou sentado no sofá | O relógio é velho
+o sabonete | a toalha | a escova de dentes | o chuveiro | a banheira | o pente | o banheiro | o aparelho de barbear
+A toalha está limpa | Onde fica o banheiro? | Eu preciso de sabonete
+o prato | a xícara | a faca | o garfo | a colher | a panela | a garrafa | a tigela
+A faca está afiada | A xícara está vazia | Há quatro pratos na mesa
+limpar | lavar | varrer | consertar | abrir | fechar | sujo | limpo
+Eu limpo a casa no sábado | Ele está consertando a porta | O chão está sujo
+o martelo | o prego | a serra | a chave de fenda | a corda | a escada | a agulha | a tesoura
+Eu preciso de um martelo | A escada é comprida | Onde está a tesoura?
+a madeira | o ferro | o ouro | a prata | a pedra | o vidro | a lã | o couro
+A mesa é de madeira | O anel é de ouro | O ferro é pesado
+o círculo | o quadrado | o triângulo | a linha | redondo | comprido | curto | largo
+A mesa é redonda | A rua é larga | Eu estou desenhando um círculo
+duro | macio | pesado | leve | rápido | lento | cheio | vazio
+A pedra é dura | A garrafa está cheia | A tartaruga é lenta
+dar | pegar | encontrar | procurar | colocar | carregar | ajudar | esperar
+Você pode me ajudar? | Eu estou esperando o ônibus | Ela está carregando uma bolsa pesada
+o aniversário | o casamento | a festa | o bolo | a vela | o convidado | o convite | o Natal
+Hoje é meu aniversário | Os convidados estão chegando | O bolo é doce
+o cozinheiro | o padeiro | o advogado | o soldado | o pintor | o escritor | o cantor | o juiz
+O padeiro faz pão | Meu tio é advogado | O escritor está escrevendo um livro
+o tio | a tia | o primo | o sobrinho | a sobrinha | o neto | os pais | o bebê
+Minha tia mora na Espanha | O bebê está chorando | Meus pais são idosos
+perguntar | responder | contar | escutar | entender | saber | esquecer | pensar
+Eu não entendo | Escute, por favor | Eu esqueci o nome dele
+a moeda | o cartão de crédito | a conta | a dívida | pagar | comprar | vender | economizar
+Eu pago com cartão | Ele vende livros velhos | Ela está economizando dinheiro
+a polícia | o ladrão | o tribunal | a lei | a prisão | a testemunha | culpado | inocente
+A polícia está procurando o ladrão | O homem é inocente | A lei é clara
+o jornal | a revista | as notícias | o jornalista | o rádio | a televisão | o anúncio | o programa
+Eu leio o jornal toda manhã | Meu pai está assistindo à televisão | As notícias são boas
+a internet | a tela | o teclado | a senha | o arquivo | a mensagem | a bateria | o robô
+Eu esqueci minha senha | A bateria acabou | Ela está escrevendo uma mensagem
+a bola | o time | o jogador | ganhar | perder | correr | o tênis | a corrida
+Nosso time ganhou | Ele corre rápido | O jogador está com a bola
+o piano | o violão | o violino | o tambor | a flauta | o trompete | o concerto | a orquestra
+Ela toca piano | O concerto começa às oito horas | O tambor é barulhento
+o quadro | a estátua | o artista | o romance | o poema | a história | o autor | a página
+O quadro é famoso | Eu estou lendo um romance longo | A história é verdadeira
+o elefante | o tigre | o macaco | o lobo | a raposa | o cervo | a cobra | a girafa
+O elefante é muito grande | O lobo vive na floresta | O macaco está comendo uma banana
+o peixe | a baleia | o golfinho | o tubarão | o caranguejo | a abelha | a formiga | a borboleta
+A baleia vive no mar | A abelha está na flor | A borboleta é bonita
+a folha | a raiz | a semente | o galho | a rosa | o jardim | crescer | o carvalho
+As folhas são verdes | Há rosas no jardim | A árvore está crescendo
+a ilha | o lago | o deserto | o vale | a colina | a costa | a cachoeira | a caverna
+O lago é fundo | A ilha fica longe | O deserto é seco
+a tempestade | o trovão | o relâmpago | a enchente | o terremoto | a neblina | o gelo | o arco-íris
+A tempestade está chegando | Eu tenho medo de trovão | O gelo é frio
+o planeta | o universo | o foguete | o astronauta | o telescópio | a luz | a escuridão | o satélite
+A terra é um planeta | O foguete está voando para a lua | A luz é forte
+o experimento | o resultado | a energia | a máquina | a descoberta | o cientista | o laboratório | a eletricidade
+O experimento terminou | O cientista trabalha no laboratório | A máquina não funciona
+o rei | a rainha | a guerra | a paz | a batalha | a espada | o império | o século
+O rei tem uma espada | Nós queremos paz | A guerra foi longa
+a verdade | a liberdade | a justiça | a beleza | a sabedoria | a memória | o sonho | a sorte
+Eu tive um sonho | A liberdade é importante | Diga-me a verdade
+sempre | nunca | muitas vezes | às vezes | raramente | já | em breve | de novo
+Eu sempre bebo café de manhã | Ele nunca come carne | Até logo

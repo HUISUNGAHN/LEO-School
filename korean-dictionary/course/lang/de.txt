@@ -1,0 +1,140 @@
+hallo | auf Wiedersehen | bitte | danke | ja | nein | Entschuldigung | guten Morgen | gute Nacht | der Name
+Guten Morgen, wie geht es Ihnen? | Mir geht es gut, danke | Ich heiße Leo | Freut mich, Sie kennenzulernen
+der Mann | die Frau | der Junge | das Mädchen | der Freund | das Kind | der Lehrer | der Student | der Nachbar | die Person
+Der Junge ist mein Freund | Die Frau ist Lehrerin | Ich bin Student | Wer ist dieser Mann?
+das Wasser | das Brot | die Milch | der Kaffee | der Tee | der Apfel | das Ei | der Reis | das Fleisch | der Käse
+Ich trinke Wasser | Sie isst einen Apfel | Wir möchten Kaffee und Brot | Er trinkt keine Milch
+eins | zwei | drei | vier | fünf | sechs | sieben | acht | neun | zehn
+Ich habe zwei Kinder | Es gibt drei Äpfel | Es ist fünf Uhr | Sie hat zehn Bücher
+die Mutter | der Vater | der Bruder | die Schwester | der Sohn | die Tochter | die Großmutter | der Großvater | der Ehemann | die Ehefrau
+Meine Mutter ist zu Hause | Das ist mein Bruder | Unsere Großmutter ist achtzig Jahre alt | Ich liebe meine Familie
+rot | blau | grün | gelb | schwarz | weiß | braun | orange | rosa | grau
+Der Apfel ist rot | Der Himmel ist blau | Ich mag Grün | Die Katze ist schwarz und weiß
+das Haus | das Zimmer | die Küche | die Tür | das Fenster | der Tisch | der Stuhl | das Bett | die Lampe | der Schlüssel
+Das Haus ist groß | Wo ist der Schlüssel? | Die Katze ist unter dem Tisch | Öffnen Sie bitte das Fenster
+der Hund | die Katze | der Vogel | das Pferd | die Kuh | das Schwein | die Maus | das Kaninchen | der Bär | der Löwe
+Der Hund schläft | Der Vogel singt | Ich habe eine Katze | Der Löwe ist stark
+essen | trinken | gehen | kommen | sehen | sprechen | lesen | schreiben | schlafen | arbeiten
+Ich lese ein Buch | Sie arbeiten jeden Tag | Sprechen Sie Englisch? | Wir wollen schlafen
+heute | morgen | gestern | jetzt | der Tag | die Nacht | die Woche | der Monat | das Jahr | die Stunde
+Heute ist Montag | Ich komme morgen | Wie spät ist es? | Bis nächste Woche
+die Sonne | der Regen | der Schnee | der Wind | die Wolke | heiß | kalt | der Frühling | der Sommer | der Winter
+Es regnet | Heute ist es kalt | Ich mag den Sommer | Morgen wird es schneien
+das Hemd | die Hose | der Rock | das Kleid | die Schuhe | der Hut | der Mantel | die Socken | die Brille | die Tasche
+Das Hemd ist neu | Ich suche meine Schuhe | Sie trägt ein rotes Kleid | Dieser Mantel ist zu groß
+die Stadt | die Straße | das Geschäft | die Schule | das Krankenhaus | die Bank | der Park | die Bibliothek | das Museum | die Kirche
+Die Bank ist in der Nähe des Parks | Wir gehen ins Museum | Die Schule ist in dieser Straße | Gibt es hier ein Krankenhaus?
+das Auto | der Bus | der Zug | das Fahrrad | das Flugzeug | das Schiff | das Taxi | der Bahnhof | die Fahrkarte | der Fahrer
+Der Zug hat Verspätung | Ich fahre mit dem Bus zur Arbeit | Eine Fahrkarte nach Paris, bitte | Wo ist der Bahnhof?
+der Flughafen | das Hotel | der Reisepass | der Koffer | die Karte | der Strand | der Berg | das Land | der Urlaub | die Kamera
+Ich habe meinen Reisepass verloren | Das Hotel ist am Meer | Wir reisen morgen | Ich brauche eine Karte
+das Geld | der Preis | der Markt | billig | teuer | neu | alt | groß | klein | das Geschenk
+Wie viel kostet das? | Es ist zu teuer | Ich kaufe ein Geschenk | Haben Sie etwas Kleineres?
+die Speisekarte | das Frühstück | das Mittagessen | das Abendessen | die Suppe | der Salat | das Salz | der Zucker | das Glas | die Rechnung
+Die Rechnung, bitte | Die Suppe ist heiß | Ich hätte gern die Speisekarte | Wir essen um sieben Uhr zu Abend
+links | rechts | geradeaus | hier | dort | nah | weit | der Norden | der Süden | die Ecke
+Biegen Sie links ab | Gehen Sie geradeaus | Es ist nicht weit von hier | Das Geschäft ist an der Ecke
+der Kopf | die Hand | der Fuß | das Auge | das Ohr | der Mund | das Herz | der Arzt | das Medikament | der Schmerz
+Mein Kopf tut weh | Ich brauche einen Arzt | Sie ist heute krank | Waschen Sie sich die Hände
+das Buch | der Stift | das Papier | die Lektion | die Frage | die Antwort | das Wort | die Sprache | die Prüfung | die Klasse
+Ich habe eine Frage | Die Prüfung ist schwierig | Wir lernen eine neue Sprache | Die Antwort ist richtig
+das Büro | die Arbeitsstelle | der Kollege | der Chef | die Besprechung | der Brief | das Telefon | der Computer | der Ingenieur | die Krankenschwester
+Die Besprechung beginnt um neun Uhr | Mein Chef ist freundlich | Sie arbeitet in einem Büro | Ich schreibe einen Brief
+glücklich | traurig | müde | wütend | ängstlich | hungrig | durstig | die Liebe | die Hoffnung | die Freude
+Ich bin sehr glücklich | Haben Sie Hunger? | Er ist heute müde | Haben Sie keine Angst
+der Baum | die Blume | der Fluss | das Meer | der Wald | der Stern | der Mond | die Erde | das Feuer | der Himmel
+Der Wald ist ruhig | Der Mond ist heute Nacht hell | Der Fluss ist lang | Es gibt viele Sterne am Himmel
+die Musik | der Film | das Spiel | der Sport | das Lied | der Tanz | das Bild | der Fußball | schwimmen | kochen
+Ich mag Musik | Wir spielen am Sonntag Fußball | Sie singt ein schönes Lied | Er kann schwimmen
+der Montag | der Dienstag | der Mittwoch | der Donnerstag | der Freitag | der Samstag | der Sonntag | das Wochenende
+Heute ist Dienstag | Am Samstag arbeite ich nicht | Bis Freitag
+elf | zwölf | fünfzehn | zwanzig | fünfzig | hundert | tausend | null
+Ich bin zwanzig Jahre alt | Ein Jahr hat zwölf Monate | Das kostet fünfzehn Euro
+wer | was | wo | wann | warum | wie | wie viel | welcher
+Was ist das? | Wann kommen Sie? | Warum sind Sie traurig?
+und | oder | aber | mit | ohne | in | unter | weil
+Einen Tee mit Milch, bitte | Kaffee ohne Zucker | Ich bin müde, aber glücklich
+die Banane | die Orange | die Traube | die Erdbeere | die Zitrone | die Birne | der Pfirsich | die Kirsche
+Die Zitrone ist gelb | Ich kaufe Erdbeeren | Diese Birne ist süß
+die Kartoffel | die Tomate | die Zwiebel | die Karotte | der Kohl | der Knoblauch | die Gurke | der Pilz
+Ich schneide die Zwiebel | Wir brauchen zwei Kartoffeln | Kaninchen fressen Karotten
+Januar | Februar | März | April | Mai | Juni | Juli | August | September | Oktober | November | Dezember
+Mein Geburtstag ist im Mai | Im Januar ist es kalt | Die Schule beginnt im September
+aufwachen | aufstehen | sich waschen | sich anziehen | ausgehen | zurückkommen | sich ausruhen | ins Bett gehen
+Ich stehe um sieben Uhr auf | Sie kommt am Abend zurück | Wir ruhen uns am Sonntag aus
+Korea | Japan | China | Frankreich | Deutschland | Italien | Spanien | Polen | England | Indien
+Ich komme aus Korea | Sie wohnen in Deutschland | Italien ist ein schönes Land
+das Schloss | der Turm | die Brücke | der Palast | das Theater | die Fabrik | das Restaurant | die Post
+Die Brücke ist alt | Der Turm ist sehr hoch | Wir essen in einem Restaurant
+das Dorf | das Feld | der Bauernhof | der Bauer | das Schaf | die Ziege | die Henne | das Gras
+Der Bauer arbeitet auf dem Feld | Das Schaf frisst Gras | Das Dorf ist klein
+die Briefmarke | der Umschlag | das Paket | die Adresse | die Postkarte | der Briefträger | schicken | bekommen
+Ich schicke ein Paket | Wie ist Ihre Adresse? | Sie schreibt eine Postkarte
+das Gesicht | die Nase | die Haare | der Zahn | die Zunge | die Wange | der Bart | das Lächeln
+Er hat einen Bart | Ihre Haare sind lang | Das Kind hat eine kleine Nase
+das Fieber | der Husten | die Erkältung | der Patient | die Apotheke | die Tablette | gesund | krank
+Ich habe Fieber | Wo ist die Apotheke? | Der Patient schläft
+die Mathematik | die Geschichte | die Geografie | die Physik | die Chemie | die Biologie | die Musik | die Kunst
+Ich mag Geschichte | Mathematik ist schwierig | Wir lernen Chemie
+groß | klein | jung | alt | schön | stark | klug | freundlich
+Mein Bruder ist groß | Der Lehrer ist freundlich | Ihre Tochter ist klug
+das Sofa | der Kleiderschrank | das Bücherregal | der Spiegel | der Teppich | der Vorhang | der Schreibtisch | die Uhr
+Der Spiegel hängt an der Wand | Ich sitze auf dem Sofa | Die Uhr ist alt
+die Seife | das Handtuch | die Zahnbürste | die Dusche | die Badewanne | der Kamm | die Toilette | der Rasierer
+Das Handtuch ist sauber | Wo ist die Toilette? | Ich brauche Seife
+der Teller | die Tasse | das Messer | die Gabel | der Löffel | der Topf | die Flasche | die Schüssel
+Das Messer ist scharf | Die Tasse ist leer | Auf dem Tisch stehen vier Teller
+putzen | waschen | fegen | reparieren | öffnen | schließen | schmutzig | sauber
+Am Samstag putze ich das Haus | Er repariert die Tür | Der Boden ist schmutzig
+der Hammer | der Nagel | die Säge | der Schraubenzieher | das Seil | die Leiter | die Nadel | die Schere
+Ich brauche einen Hammer | Die Leiter ist lang | Wo ist die Schere?
+das Holz | das Eisen | das Gold | das Silber | der Stein | das Glas | die Wolle | das Leder
+Der Tisch ist aus Holz | Der Ring ist aus Gold | Eisen ist schwer
+der Kreis | das Quadrat | das Dreieck | die Linie | rund | lang | kurz | breit
+Der Tisch ist rund | Die Straße ist breit | Ich zeichne einen Kreis
+hart | weich | schwer | leicht | schnell | langsam | voll | leer
+Der Stein ist hart | Die Flasche ist voll | Die Schildkröte ist langsam
+geben | nehmen | finden | suchen | legen | tragen | helfen | warten
+Können Sie mir helfen? | Ich warte auf den Bus | Sie trägt eine schwere Tasche
+der Geburtstag | die Hochzeit | die Party | der Kuchen | die Kerze | der Gast | die Einladung | Weihnachten
+Heute ist mein Geburtstag | Die Gäste kommen an | Der Kuchen ist süß
+der Koch | der Bäcker | der Anwalt | der Soldat | der Maler | der Schriftsteller | der Sänger | der Richter
+Der Bäcker macht Brot | Mein Onkel ist Anwalt | Der Schriftsteller schreibt ein Buch
+der Onkel | die Tante | der Cousin | der Neffe | die Nichte | der Enkel | die Eltern | das Baby
+Meine Tante wohnt in Spanien | Das Baby weint | Meine Eltern sind alt
+fragen | antworten | erzählen | zuhören | verstehen | wissen | vergessen | denken
+Ich verstehe nicht | Hören Sie bitte zu | Ich habe seinen Namen vergessen
+die Münze | die Kreditkarte | das Konto | die Schulden | bezahlen | kaufen | verkaufen | sparen
+Ich bezahle mit Karte | Er verkauft alte Bücher | Sie spart Geld
+die Polizei | der Dieb | das Gericht | das Gesetz | das Gefängnis | der Zeuge | schuldig | unschuldig
+Die Polizei sucht den Dieb | Der Mann ist unschuldig | Das Gesetz ist klar
+die Zeitung | die Zeitschrift | die Nachrichten | der Journalist | das Radio | der Fernseher | die Werbung | die Sendung
+Ich lese jeden Morgen die Zeitung | Mein Vater sieht fern | Die Nachrichten sind gut
+das Internet | der Bildschirm | die Tastatur | das Passwort | die Datei | die Nachricht | der Akku | der Roboter
+Ich habe mein Passwort vergessen | Der Akku ist leer | Sie schreibt eine Nachricht
+der Ball | die Mannschaft | der Spieler | gewinnen | verlieren | laufen | das Tennis | das Rennen
+Unsere Mannschaft hat gewonnen | Er läuft schnell | Der Spieler hat den Ball
+das Klavier | die Gitarre | die Geige | die Trommel | die Flöte | die Trompete | das Konzert | das Orchester
+Sie spielt Klavier | Das Konzert beginnt um acht Uhr | Die Trommel ist laut
+das Gemälde | die Statue | der Künstler | der Roman | das Gedicht | die Geschichte | der Autor | die Seite
+Das Gemälde ist berühmt | Ich lese einen langen Roman | Die Geschichte ist wahr
+der Elefant | der Tiger | der Affe | der Wolf | der Fuchs | der Hirsch | die Schlange | die Giraffe
+Der Elefant ist sehr groß | Der Wolf lebt im Wald | Der Affe frisst eine Banane
+der Fisch | der Wal | der Delfin | der Hai | die Krabbe | die Biene | die Ameise | der Schmetterling
+Der Wal lebt im Meer | Die Biene ist auf der Blume | Der Schmetterling ist schön
+das Blatt | die Wurzel | der Samen | der Ast | die Rose | der Garten | wachsen | die Eiche
+Die Blätter sind grün | Im Garten gibt es Rosen | Der Baum wächst
+die Insel | der See | die Wüste | das Tal | der Hügel | die Küste | der Wasserfall | die Höhle
+Der See ist tief | Die Insel ist weit weg | Die Wüste ist trocken
+der Sturm | der Donner | der Blitz | die Überschwemmung | das Erdbeben | der Nebel | das Eis | der Regenbogen
+Der Sturm kommt | Ich habe Angst vor dem Donner | Das Eis ist kalt
+der Planet | das Universum | die Rakete | der Astronaut | das Teleskop | das Licht | die Dunkelheit | der Satellit
+Die Erde ist ein Planet | Die Rakete fliegt zum Mond | Das Licht ist stark
+das Experiment | das Ergebnis | die Energie | die Maschine | die Entdeckung | der Wissenschaftler | das Labor | der Strom
+Das Experiment ist beendet | Der Wissenschaftler arbeitet im Labor | Die Maschine funktioniert nicht
+der König | die Königin | der Krieg | der Frieden | die Schlacht | das Schwert | das Reich | das Jahrhundert
+Der König hat ein Schwert | Wir wollen Frieden | Der Krieg war lang
+die Wahrheit | die Freiheit | die Gerechtigkeit | die Schönheit | die Weisheit | das Gedächtnis | der Traum | das Glück
+Ich hatte einen Traum | Freiheit ist wichtig | Sagen Sie mir die Wahrheit
+immer | nie | oft | manchmal | selten | schon | bald | wieder
+Ich trinke morgens immer Kaffee | Er isst nie Fleisch | Bis bald

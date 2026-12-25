@@ -1,0 +1,154 @@
+# Food = 먹을거리
+brinjal = aubergine = 가지 = Brinjal curry is on the menu
+lady's finger = okra = 오크라 = She fried some lady's finger
+capsicum = sweet pepper = 피망 = Add chopped capsicum
+curd = plain yoghurt = 떠먹는 플레인 요구르트 = I eat rice with curd
+dal = lentil dish = 렌틸콩 요리 = We have dal every day
+chapati = thin flat bread = 납작한 통밀빵 = Take one more chapati
+chai = milky spiced tea = 향신료 우유 차 = Let us have some chai
+paneer = fresh Indian cheese = 인도식 생치즈 = This paneer is soft
+sabzi = cooked vegetable dish = 채소 요리 = What sabzi did you make?
+tiffin = light meal or packed lunch = 가벼운 식사, 도시락 = I carry my tiffin to office
+# Eating out = 밖에서 먹기
+veg = vegetarian = 채식의 = Is this dish veg?
+non-veg = containing meat or fish = 고기나 생선이 든 = They serve non-veg food too
+eggless = made without eggs = 달걀을 넣지 않은 = I ordered an eggless cake
+dhaba = roadside restaurant = 길가 식당 = We stopped at a dhaba
+parcel = takeaway food = 포장 음식 = One dosa parcel, please
+full plate = large portion = 큰 접시 한 그릇 = One full plate of noodles, please
+half plate = small portion = 반 접시 = A half plate is enough for me
+mess = canteen = 단체 식당 = The hostel mess opens at eight
+cold drink = fizzy drink = 탄산음료 = Shall I bring a cold drink?
+masala = spice mix = 섞은 향신료 = Add one spoon of masala
+# Family and people = 가족과 사람
+cousin brother = male cousin = 남자 사촌 = My cousin brother lives in Delhi
+cousin sister = female cousin = 여자 사촌 = Her cousin sister is getting married
+co-brother = wife's sister's husband = 동서 = My co-brother works in Pune
+batchmate = person in the same year at college = 동기 = He is my batchmate from college
+aunty = polite word for an older woman = 아주머니 = Aunty, may I come in?
+uncle = polite word for an older man = 아저씨 = Uncle, where is the station?
+fresher = person new to work = 신입 = This job is open to freshers
+topper = best student = 수석 학생 = She is the class topper
+good name = full name = 성함 = What is your good name?
+issues = children = 자녀 = They have no issues
+# Numbers = 수
+lakh = one hundred thousand = 십만 = The car costs five lakh rupees
+crore = ten million = 천만 = The film earned a hundred crore
+rupee = unit of Indian money = 루피 = It costs fifty rupees
+paise = hundredths of a rupee = 루피의 백분의 일 = There are a hundred paise in a rupee
+double three = thirty-three, digit by digit = 삼이 두 번 = My number ends in double three
+fifty percent off = half price = 반값 = The shop is giving fifty percent off
+hike = increase = 인상 = There is a hike in fees
+MRP = highest legal price = 최고 소매가 = Do not pay more than the MRP
+per head = for each person = 한 사람당 = It is two hundred rupees per head
+minimum = at least = 적어도 = It will take minimum two hours
+# Time = 때
+prepone = bring forward = 앞당기다 = Can we prepone the meeting?
+fortnight = two weeks = 두 주 = I will return in a fortnight
+today morning = this morning = 오늘 아침 = I met him today morning
+yesterday night = last night = 어젯밤 = It rained yesterday night
+since long = for a long time = 오래전부터 = I have been waiting since long
+out of station = away from town = 다른 지역에 가 있는 = The manager is out of station
+passing year = year of graduation = 졸업 연도 = Write your passing year here
+back = ago = 전에 = I met him two years back
+monsoon = rainy season = 우기 = The monsoon arrives in June
+winters = the winter season = 겨울철 = It is foggy in winters
+# On the road = 길 위에서
+auto = three-wheeled taxi = 세 바퀴 택시 = Take an auto from the station
+two-wheeler = motorcycle or scooter = 오토바이나 스쿠터 = He bought a new two-wheeler
+four-wheeler = car = 자동차 = Four-wheeler parking is full
+flyover = raised road = 고가 도로 = The flyover is closed today
+petrol bunk = petrol station = 주유소 = Turn left at the petrol bunk
+footpath = pavement = 인도 = Walk on the footpath
+traffic jam = long queue of cars = 교통 체증 = I am stuck in a traffic jam
+dicky = car boot = 자동차 트렁크 = Put the bags in the dicky
+stepney = spare tyre = 예비 바퀴 = Is there air in the stepney?
+puncture = flat tyre = 바퀴 구멍 = My cycle has a puncture
+# Study = 공부
+revise = study again = 복습하다 = I must revise before the exam
+pass out = graduate = 졸업하다 = She passed out of college last year
+tuition = extra private lessons = 과외 = He goes for tuition in the evening
+mug up = learn by heart = 달달 외우다 = Do not just mug up the answers
+hostel = student residence = 기숙사 = I stay in the college hostel
+marks = points in an exam = 점수 = She got full marks
+write an exam = take an exam = 시험을 보다 = I am writing an exam tomorrow
+standard = school year = 학년 = My son is in fifth standard
+rubber = eraser = 지우개 = Give me your rubber
+backlog = failed exams to be retaken = 다시 치를 시험 = He has one backlog
+# Work = 일
+do the needful = do what is necessary = 필요한 일을 하다 = Please do the needful
+revert = reply = 회신하다 = Kindly revert by Monday
+kindly = please = 부디 = Kindly send the form
+expire = die = 돌아가시다 = His grandfather expired last year
+updation = updating = 갱신 = The website needs updation
+on leave = away from work = 휴가 중인 = She is on leave today
+half-day = work for only half the day = 반일 근무 = I am taking a half-day
+salary slip = payslip = 급여 명세서 = Attach your salary slip
+peon = office messenger = 사무 보조원 = The peon will bring the file
+designation = job title = 직함 = What is your designation?
+# At home = 집
+almirah = wardrobe = 옷장 = The saris are in the almirah
+geyser = water heater = 온수기 = Switch on the geyser
+tube light = fluorescent lamp = 형광등 = The tube light is flickering
+power cut = loss of electricity = 정전 = There was a power cut at night
+inverter = backup power unit = 비상 전원 장치 = We have an inverter at home
+hall = living room = 거실 = Sit in the hall
+bucket bath = wash using a bucket = 양동이 목욕 = I had a quick bucket bath
+switch off = turn off = 끄다 = Switch off the fan
+flat = apartment = 아파트 = We live in a small flat
+servant = domestic helper = 집안일 도우미 = Their servant comes at seven
+# Clothes = 옷
+sari = long draped dress = 사리 = She wore a silk sari
+kurta = long loose shirt = 긴 헐렁한 윗옷 = He bought a white kurta
+chappals = sandals = 샌들 = Leave your chappals outside
+dupatta = long scarf = 긴 어깨 스카프 = Her dupatta is green
+salwar = loose trousers = 헐렁한 바지 = The salwar matches the kurta
+bangles = bracelets = 팔찌 = Her bangles are made of glass
+bindi = dot worn on the forehead = 이마의 점 장식 = She put on a red bindi
+specs = glasses = 안경 = I cannot read without my specs
+pant = trousers = 바지 = This pant is too long
+mehndi = henna patterns = 헤나 무늬 = The bride had mehndi on her hands
+# Festivals = 잔치
+Diwali = festival of lights = 디왈리 빛 축제 = We light lamps at Diwali
+Holi = festival of colours = 홀리 색 축제 = People throw colours at Holi
+puja = prayer ceremony = 예배 의식 = The puja starts at six
+mandir = Hindu temple = 힌두 사원 = We go to the mandir on Tuesdays
+rangoli = coloured floor pattern = 색 가루 바닥 그림 = She made a rangoli at the door
+baraat = groom's wedding procession = 신랑 행렬 = The baraat arrived with music
+sweets = sugary treats given as gifts = 단 과자 = Bring a box of sweets
+function = formal party = 행사 = We have a family function
+marriage hall = wedding venue = 예식장 = The marriage hall is booked
+prasad = food blessed at a temple = 축복받은 음식 = Please take some prasad
+# Everyday phrases = 일상 표현
+only = used to stress a word = 강조하는 말 = I am from Chennai only
+What is your good name? = What is your name? = 성함이 어떻게 되세요? = Sir, what is your good name?
+Tell me = How can I help? = 말씀하세요 = Yes, tell me
+no? = isn't it? = 그렇지요? = You are coming, no?
+cent percent = one hundred percent = 백 퍼센트 = I am cent percent sure
+time pass = fun to fill the time = 심심풀이 = We watched it for time pass
+eat my head = annoy me = 귀찮게 하다 = Stop eating my head
+years together = for many years = 여러 해 동안 = They worked for years together
+too good = very good = 아주 좋은 = This song is too good
+first class = excellent = 최고의 = The food was first class
+# Mixed words = 섞인 말
+yaar = friend = 친구야 = Come on, yaar
+desi = from South Asia = 남아시아의 = I love desi food
+jugaad = clever quick fix = 임시변통 재주 = He fixed it with some jugaad
+bandh = general strike = 총파업 = Shops are closed for the bandh
+ji = word added for respect = 존칭 말끝 = Thank you, Sharma ji
+accha = okay, I see = 그렇군요 = Accha, now I understand
+chalo = let's go = 갑시다 = Chalo, we are late
+bazaar = market = 시장 = The bazaar is crowded
+bungalow = detached house = 단독 주택 = They live in a big bungalow
+jungle = thick forest = 밀림 = Tigers live in the jungle
+# In the news = 소식
+godown = warehouse = 창고 = The rice is in the godown
+ration card = card for cheap government food = 배급표 = Bring your ration card
+chowkidar = watchman = 경비원 = The chowkidar opened the gate
+lathi = long police stick = 긴 곤봉 = The guard carried a lathi
+panchayat = village council = 마을 의회 = The panchayat met today
+chargesheet = official list of charges = 기소장 = The police filed a chargesheet
+stay order = court order to stop = 집행 정지 명령 = The court gave a stay order
+by-election = election for one seat = 보궐 선거 = The by-election is next month
+scheme = official plan = 정책 사업 = The government has a new scheme
+helpline = telephone advice service = 상담 전화 = Call the helpline
