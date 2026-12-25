@@ -1,4 +1,4 @@
-# PRO-LEARNING
+# LEO LEARNING
 
 아티팩트: https://claude.ai/artifact/S3Xp3BadGv3qn99112XCkR (만든 사람만 열 수 있음)
 
