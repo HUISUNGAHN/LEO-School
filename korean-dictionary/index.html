@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="ko"><head><meta charset="utf-8">
 <title>LEO LEARNING</title>
-<meta name="claude:search" content="LEO LEARNING. 한국어나 영어를 기본어로 골라 여러 언어(영국식·미국식·인도식·호주식 영어, 불어, 독일어, 이탈리아어, 스페인어, 폴란드어, 중국어 간체·번체, 포르투갈어, 히브리어, 라틴어, 일본어, 한국어)와 수학, 음악, 체스, 체커스, 럼미를 배우는 사이트. 코스마다 7단원, 70섹션, 3,500레슨. 대결에서는 AI와 체스, 체커스, 럼미를 하고, 사전에는 한국어 낱말 40만여 개의 어휘 카드가 있다. Language lessons, maths, music, chess, checkers, rummy, Korean dictionary.">
+<meta name="claude:search" content="LEO LEARNING. 한국어나 영어를 기본어로 골라 여러 언어(영국식·미국식·인도식·호주식 영어, 불어, 독일어, 이탈리아어, 스페인어, 폴란드어, 중국어 간체·번체, 포르투갈어, 히브리어, 라틴어, 일본어, 한국어)와 수학, 음악, 체스, 체커스, 럼미를 배우는 사이트. 코스마다 10단원, 300세션, 4,500레슨. 대결에서는 AI와 체스, 체커스, 럼미를 하고, 사전에는 한국어 낱말 40만여 개의 어휘 카드가 있다. Language lessons, maths, music, chess, checkers, rummy, Korean dictionary.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jua&family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@500;700&display=swap">
 <link rel="stylesheet" href="style.css">
@@ -10,7 +10,7 @@
 <main id="main">
 <div class="stats" aria-label="내 상태"></div>
 <div id="home" class="view"><p class="empty">불러오는 중</p></div>
-<div id="learn" class="view" hidden><div id="secs" role="group" aria-label="섹션"></div><div id="path"></div></div>
+<div id="learn" class="view" hidden><div id="secs" role="group" aria-label="단원"></div><div id="path"></div></div>
 <div id="play" class="view" hidden></div>
 <div id="dict" class="view" hidden>
 <h2 class="brand">어휘 카드</h2>
@@ -26,6 +26,9 @@
 <dialog id="guide"></dialog>
 <dialog id="pick"></dialog>
 <dialog id="ad"></dialog>
+<dialog id="bell"></dialog>
+<div id="begin" hidden></div>
+<script type="application/json" id="claude-artifacts-manifest">{"permissions": ["notifications", "menu-bar"]}</script>
 <script src="js/core.js"></script>
 <script src="js/courses.js"></script>
 <script src="js/dict.js"></script>
@@ -34,5 +37,7 @@
 <script src="js/subjects.js"></script>
 <script src="js/gamelessons.js"></script>
 <script src="js/games.js"></script>
+<script src="js/start.js"></script>
+<script src="js/remind.js"></script>
 <script src="js/main.js"></script>
 </body></html>
