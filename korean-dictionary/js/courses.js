@@ -10,12 +10,19 @@ const LANG = {
   gb: ['영어', 'English', 'EN', 'en-GB'], us: ['미국식 영어', 'American English', 'US', 'en-US'], in: ['인도식 영어', 'Indian English', 'IN', 'en-IN'], au: ['호주식 영어', 'Australian English', 'AU', 'en-AU'],
   fr: ['불어', 'French', 'FR', 'fr-FR'], de: ['독일어', 'German', 'DE', 'de-DE'], it: ['이탈리아어', 'Italian', 'IT', 'it-IT'], es: ['스페인어', 'Spanish', 'ES', 'es-ES'], pl: ['폴란드어', 'Polish', 'PL', 'pl-PL'],
   'zh-Hans': ['중국어(간체)', 'Chinese (Simplified)', '简', 'zh-CN'], 'zh-Hant': ['중국어(번체)', 'Chinese (Traditional)', '繁', 'zh-TW'], pt: ['포르투갈어', 'Portuguese', 'PT', 'pt-BR'],
+  ar: ['아랍어', 'Arabic', 'عر', 'ar-SA'], el: ['그리스어', 'Greek', 'ΕΛ', 'el-GR'], tr: ['터키어', 'Turkish', 'TR', 'tr-TR'],
   he: ['유대어(히브리어)', 'Hebrew', 'עב', 'he-IL'], la: ['라틴어', 'Latin', 'LA', 'it-IT'], ja: ['일본어', 'Japanese', '日', 'ja-JP'], kr: ['한국어', 'Korean', '한', 'ko-KR'],
   math: ['수학', 'Maths', '÷×'], music: ['음악', 'Music', '♪'], chess: ['체스', 'Chess', ico('play')], checkers: ['체커스', 'Checkers', ico('disc')], rummy: ['럼미', 'Rummy', 'A♠'],
 };
-const WORLD = ['fr', 'de', 'it', 'es', 'pl', 'zh-Hans', 'zh-Hant', 'pt', 'he', 'la', 'ja'];
+const WORLD = ['fr', 'de', 'it', 'es', 'pl', 'zh-Hans', 'zh-Hant', 'pt', 'he', 'la', 'ja', 'ar', 'el', 'tr'];
 const SUBJECT = ['music', 'math', 'chess', 'checkers', 'rummy'];   // 특별 코스
 const LISTS = { ko: ['gb', 'us', 'in', 'au', ...WORLD, ...SUBJECT], en: ['kr', 'us', 'in', 'au', ...WORLD, ...SUBJECT] };
+/* 심화 코스는 기초 코스의 id 뒤에 -x를 붙인다: fr-x. 영어로 지역 영어를 배우는 코스에는 심화가 없다. */
+const stem = id => id.replace(/-x$/, '');
+for (const id of Object.keys(LANG)) if (!SUBJECT.includes(id)) LANG[id + '-x'] = [LANG[id][0] + ' 심화', 'Advanced ' + LANG[id][1], LANG[id][2], LANG[id][3]];
+const hasX = id => !SUBJECT.includes(id) && !(EN() && ['us', 'in', 'au'].includes(id));
+const inList = id => !!id && LISTS[P.base || 'ko'].includes(stem(id)) && (id === stem(id) || hasX(stem(id)));
+const tongue = id => LANG[stem(id)][EN() ? 1 : 0];   // 코스가 가르치는 말의 이름
 const nameOfCourse = id => LANG[id][EN() ? 1 : 0];
 // 지역 영어는 기본어에 따라 짜임이 달라 기록을 따로 둔다
 const storeKey = id => EN() && ['us', 'in', 'au'].includes(id) ? id + '-en' : id;
@@ -32,6 +39,7 @@ const localise = (s, id) => Object.entries(LOCAL[id] || {}).reduce((x, [a, b]) =
    세션 = { t, w: [[배우는 말, 뜻]], s: [[문장, 뜻]], pool, spool(보기로 쓸 말과 문장), ... } */
 const TEN = {
   lang: [['첫걸음', 'First steps'], ['기본 말', 'Basic words'], ['하루와 계절', 'Days and seasons'], ['밖으로 나가기', 'Out and about'], ['마을과 학교와 일', 'Town, school and work'], ['나와 내 방', 'Me and my home'], ['살림과 물건', 'Household things'], ['사람과 사회', 'People and society'], ['문화와 자연', 'Culture and nature'], ['더 넓은 세상', 'The wider world']],
+  langx: [['사람과 마음', 'People and minds'], ['마음과 건강', 'Feelings and health'], ['배움과 일', 'Study and work'], ['일과 경제', 'Work and the economy'], ['나라와 법', 'Nation and law'], ['법과 환경', 'Law and environment'], ['과학과 기술', 'Science and technology'], ['언론과 문학', 'Media and literature'], ['예술과 사회', 'Arts and society'], ['생각과 토론', 'Ideas and debate']],
   local: ['Meet the words', 'Say and hear', 'Spelling', 'In a sentence', 'Meet them again', 'Stronger spelling', 'More sentences', 'Switching words', 'Nearly there', 'Mastery'],
   math: ['Numbers', 'Times tables', 'Number facts', 'Fractions', 'Percent and measuring', 'Shapes and negatives', 'Algebra', 'Powers and averages', 'Data and graphs', 'Higher maths'],
   music: ['Reading notes', 'Keys and note lengths', 'Rhythm', 'Intervals', 'Scales', 'Keys and first chords', 'Chords', 'Playing together', 'Review and history', 'Advanced music'],
@@ -48,12 +56,18 @@ function split4(x, parts, nw, ns) {
 }
 function review(topics, k) { const w = topics.flatMap(x => x.w.filter((_, i) => i % 2 === k)), s = topics.flatMap(x => x.s.filter((_, i) => i % 2 === k)); return { t: again_(k + 1), w, s, pool: topics.flatMap(x => x.w), spool: topics.flatMap(x => x.s), dialect: topics[0].dialect }; }
 async function loadCourse(id) {
-  const base = { id, tag: SUBJECT.includes(id) ? t('ko-KR', 'en-GB') : LANG[id][3], cjk: /^(zh|ja)/.test(id), rtl: id === 'he', label: EN() ? ['Unit', 'Session'] : ['단원', '세션'] };
+  const base = { id, tag: SUBJECT.includes(id) ? t('ko-KR', 'en-GB') : LANG[id][3], cjk: /^(zh|ja)/.test(id), rtl: /^(he|ar)/.test(id), label: EN() ? ['Unit', 'Session'] : ['단원', '세션'] };
   const tens = a => Array.from({ length: 10 }, (_, i) => a.slice(i * 7, i * 7 + 7));
   if (id === 'chess') BANK = await file('games/chess.json');
   if (SUBJECT.includes(id)) {
     const ko = EN() ? null : KO_SESSIONS[id].split('\n').map(l => l.split(/ = (.*)/)), all = SUBJECTS[id].flatMap(([, ...s]) => s).map(([x, tip, gen, a], i) => ({ t: ko ? ko[i][0] : x, tip: ko ? ko[i][1].replace(/~/g, '\n') : tip, gen, a }));
     return { ...base, subject: true, units: tens(all).map((g, i) => ({ t: (ko ? KO_TEN : TEN)[id][i], s: [...g.flatMap(x => [0, 1, 2, 3].map(k => ({ ...x, t: `${x.t} ${k + 1}`, lv: k * 2, mix: g }))), ...[0, 1].map(k => ({ t: again_(k + 1), tip: g.map(x => `${x.t}: ${x.tip.split('\n')[0]}`).join('\n'), lv: 5 + k, mix: g, all: true }))] })) };
+  }
+  if (id !== stem(id)) {
+    // 심화: 주제 20개를 단원마다 7개씩, 두 주제씩 밀어 가며 겹쳐 배운다
+    const b = await file('lang/adv.json'), g = EN() ? 'en' : 'ko', k = stem(id), fix = LOCAL[k] ? s => localise(s, k) : s => s, d = b[k] || b.en;
+    const topics = b.u.map((x, i) => ({ t: x[g], w: d.w[i].map((w, j) => [fix(w.replace(/ \(.*\)$/, '')), b[g].w[i][j]]), s: d.s[i].map((s, j) => [fix(s), b[g].s[i][j]]) }));
+    return { ...base, units: TEN.langx.map((x, i) => { const g7 = Array.from({ length: 7 }, (_, j) => topics[(i * 2 + j) % 20]); return { t: t(...x), s: [...g7.flatMap(y => split4(y, 4, () => y.w)), review(g7, 0), review(g7, 1)] }; }) };
   }
   const b = await file('lang/base.json'), g = EN() ? 'en' : 'ko', L10 = ['us', 'in', 'au'].includes(id);
   if (L10 && EN()) {

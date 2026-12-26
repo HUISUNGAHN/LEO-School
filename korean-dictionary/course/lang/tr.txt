@@ -1,0 +1,140 @@
+merhaba | hoşça kal | lütfen | teşekkür ederim | evet | hayır | özür dilerim | günaydın | iyi geceler | isim
+Günaydın, nasılsınız? | İyiyim, teşekkür ederim | Benim adım Leo | Tanıştığımıza memnun oldum
+adam | kadın | erkek çocuk | kız | arkadaş | çocuk | öğretmen | öğrenci | komşu | insan
+Çocuk benim arkadaşım | Kadın bir öğretmen | Ben öğrenciyim | O adam kim?
+su | ekmek | süt | kahve | çay | elma | yumurta | pirinç | et | peynir
+Su içiyorum | O bir elma yiyor | Kahve ve ekmek istiyoruz | O süt içmiyor
+bir | iki | üç | dört | beş | altı | yedi | sekiz | dokuz | on
+İki çocuğum var | Üç elma var | Saat beş | Onun on kitabı var
+anne | baba | erkek kardeş | kız kardeş | oğul | kız evlat | büyükanne | büyükbaba | koca | karı
+Annem evde | Bu benim erkek kardeşim | Büyükannemiz seksen yaşında | Ailemi seviyorum
+kırmızı | mavi | yeşil | sarı | siyah | beyaz | kahverengi | turuncu | pembe | gri
+Elma kırmızı | Gökyüzü mavi | Yeşili severim | Kedi siyah beyaz
+ev | oda | mutfak | kapı | pencere | masa | sandalye | yatak | lamba | anahtar
+Ev büyük | Anahtar nerede? | Kedi masanın altında | Pencereyi açın lütfen
+köpek | kedi | kuş | at | inek | domuz | fare | tavşan | ayı | aslan
+Köpek uyuyor | Kuş ötüyor | Bir kedim var | Aslan güçlüdür
+yemek | içmek | gitmek | gelmek | görmek | konuşmak | okumak | yazmak | uyumak | çalışmak
+Kitap okuyorum | Onlar her gün çalışıyor | İngilizce konuşuyor musunuz? | Uyumak istiyoruz
+bugün | yarın | dün | şimdi | gün | gece | hafta | ay | yıl | saat
+Bugün pazartesi | Yarın geliyorum | Saat kaç? | Haftaya görüşürüz
+güneş | yağmur | kar | rüzgâr | bulut | sıcak | soğuk | ilkbahar | yaz | kış
+Yağmur yağıyor | Bugün hava soğuk | Yazı severim | Yarın kar yağacak
+gömlek | pantolon | etek | elbise | ayakkabı | şapka | palto | çorap | gözlük | çanta
+Gömlek yeni | Ayakkabılarımı arıyorum | O kırmızı bir elbise giyiyor | Bu palto çok büyük
+şehir | sokak | dükkân | okul | hastane | banka | park | kütüphane | müze | kilise
+Banka parkın yakınında | Müzeye gidiyoruz | Okul bu sokakta | Burada hastane var mı?
+araba | otobüs | tren | bisiklet | uçak | gemi | taksi | istasyon | bilet | şoför
+Tren gecikti | İşe otobüsle gidiyorum | Paris'e bir bilet lütfen | İstasyon nerede?
+havaalanı | otel | pasaport | bavul | harita | plaj | dağ | ülke | tatil | fotoğraf makinesi
+Pasaportumu kaybettim | Otel deniz kenarında | Yarın yolculuğa çıkıyoruz | Bir haritaya ihtiyacım var
+para | fiyat | pazar | ucuz | pahalı | yeni | eski | büyük | küçük | hediye
+Bu ne kadar? | Çok pahalı | Bir hediye alıyorum | Daha küçüğü var mı?
+menü | kahvaltı | öğle yemeği | akşam yemeği | çorba | salata | tuz | şeker | bardak | hesap
+Hesap lütfen | Çorba sıcak | Menüyü istiyorum | Akşam yemeğini saat yedide yeriz
+sol | sağ | düz | burada | orada | yakın | uzak | kuzey | güney | köşe
+Sola dönün | Düz gidin | Buradan uzak değil | Dükkân köşede
+baş | el | ayak | göz | kulak | ağız | kalp | doktor | ilaç | ağrı
+Başım ağrıyor | Bir doktora ihtiyacım var | O bugün hasta | Ellerinizi yıkayın
+kitap | kalem | kâğıt | ders | soru | cevap | kelime | dil | sınav | sınıf
+Bir sorum var | Sınav zor | Yeni bir dil öğreniyoruz | Cevap doğru
+ofis | iş | iş arkadaşı | patron | toplantı | mektup | telefon | bilgisayar | mühendis | hemşire
+Toplantı saat dokuzda başlıyor | Patronum güler yüzlü | O bir ofiste çalışıyor | Mektup yazıyorum
+mutlu | üzgün | yorgun | kızgın | korkmuş | aç | susamış | aşk | umut | sevinç
+Çok mutluyum | Aç mısınız? | O bugün yorgun | Korkmayın
+ağaç | çiçek | nehir | deniz | orman | yıldız | ay | dünya | ateş | gökyüzü
+Orman sessiz | Ay bu gece parlak | Nehir uzun | Gökyüzünde çok yıldız var
+müzik | film | oyun | spor | şarkı | dans | resim | futbol | yüzmek | yemek pişirmek
+Müziği severim | Pazar günü futbol oynarız | O güzel bir şarkı söylüyor | O yüzebilir
+pazartesi | salı | çarşamba | perşembe | cuma | cumartesi | pazar | hafta sonu
+Bugün salı | Cumartesi günü çalışmam | Cuma günü görüşürüz
+on bir | on iki | on beş | yirmi | elli | yüz | bin | sıfır
+Yirmi yaşındayım | Bir yılda on iki ay var | Bu on beş avro
+kim | ne | nerede | ne zaman | niçin | nasıl | ne kadar | hangi
+Bu ne? | Ne zaman geliyorsunuz? | Niçin üzgünsünüz?
+ve | veya | ama | ile | olmadan | içinde | altında | çünkü
+Sütlü çay lütfen | Şekersiz kahve | Yorgunum ama mutluyum
+muz | portakal | üzüm | çilek | limon | armut | şeftali | kiraz
+Limon sarı | Çilek alıyorum | Bu armut tatlı
+patates | domates | soğan | havuç | lahana | sarımsak | salatalık | mantar
+Soğanı kesiyorum | İki patatese ihtiyacımız var | Tavşanlar havuç yer
+ocak | şubat | mart | nisan | mayıs | haziran | temmuz | ağustos | eylül | ekim | kasım | aralık
+Doğum günüm mayısta | Ocakta hava soğuk | Okul eylülde başlar
+uyanmak | kalkmak | yıkanmak | giyinmek | dışarı çıkmak | geri dönmek | dinlenmek | yatmak
+Saat yedide kalkarım | O akşam geri döner | Pazar günü dinleniriz
+Kore | Japonya | Çin | Fransa | Almanya | İtalya | İspanya | Polonya | İngiltere | Hindistan
+Koreliyim | Onlar Almanya'da yaşıyor | İtalya güzel bir ülke
+kale | kule | köprü | saray | tiyatro | fabrika | restoran | postane
+Köprü eski | Kule çok yüksek | Restoranda yemek yiyoruz
+köy | tarla | çiftlik | çiftçi | koyun | keçi | tavuk | çimen
+Çiftçi tarlada çalışıyor | Koyun ot yiyor | Köy küçük
+pul | zarf | paket | adres | kartpostal | postacı | göndermek | almak
+Bir paket gönderiyorum | Adresiniz ne? | O bir kartpostal yazıyor
+yüz | burun | saç | diş | dil | yanak | sakal | gülümseme
+Onun sakalı var | Onun saçı uzun | Çocuğun küçük bir burnu var
+ateş | öksürük | soğuk algınlığı | hasta kişi | eczane | hap | sağlıklı | hasta
+Ateşim var | Eczane nerede? | Hasta uyuyor
+matematik | tarih | coğrafya | fizik | kimya | biyoloji | müzik | sanat
+Tarihi severim | Matematik zor | Kimya öğreniyoruz
+uzun boylu | kısa boylu | genç | yaşlı | güzel | güçlü | akıllı | nazik
+Erkek kardeşim uzun boylu | Öğretmen nazik | Onun kızı akıllı
+kanepe | gardırop | kitaplık | ayna | halı | perde | çalışma masası | duvar saati
+Ayna duvarda | Kanepede oturuyorum | Saat eski
+sabun | havlu | diş fırçası | duş | küvet | tarak | tuvalet | tıraş bıçağı
+Havlu temiz | Tuvalet nerede? | Sabuna ihtiyacım var
+tabak | fincan | bıçak | çatal | kaşık | tencere | şişe | kâse
+Bıçak keskin | Fincan boş | Masada dört tabak var
+temizlemek | yıkamak | süpürmek | tamir etmek | açmak | kapatmak | kirli | temiz
+Cumartesi günü evi temizlerim | O kapıyı tamir ediyor | Yer kirli
+çekiç | çivi | testere | tornavida | ip | merdiven | iğne | makas
+Bir çekice ihtiyacım var | Merdiven uzun | Makas nerede?
+ahşap | demir | altın | gümüş | taş | cam | yün | deri
+Masa ahşaptan yapılmış | Yüzük altından yapılmış | Demir ağırdır
+daire | kare | üçgen | çizgi | yuvarlak | uzun | kısa | geniş
+Masa yuvarlak | Yol geniş | Bir daire çiziyorum
+sert | yumuşak | ağır | hafif | hızlı | yavaş | dolu | boş
+Taş sert | Şişe dolu | Kaplumbağa yavaştır
+vermek | almak | bulmak | aramak | koymak | taşımak | yardım etmek | beklemek
+Bana yardım edebilir misiniz? | Otobüsü bekliyorum | O ağır bir çanta taşıyor
+doğum günü | düğün | parti | pasta | mum | misafir | davetiye | Noel
+Bugün benim doğum günüm | Misafirler geliyor | Pasta tatlı
+aşçı | fırıncı | avukat | asker | ressam | yazar | şarkıcı | hâkim
+Fırıncı ekmek yapıyor | Amcam avukat | Yazar bir kitap yazıyor
+amca | teyze | kuzen | erkek yeğen | kız yeğen | erkek torun | anne baba | bebek
+Teyzem İspanya'da yaşıyor | Bebek ağlıyor | Annemle babam yaşlı
+sormak | cevap vermek | anlatmak | dinlemek | anlamak | bilmek | unutmak | düşünmek
+Anlamıyorum | Dinleyin lütfen | Onun adını unuttum
+madeni para | kredi kartı | hesap | borç | ödemek | satın almak | satmak | biriktirmek
+Kartla ödüyorum | O eski kitaplar satıyor | O para biriktiriyor
+polis | hırsız | mahkeme | kanun | hapishane | tanık | suçlu | suçsuz
+Polis hırsızı arıyor | Adam suçsuz | Kanun açık
+gazete | dergi | haber | gazeteci | radyo | televizyon | reklam | program
+Her sabah gazete okurum | Babam televizyon izliyor | Haber iyi
+internet | ekran | klavye | şifre | dosya | mesaj | pil | robot
+Şifremi unuttum | Pil bitti | O bir mesaj yazıyor
+top | takım | oyuncu | kazanmak | kaybetmek | koşmak | tenis | yarış
+Takımımız kazandı | O hızlı koşar | Top oyuncuda
+piyano | gitar | keman | davul | flüt | trompet | konser | orkestra
+O piyano çalıyor | Konser saat sekizde başlıyor | Davulun sesi yüksek
+tablo | heykel | sanatçı | roman | şiir | hikâye | yazar | sayfa
+Tablo ünlü | Uzun bir roman okuyorum | Hikâye gerçek
+fil | kaplan | maymun | kurt | tilki | geyik | yılan | zürafa
+Fil çok büyük | Kurt ormanda yaşar | Maymun muz yiyor
+balık | balina | yunus | köpek balığı | yengeç | arı | karınca | kelebek
+Balina denizde yaşar | Arı çiçeğin üstünde | Kelebek güzel
+yaprak | kök | tohum | dal | gül | bahçe | büyümek | meşe
+Yapraklar yeşil | Bahçede güller var | Ağaç büyüyor
+ada | göl | çöl | vadi | tepe | kıyı | şelale | mağara
+Göl derin | Ada uzakta | Çöl kuraktır
+fırtına | gök gürültüsü | şimşek | sel | deprem | sis | buz | gökkuşağı
+Fırtına geliyor | Gök gürültüsünden korkarım | Buz soğuk
+gezegen | evren | roket | astronot | teleskop | ışık | karanlık | uydu
+Dünya bir gezegendir | Roket aya uçuyor | Işık güçlü
+deney | sonuç | enerji | makine | keşif | bilim insanı | laboratuvar | elektrik
+Deney bitti | Bilim insanı laboratuvarda çalışıyor | Makine çalışmıyor
+kral | kraliçe | savaş | barış | muharebe | kılıç | imparatorluk | yüzyıl
+Kralın bir kılıcı var | Barış istiyoruz | Savaş uzundu
+gerçek | özgürlük | adalet | güzellik | bilgelik | hatıra | rüya | şans
+Bir rüya gördüm | Özgürlük önemlidir | Bana gerçeği söyleyin
+her zaman | asla | sık sık | bazen | nadiren | zaten | yakında | tekrar
+Sabahları her zaman kahve içerim | O asla et yemez | Yakında görüşürüz

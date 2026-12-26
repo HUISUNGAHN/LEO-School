@@ -1,36 +1,47 @@
 <!DOCTYPE html>
 <html lang="ko"><head><meta charset="utf-8">
 <title>리오 스쿨</title>
-<meta name="claude:search" content="리오 스쿨. 한국어나 영어를 기본어로 골라 여러 언어(영국식·미국식·인도식·호주식 영어, 불어, 독일어, 이탈리아어, 스페인어, 폴란드어, 중국어 간체·번체, 포르투갈어, 히브리어, 라틴어, 일본어, 한국어)와 수학, 음악, 체스, 체커스, 럼미를 배우는 사이트. 코스마다 10단원, 300세션, 4,500레슨. 대결에서는 AI와 체스, 체커스, 럼미를 하고, 사전에는 한국어 낱말 40만여 개의 어휘 카드가 있다. Language lessons, maths, music, chess, checkers, rummy, Korean dictionary.">
+<meta name="claude:search" content="리오 스쿨. 한국어나 영어를 기본어로 골라 여러 언어(영국식·미국식·인도식·호주식 영어, 불어, 독일어, 이탈리아어, 스페인어, 폴란드어, 중국어 간체·번체, 포르투갈어, 히브리어, 라틴어, 일본어, 아랍어, 그리스어, 터키어, 한국어)와 수학, 음악, 체스, 체커스, 럼미를 배우는 사이트. 코스마다 10단원, 300세션, 4,500레슨이고 언어마다 심화 코스와 사전이 있다. 아이디와 아바타를 만들어 리더보드에서 겨룬다. 대결에서는 AI와 체스, 체커스, 럼미를 하고, 사전에는 한국어 낱말 40만여 개의 어휘 카드가 있다. Language lessons, maths, music, chess, checkers, rummy, Korean dictionary.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jua&family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@500;700&display=swap">
 <link rel="stylesheet" href="style.css">
 </head><body>
-<nav aria-label="주 메뉴"><h1>리오 스쿨</h1><a href="#home"></a><a href="#learn"></a><a href="#play"></a><a href="#dict"></a></nav>
+<nav aria-label="주 메뉴"><h1>리오 스쿨</h1><a href="#home"></a><a href="#learn"></a><a href="#play"></a><a href="#board"></a><a href="#dict"></a><a href="#me"></a></nav>
 <main id="main">
 <div class="stats" aria-label="내 상태"></div>
 <div id="home" class="view"><p class="empty">불러오는 중</p></div>
 <div id="learn" class="view" hidden><div id="secs" role="group" aria-label="단원"></div><div id="path"></div></div>
 <div id="play" class="view" hidden></div>
+<div id="board" class="view" hidden></div>
+<div id="me" class="view" hidden></div>
 <div id="dict" class="view" hidden>
+<div id="dlangs" role="group" aria-label="사전의 언어"></div>
+<div id="lex" class="dpane" hidden></div>
+<div id="kodict" class="dpane">
 <h2 class="brand">어휘 카드</h2>
 <div class="inputRow"><input id="wordInput" type="text" placeholder="어휘 (예: 격변, 어처구니, 컴퓨터, 먹다)" autocomplete="off" spellcheck="false" aria-label="어휘"><button id="goBtn">만들기</button></div>
 <div id="history" aria-label="최근 본 말"></div>
+<div id="stars"></div>
 <div id="list"></div>
 <div id="card" aria-live="polite"></div>
 <p class="src">낱말 목록, 한자, 품사, 낱말 관계는 국립국어원 <a href="https://stdict.korean.go.kr">표준국어대사전</a>, <a href="https://krdict.korean.go.kr">한국어기초사전</a>, <a href="https://opendict.korean.go.kr">우리말샘</a>(CC BY-SA 2.0 KR)에서, 한자 훈음은 libhangul(BSD)에서 가져와 가공했습니다. 카드의 뜻풀이, 예문, 맥락은 이 사전들을 본떠 Claude가 쓴 글이라 틀릴 수 있습니다. 카드마다 사전 원문을 함께 볼 수 있습니다.</p>
 </div>
+</div>
 </main>
 <aside id="rail" aria-label="내 상태"></aside>
+<div id="begin" hidden></div>
 <div id="lesson" hidden></div>
 <dialog id="guide"></dialog>
 <dialog id="pick"></dialog>
 <dialog id="rest"></dialog>
 <dialog id="bell"></dialog>
+<dialog id="edit"></dialog>
 <script type="application/json" id="claude-artifacts-manifest">{"permissions": ["notifications", "menu-bar"]}</script>
 <script src="js/core.js"></script>
 <script src="js/courses.js"></script>
+<script src="js/avatar.js"></script>
 <script src="js/dict.js"></script>
+<script src="js/lex.js"></script>
 <script src="js/learn.js"></script>
 <script src="js/engines.js"></script>
 <script src="js/subjects.js"></script>
@@ -39,5 +50,6 @@
 <script src="js/subjects-ko-2.js"></script>
 <script src="js/games.js"></script>
 <script src="js/remind.js"></script>
+<script src="js/people.js"></script>
 <script src="js/main.js"></script>
 </body></html>

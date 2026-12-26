@@ -19,7 +19,9 @@ const typeOf = r => r.t || (!r.h ? '' : /^[\u3400-\u9fff\uf900-\ufaff]+$/.test(r
 
 let shown = [], limit = 40, turn = 0, wide = false, cur = null, note = '';
 function chrome() {
-  $('history').innerHTML = [...saved].sort((a, b) => b[1].at - a[1].at).slice(0, 8).map(([k]) => { const { w, i } = unkey(k); return `<button class="chip" data-w="${esc(w)}" data-i="${i}">${esc(w)}</button>`; }).join('');
+  const mine_ = [...saved].filter(([k]) => k[0] !== '@').sort((a, b) => b[1].at - a[1].at), chip = ([k]) => { const { w, i } = unkey(k); return `<button class="chip" data-w="${esc(w)}" data-i="${i}">${esc(w)}</button>`; }, star = mine_.filter(x => x[1].star);
+  $('history').innerHTML = mine_.slice(0, 8).map(chip).join('');
+  $('stars').innerHTML = star.length ? `<h3 class="starh">${ico('star')}저장한 말</h3><div class="chips">${star.map(chip).join('')}</div>` : '';
 }
 const placeholder = () => { cur = null; $('list').innerHTML = ''; $('card').innerHTML = '<div class="placeholder">한자어·순우리말·외래어·용언·관용 표현 등<br>어떤 어휘든 입력하면 카드가 나타납니다.</div>'; };
 function draw(msg, extra = '') {
@@ -201,7 +203,7 @@ async function ask() {
   input.addEventListener('input', () => { clearTimeout(timer); limit = 40; wide = false; timer = setTimeout(search, 150); });
   input.addEventListener('keydown', e => { if (e.key === 'Enter' && !e.isComposing) go(); });
   $('goBtn').onclick = go;
-  $('dict').addEventListener('click', async e => {
+  $('kodict').addEventListener('click', async e => {
     const b = e.target.closest('button'); if (!b) return; const s = b.dataset;
     if ('more' in s) { limit += 200; draw(note, draw.extra); }
     else if ('wide' in s) { wide = true; $('list').innerHTML = ''; search(); }
@@ -211,7 +213,7 @@ async function ask() {
     else if (s.w) show(s.w, s.i == null ? undefined : +s.i);
     else if (b.id === 'ask') ask();
     else if (b.id === 'again') { const old = cur.v; cur.v = null; await ask(); if (cur?.err) { cur.v = old; render(); } }
-    else if (b.id === 'star') { const k = key(cur.w, cur.i), o = { star: !saved.get(k)?.star, at: Date.now() }; saved.set(k, o); render(); await put('saved', k, o); if (warn) render(); }
+    else if (b.id === 'star') { const k = key(cur.w, cur.i), o = { star: !saved.get(k)?.star, at: Date.now() }; saved.set(k, o); render(); chrome(); await put('saved', k, o); if (warn) render(); }
     else if (b.id === 'copy') {
       const v = cur.v, t = [cur.w + (v.h.length ? ` (${v.h.map(x => x.join(' ')).join(', ')})` : ''), v.en, ...v.d.map((d, j) => `뜻 ${j + 1}. ${d}`), ...v.x.map(x => `예) ${x[0]} / ${x[1]}`), `비슷한말: ${v.s.join(', ') || '없음'}`, `반대말: ${v.a.join(', ') || '없음'}`, `맥락: ${v.c}`].join('\n');
       try { await navigator.clipboard.writeText(t); b.textContent = '복사됨'; } catch { b.textContent = '복사 안 됨'; }

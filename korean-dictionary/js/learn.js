@@ -50,7 +50,7 @@ function drawPath() {
 function popup(a, open) {
   return `<div class="pop"><h3>${esc(kindAt(a)[0])}</h3><p>${open ? t(`레슨 ${a % NL + 1}/${NL}`, `Lesson ${a % NL + 1} of ${NL}`) : t('앞 레슨을 마치면 열려요.', 'Finish the lesson above to unlock this.')}</p>${open ? `<button class="big" data-lesson="${a}">${starsOf(a) ? t('다시 하기', 'Practise again') : t('시작', 'Start')} +10 XP</button>` : ''}</div>`;
 }
-const statsHtml = () => { const { n, wait } = points(); return `<button class="flag" data-courses title="${t('코스 바꾸기', 'Change course')}"><i>${C ? LANG[C.id][2] : ''}</i><b>${C ? esc(nameOfCourse(C.id)) : ''}</b></button><span class="fire" title="${t('연속 학습', 'Day streak')}">${ico('fire')}<b>${streak()}</b></span><span class="xp" title="XP">${ico('xp')}<b>${P.xp}</b></span><button class="pt" data-rest title="${t('포인트', 'Points')}">${ico('pt')}<b>${n}</b>/${MAX}${n < MAX ? `<small>${clock(wait)}</small>` : ''}</button>`; };
+const statsHtml = () => { const { n, wait } = points(); return `<button class="flag" data-courses title="${t('코스 바꾸기', 'Change course')}"><i>${C ? LANG[C.id][2] : ''}</i><b>${C ? esc(nameOfCourse(C.id)) : ''}</b></button><span class="fire" title="${t('연속 학습', 'Day streak')}">${ico('fire')}<b>${streak()}</b></span><span class="xp" title="XP">${ico('xp')}<b>${P.xp}</b></span><span class="coin" title="${t('코인', 'Coins')}">${ico('coin')}<b>${P.coins || 0}</b></span><button class="pt" data-rest title="${t('포인트', 'Points')}">${ico('pt')}<b>${n}</b>/${MAX}${n < MAX ? `<small>${clock(wait)}</small>` : ''}</button>`; };
 function topbar() {
   document.querySelectorAll('.stats').forEach(e => e.innerHTML = statsHtml());
   if (L && $('lpt')) $('lpt').innerHTML = `${ico('pt')}<b>${points().n}</b>`;
@@ -59,10 +59,10 @@ function topbar() {
 /* 문제 만들기. 모든 문제는 저장할 수 있게 글자와 숫자로만 이루어진다. w, s, p, tip은 학습 화면에 쓴다. */
 const uniq = (a, f = x => x) => [...new Map(a.map(x => [f(x), x])).values()];
 const others = (w, pool, side) => pick(uniq(pool.filter(x => plain(x[0]) !== plain(w[0]) && x[1] !== w[1]), x => plain(x[side])), 3).map(x => x[side]);
-const letters = w => !/^(en|fr|de|it|es|pl|pt)/.test(C.tag) || w.includes('{');   // 자판으로 치기 어려운 글자
+const letters = w => !/^(en|fr|de|it|es|pl|pt|tr)/.test(C.tag) || w.includes('{');   // 자판으로 치기 어려운 글자
 const Q = {
   mean: (w, pool) => ({ k: 'pick', ask: t('뜻이 맞는 것을 고르세요', 'What does this mean?'), q: w[0], tq: 1, say: says(w[0]), a: w[1], o: shuffle([w[1], ...others(w, pool, 1)]), w }),
-  word: (w, pool) => ({ k: 'pick', ask: t(`알맞은 ${nameOfCourse(C.id)}를 고르세요`.replace(/어\)를/, '어)를'), `Choose the ${nameOfCourse(C.id)}`), q: w[1], a: w[0], to: 1, o: shuffle([w[0], ...others(w, pool, 0)]), w }),
+  word: (w, pool) => ({ k: 'pick', ask: t(`알맞은 ${tongue(C.id)}를 고르세요`, `Choose the ${tongue(C.id)}`), q: w[1], a: w[0], to: 1, o: shuffle([w[0], ...others(w, pool, 0)]), w }),
   hear: (w, pool) => ({ ...Q.mean(w, pool), ask0: Q.mean(w, pool).ask, ask: t('듣고 뜻을 고르세요', 'Listen and choose the meaning'), hear: 1 }),
   // 듣기: 소리를 낼 수 없는 기기에서는 ask0과 글을 보여 준다
   spot: (w, pool) => ({ ...Q.word(w, pool), ask0: Q.word(w, pool).ask, ask: t('들은 말을 고르세요', 'Which word do you hear?'), say: says(w[0]), hear: 1 }),
@@ -73,7 +73,7 @@ const Q = {
     const a = says(w[0]);
     if (a.length > 22) return Q.word(w, pool);
     if (letters(w[0])) return [...a].length < 2 || [...a].length > 12 ? Q.word(w, pool) : { k: 'build', ask: t('글자를 차례로 놓아 낱말을 쓰세요', 'Spell the word'), q: w[1], a: [...a].join('|'), t: shuffle([...a]), sep: '|', w };
-    return { k: 'type', ask: t(`${nameOfCourse(C.id)}로 쓰세요`, `Write it in ${nameOfCourse(C.id)}`), q: w[1], hint: t('첫 글자: ', 'Starts with: ') + a.replace(/(\S)\S*/g, '$1…'), a, w };
+    return { k: 'type', ask: t(`${tongue(C.id)}로 쓰세요`, `Write it in ${tongue(C.id)}`), q: w[1], hint: t('첫 글자: ', 'Starts with: ') + a.replace(/(\S)\S*/g, '$1…'), a, w };
   },
   match: ws => { const p = uniq(uniq(ws, x => x[1]), x => plain(x[0])).slice(0, 5); return { k: 'match', ask: t('짝을 맞추세요', 'Match the pairs'), p, r: shuffle(p.map((_, i) => i)) }; },
   build: (s, pool, gist) => {
@@ -84,7 +84,7 @@ const Q = {
     const w = s[0].split(' '), stem = x => plain(x).replace(/^(the|der|die|das|le|la|les|il|lo|el|los|las|o|a|os|as) |^l'/i, '');
     let i = s[2] ? w.findIndex(x => x.toLowerCase().startsWith(s[2].split(' ')[0].toLowerCase())) : w.findIndex(x => ws.some(y => stem(y[0]).length > 1 && plain(x).toLowerCase().startsWith(stem(y[0]).toLowerCase())));
     if (i < 0) i = w.reduce((m, x, j) => plain(x).length > plain(w[m]).length ? j : m, 0);
-    const bare = x => x.replace(/[.,!?，。？！、]+$/, ''), own = w.map(x => plain(bare(x))), rest = uniq(pool.filter(x => x !== s).flatMap(x => x[0].split(' ')).map(bare), plain).filter(x => x && !own.includes(plain(x)));
+    const bare = x => x.replace(/[.,;!?，。？！、؟،]+$/, ''), own = w.map(x => plain(bare(x))), rest = uniq(pool.filter(x => x !== s).flatMap(x => x[0].split(' ')).map(bare), plain).filter(x => x && !own.includes(plain(x)));
     // 길이가 비슷한 말을 먼저 골라 너무 쉽게 티 나지 않게 한다
     const o = pick(shuffle(rest).sort((a, b) => Math.abs(plain(a).length - own[i].length) - Math.abs(plain(b).length - own[i].length)).slice(0, 6), 3);
     return { k: 'pick', ask: t('빈칸에 들어갈 말을 고르세요', 'Fill in the blank'), q: w.map((x, j) => j === i ? '＿＿＿' + x.slice(bare(x).length) : x).join(' '), tq: 1, to: 1, sub: s[1], a: bare(w[i]), full: s[0], o: shuffle([bare(w[i]), ...o]), s };
@@ -148,7 +148,7 @@ function begin(id) {
     if (C.subject) { if (k === 1) s.forEach((x, i) => { if (i < 3) x.tab = 'study'; }); else if (k === 0 && !r) s[0].tab = 'study'; }
     else if (k === 0 && !r) { const seen = new Set(); q.forEach((x, i) => { if (x.w && !seen.has(x.w[0])) { seen.add(x.w[0]); s[i].tab = 'study'; } }); }
   }
-  L = { id, q, s, i: 0, n: q.length, ok: 0, bad: 0, st: 'run' };
+  L = { id, q, s, i: 0, n: q.length, ok: 0, bad: 0, st: 'run', t0: Date.now(), bonus: 0 };
   lesson(); hearNow();
 }
 // 듣기 문제는 열리면 바로 소리를 낸다
@@ -184,12 +184,12 @@ function lesson() {
   box.className = `c${L.id < 0 ? 0 : at(L.id).s}`;
   if (L.st === 'out') {
     const { n, wait } = points();
-    box.innerHTML = `<div class="stage end">${leo('sad')}<h2>${t('포인트를 다 썼어요', 'You are out of points')}</h2><p>${t('포인트는 한 시간에 하나씩 채워집니다. 리오와 15초만 기다리면 가득 채울 수 있어요.', 'You get one point back every hour, or wait 15 seconds with LEO to refill them all.')}${n < 1 ? `<br>${t('다음 포인트까지', 'Next point in')} <b id="wait">${clock(wait)}</b>` : ''}</p><div class="acts"><button class="big" data-rest>${ico('clock')}${t('기다리고 채우기', 'Wait to refill')}</button><button class="ghost" data-l="quit">${t('나가기', 'Leave')}</button></div></div>`;
+    box.innerHTML = `<div class="stage end">${leo('sad')}<h2>${t('포인트를 다 썼어요', 'You are out of points')}</h2><p>${t('포인트는 한 시간에 하나씩 채워집니다. 리오와 기다리거나 XP를 포인트로 바꾸어 채울 수도 있어요.', 'You get one point back every hour. You can also wait with LEO or swap XP for points.')}${n < 1 ? `<br>${t('다음 포인트까지', 'Next point in')} <b id="wait">${clock(wait)}</b>` : ''}</p><div class="acts"><button class="big" data-rest>${ico('pt')}${t('포인트 채우기', 'Get points')}</button><button class="ghost" data-l="quit">${t('나가기', 'Leave')}</button></div></div>`;
     return;
   }
   if (L.st === 'end') {
     const words = uniq(L.q.filter(x => x.w).map(x => x.w), x => x[0]).slice(0, 6), miss = L.s.filter(x => x.st === 'no').length;
-    box.innerHTML = `<div class="stage end">${leo(L.fail ? 'sad' : 'joy')}<h2>${L.fail ? t('아쉬워요, 다시 도전해 보세요', 'So close! Try again') : L.id < 0 ? t('건너뛰기 성공!', 'You jumped ahead!') : t('레슨을 마쳤어요!', 'Lesson complete!')}</h2>${L.fail ? `<p>${t('세 문제까지만 틀려야 통과합니다.', 'You can miss up to three questions.')}</p>` : ''}<div class="score"><p><b>+${L.gain}</b>XP</p><p><b>+${L.plus}</b>${t('포인트', L.plus === 1 ? 'point' : 'points')}</p><p><b>${Math.round(100 * L.ok / Math.max(1, L.ok + miss))}%</b>${t('정확도', 'accuracy')}</p></div>${!L.fail && !L.plus ? `<p>${t('포인트가 이미 가득 차 있어요.', 'Your points are already full.')}</p>` : ''}${words.length && C.id === 'ko' ? `<h3>사전에서 다시 보기</h3><div class="toks">${words.map(w => `<button class="tok" data-look="${esc(w[0])}">${esc(w[0])}</button>`).join('')}</div>` : ''}<div class="acts"><button class="big" data-l="quit">${t('계속하기', 'Continue')}</button></div></div>`;
+    box.innerHTML = `<div class="stage end">${leo(L.fail ? 'sad' : 'joy')}<h2>${L.fail ? t('아쉬워요, 다시 도전해 보세요', 'So close! Try again') : L.id < 0 ? t('건너뛰기 성공!', 'You jumped ahead!') : t('레슨을 마쳤어요!', 'Lesson complete!')}</h2>${L.fail ? `<p>${t('세 문제까지만 틀려야 통과합니다.', 'You can miss up to three questions.')}</p>` : ''}<div class="score"><p><b>+${L.gain}</b>XP</p><p><b>+${L.coin}</b>${t('코인', 'coins')}</p><p><b>${L.bonus - 1 > 0 ? '+' : ''}${L.bonus - 1}</b>${t('포인트', 'points')}</p><p><b>${Math.round(100 * L.ok / Math.max(1, L.ok + miss))}%</b>${t('정확도', 'accuracy')}</p></div><p class="sub">${t(`걸린 시간 ${clock(L.ms)}. 레슨 하나에 1포인트를 써요.`, `Time ${clock(L.ms)}. Each lesson uses 1 point.`)}${L.bonus ? `<br>${t(`${RUN}문제를 이어서 맞혀 포인트를 받았어요!`, `${RUN} right in a row earned you a point!`)}` : ''}${L.coin === 10 ? `<br>${t('1분 안에 마쳐서 코인을 두 배로 받았어요!', 'Under a minute: double coins!')}` : ''}</p>${words.length && !C.subject ? `<h3>${t('사전에서 다시 보기', 'Look them up')}</h3><div class="toks">${words.map(w => `<button class="tok" data-look="${esc(says(w[0]))}">${word(w[0])}</button>`).join('')}</div>` : ''}<div class="acts"><button class="big" data-l="quit">${t('계속하기', 'Continue')}</button></div></div>`;
     return;
   }
   const q = L.q[L.i], s = L.s[L.i], said = s.st !== 'ask', studying = s.tab === 'study', solved = L.s.filter(x => x.st !== 'ask').length, wrongs = L.s.filter(x => x.st === 'no').length;
@@ -199,15 +199,21 @@ function lesson() {
     <article class="card-q"><div class="qhead"><b>${t(`${L.i + 1}번`, `No. ${L.i + 1}`)}</b><span class="chip-q">${esc(L.id < 0 ? nameOf(L.id) : unit(L.id).t)}</span>${L.id < 0 ? '' : `<span class="chip-q">${esc(kindAt(L.id)[0])}</span>`}<small>${L.i + 1} / ${L.q.length}</small></div>
     <div class="tabs" role="tablist"><button role="tab" data-tab="study" aria-selected="${studying}">${ico('book')}${t('학습', 'Learn')}</button><button role="tab" data-tab="solve" aria-selected="${!studying}">${ico('pen')}${t('풀기', 'Solve')}</button></div>
     ${studying ? `<div class="study">${study(q)}${q.fig ? FIG[q.fig.t](q.fig) : ''}</div>` : `<p class="askline">${q.loud && !q.q ? sayBtn(q.say) : ''}${esc(q.hear && !voice() && q.ask0 || q.ask)}</p>${silent ? `<div class="q hearing">${sayBtn(q.say)}</div>` : q.q ? `<div class="q">${sayBtn(q.say)}<div>${q.tq ? word(q.q) + (q.full ? '' : readLine(q.q)) : esc(q.q)}</div></div>` : ''}${q.sub ? `<p class="sub">${esc(q.sub)}</p>` : ''}${q.fig ? FIG[q.fig.t](q.fig, q.k === 'tap' ? { sel: s.sel, said, a: q.a } : null) : ''}${solve(q, s)}`}
-    ${said && !studying ? `<div class="result ${s.st}" role="status"><b>${s.st === 'ok' ? t('정답이에요!', 'Correct!') : t('틀렸어요', 'Not quite')}</b>${s.st === 'no' && ans ? `<p>${t('정답', 'Answer')}: ${q.to || q.k === 'build' || q.w && q.k === 'type' ? word(ans) : esc(ans)}</p>` : ''}</div>${q.eg || q.w || q.s ? `<div class="note-q">${q.eg ? esc(q.eg) : q.w ? `${word(q.w[0])} ${reading(q.w[0]) && !C.cjk ? `<i>${esc(reading(q.w[0]))}</i>` : ''}<br>${esc(q.w[1])}` : `${word(q.s[0])}<br>${esc(q.s[1])}`}</div>` : ''}` : ''}
+    ${said && !studying ? `<div class="result ${s.st}" role="status"><b>${s.st === 'ok' ? s.ten ? t(`${RUN}문제 연속 정답! +1 포인트`, `${RUN} in a row! +1 point`) : t('정답이에요!', 'Correct!') : t('틀렸어요', 'Not quite')}</b>${s.st === 'no' && ans ? `<p>${t('정답', 'Answer')}: ${q.to || q.k === 'build' || q.w && q.k === 'type' ? word(ans) : esc(ans)}</p>` : ''}</div>${q.eg || q.w || q.s ? `<div class="note-q">${q.eg ? esc(q.eg) : q.w ? `${word(q.w[0])} ${reading(q.w[0]) && !C.cjk ? `<i>${esc(reading(q.w[0]))}</i>` : ''}<br>${esc(q.w[1])}` : `${word(q.s[0])}<br>${esc(q.s[1])}`}</div>` : ''}` : ''}
     <div class="actions"><button class="ghost" data-l="prev" ${L.i ? '' : 'disabled'}>${t('이전', 'Back')}</button>${studying ? `<button class="big" data-tab="solve">${t('풀기', 'Solve')}</button>` : q.k === 'match' && !said ? `<button class="big" disabled>${t('짝을 모두 맞추세요', 'Match every pair')}</button>` : `<button class="big" data-l="go" ${said || ready ? '' : 'disabled'}>${said ? L.i === L.q.length - 1 ? t('결과 보기', 'See results') : t('다음 문제', 'Next') : t('제출', 'Submit')}</button>`}</div></article></div>` +
-    (L.quit ? `<div class="ask" role="alertdialog" aria-label="${t('그만둘까요', 'Quit?')}"><div><h2>${t('레슨을 그만둘까요?', 'Quit this lesson?')}</h2><p>${t('지금까지 푼 문제는 기록되지 않습니다. 쓴 포인트는 돌아오지 않아요.', 'Your progress in this lesson will be lost, and used points do not come back.')}</p><button class="big" data-l="stay">${t('계속 풀기', 'Keep going')}</button><button class="flat" data-l="quit">${t('그만두기', 'Quit')}</button></div></div>` : '');
+    (L.quit ? `<div class="ask" role="alertdialog" aria-label="${t('그만둘까요', 'Quit?')}"><div><h2>${t('레슨을 그만둘까요?', 'Quit this lesson?')}</h2><p>${t('지금까지 푼 문제는 기록되지 않습니다. 틀려서 잃은 포인트는 돌아오지 않아요.', 'Your progress in this lesson will be lost, and used points do not come back.')}</p><button class="big" data-l="stay">${t('계속 풀기', 'Keep going')}</button><button class="flat" data-l="quit">${t('그만두기', 'Quit')}</button></div></div>` : '');
   topbar();
   if (q.k === 'type' && !said && !studying && !L.quit) { const a = $('answer'); a.focus({ preventScroll: true }); a.setSelectionRange(a.value.length, a.value.length); }
 }
-function wrong() { L.bad++; if (lose() < 1) { finish('out'); return true; } return false; }
+// 열 문제를 이어서 맞힐 때마다 1포인트. 레슨이 바뀌어도 이어서 센다. 포인트가 가득 차 있으면 레슨 값을 치른 다음에 넣는다.
+const RUN = 10;
+function hit() {
+  P.run = (P.run || 0) + 1; if (P.run < RUN) return false;
+  P.run = 0; L.bonus++; if (points().n < MAX) gain(1); else L.hold = (L.hold || 0) + 1; saveP(); return true;
+}
+function wrong() { L.bad++; P.run = 0; if (lose() < 1) { finish('out'); return true; } return false; }
 const flat = s => s.normalize('NFC').toLowerCase().replace(/[\s.,!?~·'’¿¡]/g, '');
-const soft = s => flat(s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/ß/g, 'ss').replace(/ł/gi, 'l').replace(/œ/g, 'oe'));
+const soft = s => flat(s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/ß/g, 'ss').replace(/ł/gi, 'l').replace(/ı/g, 'i').replace(/œ/g, 'oe'));
 function sameText(a, b) {
   if (C.subject) { const n = x => String(x).replace(/[\s,£]/g, '').replace('−', '-'); return n(a) !== '' && Number(n(a)) === Number(n(b)); }   // 수를 쓰는 답
   const bare = s => s.replace(/^(the|der|die|das|le|la|les|il|lo|i|gli|el|los|las|o|a|os|as|to) |^l['’]/i, '');
@@ -229,7 +235,7 @@ function check() {
 }
 function settle() {
   const s = L.s[L.i];
-  if (s.st === 'ok') L.ok++;
+  if (s.st === 'ok') { L.ok++; s.ten = hit(); }
   else { if (L.id >= 0) { L.q.push(L.q[L.i]); L.s.push(blankState()); } if (wrong()) return; }
   lesson();
 }
@@ -239,17 +245,18 @@ function step() {
   any < 0 ? finish('end') : goTo(L.s[L.i + 1] ? L.i + 1 : any);
 }
 function finish(st) {
-  L.st = st; L.quit = false; L.gain = L.plus = 0;
+  L.st = st; L.quit = false; L.gain = L.coin = 0; L.ms = Date.now() - (L.t0 || Date.now());
   const now = Date.now(), id = L.id;
   if (st === 'end') {
     L.fail = id < 0 && L.bad > 3;
     if (!L.fail) {
-      L.gain = 10;   // 레슨 하나에 10XP, 10XP마다 1포인트
-      const before = points().n; gain(1); L.plus = points().n - before;
+      // 레슨 하나에 10XP와 코인(1분 안에 마치면 10, 아니면 5)을 받고, 1포인트를 쓴다
+      L.gain = 10; L.coin = L.ms <= 6e4 ? 10 : 5; P.coins = (P.coins || 0) + L.coin;
       if (id >= 0) setStars(id, Math.max(starsOf(id), L.bad === 0 ? 3 : L.bad < 3 ? 2 : 1));
       else store().skip = Math.max(store().skip, -id);
       P.xp += L.gain; P.days[day(now)] = (P.days[day(now)] || 0) + L.gain;
     }
+    lose(); if (L.hold) gain(L.hold);
   }
   P.log = [...P.log, { at: now, v: 2, id, c: C.id, n: id < 0 ? '' : nameOf(id), ok: st === 'end' && !L.fail, bad: L.bad, xp: L.gain }].slice(-200);
   saveP(); lesson();
@@ -280,7 +287,7 @@ $('lesson').addEventListener('click', e => {
   if (d.l === 'ask') { L.quit = true; return lesson(); }
   if (d.l === 'stay') { L.quit = false; return lesson(); }
   if (d.l === 'quit') { L = null; lesson(); return route(); }
-  if (d.look) { L = null; lesson(); location.hash = 'dict'; go('dict'); return show(d.look); }
+  if (d.look) { L = null; lesson(); location.hash = 'dict'; return lookUp(d.look); }
   if (!s || s.st !== 'ask') return;
   if (d.opt) { s.sel = +d.opt; return lesson(); }
   if (d.sq) { s.sel = d.sq; return lesson(); }

@@ -45,20 +45,16 @@ async function calendar() {
   if (window.claude) { const s = await use('downloads'); if (!s) { bellNote = t('이 화면에서는 파일을 받을 수 없어요.', 'Downloads are not available here.'); return; } try { await s.save({ filename: 'leo-school.ics', data: new Blob([text], { type: 'text/calendar' }) }); ok(); } catch { bellNote = t('파일을 받지 않았어요.', 'The file was not saved.'); } return; }
   const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([text], { type: 'text/calendar' })); a.download = 'leo-school.ics'; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 5000); ok();
 }
-/* 알림 고르기 칸. 알림 창에서 쓴다. */
+/* 알림 고르기 칸. 설정 창과 시작 화면에서 쓴다. */
 const bellHtml = () => `<div class="bell"><label>${t('매일 알려 줄 시각', 'Remind me every day at')} <input type="time" data-bell-time value="${bell.time}" required></label>
   ${canPush() ? `<button class="big" data-bell="${bell.on ? 'off' : 'on'}">${bell.on ? t('알림 끄기', 'Turn off') : t('알림 켜기', 'Turn on reminders')}</button>${bell.on ? `<button class="ghost" data-bell="test">${t('지금 한번 보내 보기', 'Send a test')}</button>` : ''}<small>${desk?.notification ? t('리오가 이 컴퓨터의 알림으로 알려 줘요. 앱을 켜 두어야 와요.', 'LEO uses this computer\'s notifications. Keep the app running.') : t('브라우저 알림은 이 탭이 열려 있을 때만 와요.', 'Browser notifications arrive only while this tab is open.')}</small>` : install ? `<button class="big" data-bell="${install === 'installed' ? 'open' : 'install'}">${install === 'installed' ? t('앱에서 알림 켜기', 'Open the app') : t('컴퓨터 앱으로 설치하고 알림 받기', 'Install the app for reminders')}</button><small>${t('설치한 앱에서 알림을 켜면 Windows나 Mac의 알림으로 와요.', 'Turn reminders on inside the installed app to get system notifications.')}</small>` : `<small>${t('이 화면에서는 바로 알림을 보낼 수 없어요. 캘린더에 넣거나, Claude 데스크톱 앱에서 이 페이지를 앱으로 설치해 주세요.', 'This view cannot send notifications. Use your calendar, or install this page as an app from the Claude desktop app.')}</small>`}
   <button class="ghost" data-bell="cal">${t('캘린더에 매일 알림 넣기', 'Add a daily calendar reminder')}</button>${bellNote ? `<p class="near" role="status">${esc(bellNote)}</p>` : ''}</div>`;
-function bellBox() {
-  $('bell').innerHTML = `<form method="dialog"><header><h2>${t('공부 알림', 'Reminders')}</h2><button aria-label="${t('닫기', 'Close')}">${ico('x')}</button></header><div class="term">${leo('hi')}<div><p>${t('시간이 되면 제가 알려 줄게요!', 'I will remind you when it is time!')}</p></div></div>${bellHtml()}</form>`;
-  if (!$('bell').open) $('bell').showModal();
-}
-const bellPaint = () => { if ($('bell').open) bellBox(); if (C) rail(); };
+const bellPaint = () => { if ($('bell').open) bellBox(); if (O?.step === 'bell') drawStart(); if (C) rail(); };
 document.addEventListener('change', e => { if ('bellTime' in e.target.dataset && e.target.value) { bell.time = e.target.value; const n = new Date(); bell.last = `${String(n.getHours()).padStart(2, '0')}:${String(n.getMinutes()).padStart(2, '0')}` >= bell.time ? day(n) : ''; saveBell(); if (desk?.tray && bell.on) tray(); if (C) rail(); } });
 document.addEventListener('click', async e => {
   const b = e.target.closest('button[data-bell]'); if (!b) return; e.preventDefault();
   const k = b.dataset.bell;
-  if (k === 'box') return bellBox();
+  if (k === 'box') return bellBox('bell');
   if (k === 'on') await bellOn();
   if (k === 'off') { bell.on = false; bellNote = ''; saveBell(); desk?.tray?.remove().catch(() => {}); }
   if (k === 'test') { try { await push(bellText()); bellNote = t('보냈어요. 안 보이면 컴퓨터의 알림 설정과 방해 금지를 확인해 주세요.', 'Sent. If you do not see it, check your notification settings.'); } catch { bellFail(); } }
