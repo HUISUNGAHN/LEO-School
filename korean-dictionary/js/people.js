@@ -132,8 +132,8 @@ function drawBoard() {
 
 /* 설정: 알림, 공지, 유의 사항, 출처 */
 const NEWS = () => [
-  ['2026. 12. 26.', t('새 소식', 'What is new'), t(['언어마다 심화 코스가 생겼고, 아랍어와 그리스어, 터키어를 배울 수 있어요.', '언어마다 사전이 생겼어요. 사전에서 언어를 골라 보세요.', '아이디와 아바타를 만들고 리더보드에서 겨룰 수 있어요.', '레슨 하나를 마치면 5코인, 1분 안에 마치면 10코인을 받아요.', '레슨 하나에 1포인트를 쓰고, 열 문제를 이어서 맞히면 1포인트를 받아요.', '기다려서 포인트를 채우기는 2시간에 한 번 할 수 있고, 10XP나 100코인을 1포인트로 바꿀 수도 있어요.', '저장한 말은 이제 사전에서 볼 수 있어요.', '리오가 새 옷을 입었어요!'],
-    ['Every language now has an advanced course, and you can learn Arabic, Greek and Turkish.', 'Every language has a dictionary.', 'Make a username and avatar and compete on the leaderboard.', 'A lesson earns 5 coins, or 10 if you finish within a minute.', 'Each lesson uses 1 point, and 10 right answers in a row earn 1 point.', 'You can wait to refill your points once every 2 hours, or swap 10 XP or 100 coins for 1 point.', 'Saved words now live in the dictionary.', 'LEO has a new outfit!'])],
+  ['2026. 12. 26.', t('새 소식', 'What is new'), t(['언어마다 심화 코스가 생겼고, 아랍어와 그리스어, 터키어를 배울 수 있어요.', '언어마다 사전이 생겼어요. 사전에서 언어를 골라 보세요.', '아이디와 아바타를 만들고 리더보드에서 겨룰 수 있어요.', '레슨 하나를 마치면 5코인, 1분 안에 마치면 10코인을 받아요.', '레슨 하나에 1포인트를 쓰고, 열 문제를 이어서 맞히면 1포인트를 받아요.', '기다려서 포인트를 채우기는 2시간에 한 번 할 수 있고, 10XP를 1포인트로 바꿀 수도 있어요.', '레슨을 풀다가 포인트가 떨어지면 100코인을 1포인트로 바꾸어 이어서 풀 수 있어요.', '저장한 말은 이제 사전에서 볼 수 있어요.'],
+    ['Every language now has an advanced course, and you can learn Arabic, Greek and Turkish.', 'Every language has a dictionary.', 'Make a username and avatar and compete on the leaderboard.', 'A lesson earns 5 coins, or 10 if you finish within a minute.', 'Each lesson uses 1 point, and 10 right answers in a row earn 1 point.', 'You can wait to refill your points once every 2 hours, or swap 10 XP for 1 point.', 'If you run out of points during a lesson, you can swap 100 coins for 1 point and carry on.', 'Saved words now live in the dictionary.'])],
 ];
 const CARE = () => t([
   '코스의 낱말과 문장, 번역은 Claude가 쓴 것이라 틀릴 수 있어요. 원어민의 검토는 받지 않았어요.',

@@ -184,7 +184,7 @@ function lesson() {
   box.className = `c${L.id < 0 ? 0 : at(L.id).s}`;
   if (L.st === 'out') {
     const { n, wait } = points();
-    box.innerHTML = `<div class="stage end">${leo('sad')}<h2>${t('포인트를 다 썼어요', 'You are out of points')}</h2><p>${t('포인트는 한 시간에 하나씩 채워집니다. 리오와 기다리거나 XP나 코인을 포인트로 바꾸어 채울 수도 있어요.', 'You get one point back every hour. You can also wait with LEO or swap XP or coins for points.')}${n < 1 ? `<br>${t('다음 포인트까지', 'Next point in')} <b id="wait">${clock(wait)}</b>` : ''}</p><div class="acts"><button class="big" data-rest>${ico('pt')}${t('포인트 채우기', 'Get points')}</button><button class="ghost" data-l="quit">${t('나가기', 'Leave')}</button></div></div>`;
+    box.innerHTML = `<div class="stage end">${leo('sad')}<h2>${t('포인트를 다 썼어요', 'You are out of points')}</h2><p>${t('포인트는 한 시간에 하나씩 채워집니다. 리오와 기다리거나 XP를 포인트로 바꾸어 채울 수도 있어요.', 'You get one point back every hour. You can also wait with LEO or swap XP for points.')}${L.q.length ? ` ${t(`지금은 ${COINS}코인을 1포인트로 바꿀 수도 있어요. 포인트를 채우면 풀던 문제부터 이어져요.`, `You can also swap ${COINS} coins for 1 point now. Then you carry on where you stopped.`)}` : ''}${n < 1 ? `<br>${t('다음 포인트까지', 'Next point in')} <b id="wait">${clock(wait)}</b>` : ''}</p><div class="acts"><button class="big" data-rest>${ico('pt')}${n ? t('이어서 하기', 'Carry on') : t('포인트 채우기', 'Get points')}</button><button class="ghost" data-l="quit">${t('나가기', 'Leave')}</button></div></div>`;
     return;
   }
   if (L.st === 'end') {
@@ -246,7 +246,7 @@ function step() {
 }
 function finish(st) {
   L.st = st; L.quit = false; L.gain = L.coin = 0; L.ms = Date.now() - (L.t0 || Date.now());
-  const now = Date.now(), id = L.id;
+  const now = L.end = Date.now(), id = L.id;
   if (st === 'end') {
     L.fail = id < 0 && L.bad > 3;
     if (!L.fail) {
