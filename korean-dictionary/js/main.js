@@ -60,7 +60,7 @@ async function change(id, base) {
 }
 function alertBox(h, p) { $('rest').innerHTML = `<form method="dialog" class="notice">${leo('sad')}<h2>${esc(h)}</h2><p>${esc(p)}</p><button class="big">${t('확인', 'OK')}</button></form>`; if (!$('rest').open) $('rest').showModal(); }
 
-/* 포인트 채우기. 리오와 15초를 함께 기다리면 가득 차고(2시간에 한 번), XP를 포인트로 바꿀 수도 있다. 화면을 가리면 시간이 멈춘다. */
+/* 포인트 채우기. 리오와 15초를 함께 기다리면 가득 차고(2시간에 한 번), XP나 코인을 포인트로 바꿀 수도 있다. 화면을 가리면 시간이 멈춘다. */
 const WAIT_S = 15, WAIT_GAP = 2 * HOUR; let restTimer = 0;
 const restLeft = () => Math.max(0, Math.min(WAIT_GAP, (P.rest || 0) + WAIT_GAP - Date.now()));
 const hm = ms => { const m = Math.ceil(ms / 6e4); return t(`${m >= 60 ? `${Math.floor(m / 60)}시간 ` : ''}${m % 60 || m < 60 ? `${m % 60}분` : ''}`.trim(), `${Math.floor(m / 60)} h ${m % 60} min`); };
@@ -68,7 +68,8 @@ function showRest() {
   const box = $('rest'), { n } = points(), gap = restLeft(), xp = boardXp(); clearInterval(restTimer);
   box.innerHTML = `<div class="notice">${leo(n >= MAX ? 'joy' : 'hi')}<h2>${n >= MAX ? t('포인트가 가득 차 있어요', 'Your points are full') : t(`포인트 ${n}/${MAX}`, `Points ${n}/${MAX}`)}</h2><p>${t('레슨 하나에 1포인트를 써요. 포인트는 한 시간에 하나씩 저절로 차요.', 'Each lesson uses 1 point. One point comes back every hour.')}</p>
   <div class="ways"><button class="choice" data-wait ${n >= MAX || gap ? 'disabled' : ''}>${ico('clock')}<span><b>${t(`리오와 ${WAIT_S}초 기다리기`, `Wait ${WAIT_S} seconds with LEO`)}</b><small>${gap ? t(`${hm(gap)} 뒤에 다시 할 수 있어요`, `Ready again in ${hm(gap)}`) : t('가득 채워요. 2시간에 한 번 할 수 있어요', 'Fills them all. Once every 2 hours')}</small></span></button>
-  <button class="choice" data-swap ${n >= MAX || xp < SWAP ? 'disabled' : ''}>${ico('swap')}<span><b>${t(`${SWAP} XP를 1포인트로 바꾸기`, `Swap ${SWAP} XP for 1 point`)}</b><small>${t(`바꿀 수 있는 XP ${xp}. 바꾼 XP는 리더보드에서 빠져요`, `You have ${xp} XP. Swapped XP leaves the leaderboard`)}</small></span></button></div>
+  <button class="choice" data-swap ${n >= MAX || xp < SWAP ? 'disabled' : ''}>${ico('swap')}<span><b>${t(`${SWAP} XP를 1포인트로 바꾸기`, `Swap ${SWAP} XP for 1 point`)}</b><small>${t(`바꿀 수 있는 XP ${xp}. 바꾼 XP는 리더보드에서 빠져요`, `You have ${xp} XP. Swapped XP leaves the leaderboard`)}</small></span></button>
+  <button class="choice" data-swap-coins ${n >= MAX || coinsLeft() < COINS ? 'disabled' : ''}>${ico('coin')}<span><b>${t(`${COINS}코인을 1포인트로 바꾸기`, `Swap ${COINS} coins for 1 point`)}</b><small>${t(`지금 있는 코인 ${coinsLeft()}. 리더보드 XP는 그대로예요`, `You have ${coinsLeft()} coins. Your leaderboard XP stays the same`)}</small></span></button></div>
   <button class="flat" data-rest-x>${t('닫기', 'Close')}</button></div>`;
   if (!box.open) box.showModal();
 }
@@ -91,7 +92,7 @@ $('rest').addEventListener('click', e => {
   const b = e.target.closest('button'); if (!b) return;
   if ('restX' in b.dataset) $('rest').close();
   if ('wait' in b.dataset) waitRest();
-  if ('swap' in b.dataset && swapXp()) { L?.st === 'out' || showRest(); refilled(); }
+  if (('swap' in b.dataset && swapXp()) || ('swapCoins' in b.dataset && swapCoins())) { L?.st === 'out' || showRest(); refilled(); }
   if ('restOk' in b.dataset) { P.pts = { n: MAX, at: Date.now() }; P.rest = Date.now(); saveP(); $('rest').close(); refilled(); }
 });
 document.addEventListener('click', e => {

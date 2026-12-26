@@ -50,7 +50,7 @@ function drawPath() {
 function popup(a, open) {
   return `<div class="pop"><h3>${esc(kindAt(a)[0])}</h3><p>${open ? t(`레슨 ${a % NL + 1}/${NL}`, `Lesson ${a % NL + 1} of ${NL}`) : t('앞 레슨을 마치면 열려요.', 'Finish the lesson above to unlock this.')}</p>${open ? `<button class="big" data-lesson="${a}">${starsOf(a) ? t('다시 하기', 'Practise again') : t('시작', 'Start')} +10 XP</button>` : ''}</div>`;
 }
-const statsHtml = () => { const { n, wait } = points(); return `<button class="flag" data-courses title="${t('코스 바꾸기', 'Change course')}"><i>${C ? LANG[C.id][2] : ''}</i><b>${C ? esc(nameOfCourse(C.id)) : ''}</b></button><span class="fire" title="${t('연속 학습', 'Day streak')}">${ico('fire')}<b>${streak()}</b></span><span class="xp" title="XP">${ico('xp')}<b>${P.xp}</b></span><span class="coin" title="${t('코인', 'Coins')}">${ico('coin')}<b>${P.coins || 0}</b></span><button class="pt" data-rest title="${t('포인트', 'Points')}">${ico('pt')}<b>${n}</b>/${MAX}${n < MAX ? `<small>${clock(wait)}</small>` : ''}</button>`; };
+const statsHtml = () => { const { n, wait } = points(); return `<button class="flag" data-courses title="${t('코스 바꾸기', 'Change course')}"><i>${C ? LANG[C.id][2] : ''}</i><b>${C ? esc(nameOfCourse(C.id)) : ''}</b></button><span class="fire" title="${t('연속 학습', 'Day streak')}">${ico('fire')}<b>${streak()}</b></span><span class="xp" title="XP">${ico('xp')}<b>${P.xp}</b></span><span class="coin" title="${t('코인', 'Coins')}">${ico('coin')}<b>${coinsLeft()}</b></span><button class="pt" data-rest title="${t('포인트', 'Points')}">${ico('pt')}<b>${n}</b>/${MAX}${n < MAX ? `<small>${clock(wait)}</small>` : ''}</button>`; };
 function topbar() {
   document.querySelectorAll('.stats').forEach(e => e.innerHTML = statsHtml());
   if (L && $('lpt')) $('lpt').innerHTML = `${ico('pt')}<b>${points().n}</b>`;
@@ -184,7 +184,7 @@ function lesson() {
   box.className = `c${L.id < 0 ? 0 : at(L.id).s}`;
   if (L.st === 'out') {
     const { n, wait } = points();
-    box.innerHTML = `<div class="stage end">${leo('sad')}<h2>${t('포인트를 다 썼어요', 'You are out of points')}</h2><p>${t('포인트는 한 시간에 하나씩 채워집니다. 리오와 기다리거나 XP를 포인트로 바꾸어 채울 수도 있어요.', 'You get one point back every hour. You can also wait with LEO or swap XP for points.')}${n < 1 ? `<br>${t('다음 포인트까지', 'Next point in')} <b id="wait">${clock(wait)}</b>` : ''}</p><div class="acts"><button class="big" data-rest>${ico('pt')}${t('포인트 채우기', 'Get points')}</button><button class="ghost" data-l="quit">${t('나가기', 'Leave')}</button></div></div>`;
+    box.innerHTML = `<div class="stage end">${leo('sad')}<h2>${t('포인트를 다 썼어요', 'You are out of points')}</h2><p>${t('포인트는 한 시간에 하나씩 채워집니다. 리오와 기다리거나 XP나 코인을 포인트로 바꾸어 채울 수도 있어요.', 'You get one point back every hour. You can also wait with LEO or swap XP or coins for points.')}${n < 1 ? `<br>${t('다음 포인트까지', 'Next point in')} <b id="wait">${clock(wait)}</b>` : ''}</p><div class="acts"><button class="big" data-rest>${ico('pt')}${t('포인트 채우기', 'Get points')}</button><button class="ghost" data-l="quit">${t('나가기', 'Leave')}</button></div></div>`;
     return;
   }
   if (L.st === 'end') {

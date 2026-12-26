@@ -20,9 +20,9 @@ const keepLocal = () => { local('dict-made', [...made].slice(-300)); local('dict
 
 /* 배움 기록. 한국어 깊이 배우기(ko)는 done(레슨 번호 -> 별 개수)과 skip에,
    다른 코스는 c[코스] = { d: 레슨마다 별 개수를 한 글자씩 이은 줄, skip }에 적는다. base는 기본어, cur는 기본어별로 고른 코스.
-   spent는 포인트로 바꾼 XP, coins는 코인, run은 이어서 맞힌 문제 수, rest는 마지막으로 기다린 때, gate는 시작 화면을 마쳤다는 표시. */
+   spent는 포인트로 바꾼 XP, coins는 받은 코인, paid는 포인트로 바꾼 코인, run은 이어서 맞힌 문제 수, rest는 마지막으로 기다린 때, gate는 시작 화면을 마쳤다는 표시. */
 const MAX = 7, HOUR = 36e5;
-const fresh = () => ({ v: 1, done: {}, skip: 0, c: {}, base: '', cur: {}, play: {}, xp: 0, spent: 0, coins: 0, run: 0, rest: 0, gate: 0, days: {}, pts: { n: MAX, at: 0 }, log: [], at: 0 });
+const fresh = () => ({ v: 1, done: {}, skip: 0, c: {}, base: '', cur: {}, play: {}, xp: 0, spent: 0, coins: 0, paid: 0, run: 0, rest: 0, gate: 0, days: {}, pts: { n: MAX, at: 0 }, log: [], at: 0 });
 let P = { ...fresh(), ...(local('learn') || {}) };
 function merge(a, b) {
   const top = (x, y) => { const o = { ...x }; for (const k in y) o[k] = Math.max(o[k] || 0, y[k]); return o; };
@@ -33,7 +33,7 @@ function merge(a, b) {
     c[k] = { d: Array.from({ length: Math.max(p.length, q.length) }, (_, i) => Math.max(p[i] || 0, q[i] || 0)).join(''), skip: Math.max(x[k]?.skip || 0, y[k]?.skip || 0) };
   }
   for (const k of new Set([...Object.keys(a.play || {}), ...Object.keys(b.play || {})])) play[k] = [0, 1, 2].map(i => Math.max(a.play?.[k]?.[i] || 0, b.play?.[k]?.[i] || 0));
-  return { v: 1, c, play, base: newer.base || a.base || b.base || '', goal: newer.goal || a.goal || b.goal || 0, why: newer.why || a.why || b.why || '', intro: !!(a.intro || b.intro), gate: Math.max(a.gate || 0, b.gate || 0), spent: Math.max(a.spent || 0, b.spent || 0), coins: Math.max(a.coins || 0, b.coins || 0), rest: Math.max(a.rest || 0, b.rest || 0), run: newer.run || 0, cur: { ...a.cur, ...b.cur, ...newer.cur }, done: top(a.done, b.done), skip: Math.max(a.skip || 0, b.skip || 0), xp: Math.max(a.xp || 0, b.xp || 0), days: top(a.days, b.days),
+  return { v: 1, c, play, base: newer.base || a.base || b.base || '', goal: newer.goal || a.goal || b.goal || 0, why: newer.why || a.why || b.why || '', intro: !!(a.intro || b.intro), gate: Math.max(a.gate || 0, b.gate || 0), spent: Math.max(a.spent || 0, b.spent || 0), coins: Math.max(a.coins || 0, b.coins || 0), paid: Math.max(a.paid || 0, b.paid || 0), rest: Math.max(a.rest || 0, b.rest || 0), run: newer.run || 0, cur: { ...a.cur, ...b.cur, ...newer.cur }, done: top(a.done, b.done), skip: Math.max(a.skip || 0, b.skip || 0), xp: Math.max(a.xp || 0, b.xp || 0), days: top(a.days, b.days),
     pts: (a.at || 0) >= (b.at || 0) ? a.pts : b.pts, log: [...log.values()].sort((x, y) => x.at - y.at).slice(-200), at: Math.max(a.at || 0, b.at || 0) };
 }
 // 가득 차지 않았을 때 at부터 한 시간마다 하나씩 찬다
@@ -59,6 +59,9 @@ const clock = ms => { const s = Math.ceil(ms / 1000); const m = Math.floor(s / 6
 const boardXp = () => Math.max(0, P.xp - (P.spent || 0));
 const SWAP = 10;   // 포인트 하나의 값(XP)
 function swapXp() { if (boardXp() < SWAP || points().n >= MAX) return false; P.spent = (P.spent || 0) + SWAP; gain(1); saveP(); return true; }
+const COINS = 100;   // 포인트 하나의 값(코인)
+const coinsLeft = () => Math.max(0, (P.coins || 0) - (P.paid || 0));
+function swapCoins() { if (coinsLeft() < COINS || points().n >= MAX) return false; P.paid = (P.paid || 0) + COINS; gain(1); saveP(); return true; }
 function streak() {
   let n = 0; const d = new Date();
   if (!P.days[day(d)]) d.setDate(d.getDate() - 1);
