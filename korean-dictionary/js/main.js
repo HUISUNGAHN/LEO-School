@@ -29,10 +29,10 @@ function home() {
 
 /* 넓은 화면의 오른쪽 칸 */
 function rail() {
-  const x = P.days[day(Date.now())] || 0, goal = goalOf(), { n, wait } = points();
+  const x = P.days[day(Date.now())] || 0, goal = goalOf(), { n, wait } = points(), lg = myLeague();
   $('rail').innerHTML = `<div class="stats">${statsHtml()}</div><section class="box"><h2>${t('오늘의 목표', 'Daily goal')}</h2><p>${t(`XP ${goal} 얻기`, `Earn ${goal} XP`)}</p><div class="goal">${ico('xp')}<div class="bar"><i style="width:${Math.min(100, 100 * x / goal)}%"></i></div><b>${Math.min(x, goal)}/${goal}</b></div><div class="aims" role="group" aria-label="${t('하루 목표 고르기', 'Choose a daily goal')}">${[10, 30, 50, 100].map(g => `<button data-aim="${g}" aria-pressed="${g === goal}">${g}</button>`).join('')}</div></section>
   <section class="box"><h2>${t('포인트', 'Points')} ${n}/${MAX}</h2><div class="pips">${[...Array(MAX)].map((_, i) => `<i class="${i < n ? 'on' : ''}">${ico('pt')}</i>`).join('')}</div><p>${n < MAX ? `${t('다음 포인트까지', 'Next point in')} <b class="waits">${clock(wait)}</b>` : t('가득 차 있어요.', 'Your points are full.')}<br>${t(`레슨 하나에 1포인트를 써요. ${RUN}문제를 이어서 맞히면 1포인트를 받아요. 지금 ${P.run || 0}문제째예요.`, `Each lesson uses 1 point. Get ${RUN} right in a row to earn one. You are at ${P.run || 0}.`)}</p><button class="ghost" data-rest ${n < MAX ? '' : 'disabled'}>${ico('pt')}${t('포인트 채우기', 'Get points')}</button></section>
-  <section class="box"><h2>${t('리더보드', 'Leaderboard')}</h2><p>${t(`${rankList().findIndex(x => x.id === (uid || 'me')) + 1}위, ${boardXp()} XP`, `No. ${rankList().findIndex(x => x.id === (uid || 'me')) + 1}, ${boardXp()} XP`)}</p><a class="ghost" href="#board">${ico('rank')}${t('순위 보기', 'See the ranking')}</a></section>
+  <section class="box"><h2>${t('리더보드', 'Leaderboard')}</h2><div class="mylg">${league(lg.i)}<p>${t(`${leagueName(lg.i)} 리그 ${lg.no}위`, `${leagueName(lg.i)} League, No. ${lg.no}`)}<br>${boardXp().toLocaleString()} XP</p></div><a class="ghost" href="#board">${ico('rank')}${t('순위 보기', 'See the ranking')}</a></section>
   ${canPlay() ? `<section class="box"><h2>${t('AI와 대결', 'Play the AI')}</h2><div class="trio">${GAMES.map(g => `<button data-game="${g}">${badge(g)}<b>${esc(nameOfCourse(g))}</b></button>`).join('')}</div></section>` : ''}`;
 }
 const NAV = () => [t('홈', 'Home'), t('배움', 'Learn'), t('대결', 'Play'), t('리더보드', 'Ranking'), t('사전', 'Dictionary'), t('프로필', 'Profile')];
