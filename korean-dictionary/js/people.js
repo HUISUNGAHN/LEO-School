@@ -90,7 +90,7 @@ function drawMe() {
   const f = me, seen = Object.keys(P.c).filter(k => k.startsWith('v2:')).map(k => [k.slice(3).replace(/-en$/, ''), P.c[k].d.replace(/0/g, '').length]).filter(([id, n]) => n && LANG[id]).sort((a, b) => b[1] - a[1]);
   const cell = (ic, n, name) => `<div class="cell ${ic}">${ico(ic)}<b>${n}</b><span>${name}</span></div>`;
   $('me').innerHTML = `<div class="who">${avatar(f.av, 'huge')}<div><h2>${esc(f.h)}</h2><p>${t(`${day(f.since || Date.now()).replaceAll('-', '. ')}부터 함께했어요`, `Joined ${day(f.since || Date.now())}`)}</p><div class="acts"><button class="ghost" data-me="avatar">${ico('user')}${t('아바타 꾸미기', 'Edit avatar')}</button><button class="ghost" data-me="info">${ico('pen')}${t('내 정보 고치기', 'Edit my details')}</button></div></div></div>
-  <section><h2>${t('내 기록', 'Statistics')}</h2><div class="cells">${cell('fire', streak(), t('연속 학습일', 'Day streak'))}${cell('xp', P.xp, t('모은 XP', 'Total XP'))}${cell('rank', boardXp(), t(`${leagueName(leagueOf(boardXp()))} 리그 XP`, `${leagueName(leagueOf(boardXp()))} League XP`))}${cell('coin', coinsLeft(), t('코인', 'Coins'))}${cell('pt', `${points().n}/${MAX}`, t('포인트', 'Points'))}${cell('ok', seen.reduce((n, x) => n + x[1], 0).toLocaleString(), t('마친 레슨', 'Lessons done'))}</div></section>
+  <section><h2>${t('내 기록', 'Statistics')}</h2><div class="cells">${cell('fire', streak(), t('연속 학습일', 'Day streak'))}${cell('xp', P.xp, t('모은 XP', 'Total XP'))}${cell('rank', boardXp().toLocaleString(), t('이번 주 리그 XP', 'League XP this week'))}${cell('coin', coinsLeft().toLocaleString(), t('코인', 'Coins'))}${cell('pt', `${points().n}/${MAX}`, t('포인트', 'Points'))}${cell('ok', seen.reduce((n, x) => n + x[1], 0).toLocaleString(), t('마친 레슨', 'Lessons done'))}</div><div class="mylg wide">${league(leagueIn(P))}<b>${t(`${leagueName(leagueIn(P))} 리그`, `${leagueName(leagueIn(P))} League`)}</b>${CUP}<b>${t(`트로피 ${cups()}개`, `Trophies: ${cups()}`)}</b></div></section>
   <section><h2>${t('배우는 코스', 'My courses')}</h2>${seen.length ? seen.map(([id, n]) => `<div class="mine">${badge(id)}<b>${esc(nameOfCourse(id))}</b><div class="bar"><i style="width:${Math.max(1, 100 * n / TOTAL)}%"></i></div><small>${n}/${TOTAL.toLocaleString()}</small></div>`).join('') : `<p class="empty">${t('첫 레슨을 마치면 여기에 나와요.', 'Finish a lesson and it will appear here.')}</p>`}</section>
   <section><h2>${t('내 정보', 'My details')}</h2><dl class="facts"><div><dt>${t('이름', 'Name')}</dt><dd>${esc(f.name)}</dd></div><div><dt>${t('생년월일', 'Date of birth')}</dt><dd>${esc(f.birth.replaceAll('-', '. '))}</dd></div><div><dt>${t('나이', 'Age')}</dt><dd>${ageText(f)}</dd></div></dl><p class="sub">${ico('lock')}<span>${t('이 정보는 나에게만 보여요.', 'Only you can see this.')}</span></p></section>`;
 }
@@ -115,43 +115,79 @@ document.addEventListener('input', e => {
 });
 $('begin').addEventListener('keydown', e => { if (e.key === 'Enter' && e.target.matches('input')) $('begin').querySelector('[data-go=next]')?.click(); });
 
-/* 리더보드: 레슨으로 번 XP에서 포인트로 바꾼 XP를 뺀 만큼으로 겨룬다 */
+/* 리더보드: 이번 주에 레슨 다섯 개를 마친 사람이 리그마다 열다섯 명씩 모여 XP로 겨룬다.
+   서버가 없으므로 저마다 자기 줄만 쓰고, 무리와 순위는 모두의 줄에서 같은 규칙으로 셈한다. 들어온 차례(j)대로 열다섯 명씩 끊는다. */
 let ranks = null, watching = null;
-const myRow = () => ({ id: uid || 'me', h: me?.h || '', av: me?.av, xp: boardXp() });
-const rankList = () => [...(ranks || []).filter(x => x.id !== (uid || 'me')), myRow()].sort((a, b) => b.xp - a.xp || (a.id < b.id ? -1 : 1));
+const myId = () => uid || 'me', num = v => Math.max(0, Math.floor(Number(v) || 0));
+const myRow = () => { const { w, j } = wk(); return { id: myId(), h: me?.h || '', av: me?.av, all: [{ w, lg: leagueIn(P), x: boardXp(), j }, ...P.past] }; };
+const readRow = d => { const v = d.data(); return { id: d.id, h: String(v.h || '').slice(0, 12), av: v.av, all: [v, ...arr(v.past)].map(x => ({ w: num(x?.w), lg: num(x?.lg), x: num(x?.x), j: num(x?.j) })) }; };
+function groupOf(rows, w, lg) {
+  const all = [...rows.filter(x => x.h && x.id !== myId()), myRow()].flatMap(r => { const a = r.all.find(x => x.w === w && x.j && x.lg === lg); return a ? [{ id: r.id, h: r.h, av: r.av, x: a.x, j: a.j }] : []; }).sort((a, b) => a.j - b.j || (a.id < b.id ? -1 : 1));
+  const at = all.findIndex(x => x.id === myId()); if (at < 0) return [];
+  const from = at - at % ROOM; return all.slice(from, from + ROOM).sort((a, b) => b.x - a.x || a.j - b.j || (a.id < b.id ? -1 : 1));
+}
+const boardRows = () => db.collection('board').orderBy('at', 'desc').limit(1000);
 function watch() {
   if (watching || !db) return;
-  watching = db.collection('board').orderBy('xp', 'desc').limit(500).onSnapshot(s => { ranks = s.docs.map(x => { const v = x.data(); return { id: x.id, h: String(v.h || '').slice(0, 12), av: v.av, xp: Math.max(0, Math.floor(Number(v.xp) || 0)) }; }).filter(x => x.h); if (view === 'board') drawBoard(); }, () => { boardErr = true; if (view === 'board') drawBoard(); });
+  watching = boardRows().onSnapshot(s => { ranks = s.docs.map(readRow); if (view === 'board') drawBoard(); if (C) rail(); }, () => { boardErr = true; if (view === 'board') drawBoard(); });
 }
-/* 리그 아홉 개. 리더보드 XP가 기준을 넘으면 올라가고, 같은 리그 안에서 XP가 많은 차례로 순위를 매긴다. */
-const LEAGUES = [[0, '브론즈', 'Bronze', '#c77b3f', '#8a4c1f'], [100, '실버', 'Silver', '#b9c4cc', '#77858f'], [300, '골드', 'Gold', '#ffc93c', '#b98200'], [600, '루비', 'Ruby', '#e8325a', '#9c1436'], [1000, '에메랄드', 'Emerald', '#1fb978', '#0c754a'], [1500, '사파이어', 'Sapphire', '#2f7df0', '#154da3'], [2200, '자수정', 'Amethyst', '#a35be0', '#6b2ba3'], [3000, '흑요석', 'Obsidian', '#4b4660', '#1e1b2b'], [4000, '다이아몬드', 'Diamond', '#8fe3f7', '#3a9fc0']];
-const leagueOf = xp => LEAGUES.findLastIndex(x => xp >= x[0]);
-const leagueName = i => t(LEAGUES[i][1], LEAGUES[i][2]);
+const myLeague = () => { const { w, n, j } = wk(), i = leagueIn(P), row = j ? groupOf(ranks || [], w, i) : []; return { i, n, row, no: row.findIndex(x => x.id === myId()) + 1 }; };
+// 지난주 결과. 1~5등은 올라가고, 열다섯 자리 가운데 끝 다섯 자리(11~15등)는 내려간다. 혼자였던 주는 겨룬 것이 아니라 그대로 둔다.
+const unsettled = () => P.past.find(x => !P.won.some(y => y.w === x.w));
+let settling = 0;
+async function settleWeek() {
+  const p = unsettled(); if (!p || settling > Date.now() || Date.now() < weekEnd(p.w) + 6e4 || (!db && window.claude)) return;   // 마지막 기록이 모이도록 1분 기다린다
+  settling = Date.now() + 3e4; let rows = [];
+  if (db) { try { const s = await boardRows().get(); if (s.metadata?.fromCache) return; rows = s.docs.map(readRow); } catch { return; } }
+  if (unsettled()?.w !== p.w) return;
+  const row = groupOf(rows, p.w, p.lg), no = row.findIndex(x => x.id === myId()) + 1, of = row.length, real = of > 1;
+  P.won = [...P.won, { w: p.w, lg: p.lg, no, of, to: !real ? p.lg : no <= UP ? Math.min(TOP, p.lg + 1) : no > ROOM - DOWN ? Math.max(0, p.lg - 1) : p.lg, coins: real && PRIZE[no - 1] || 0, cup: real && no === 1 && p.lg === TOP }].sort((a, b) => a.w - b.w);
+  settling = 0; saveP(); weekTick(); if (view === 'board') drawBoard(); rail();
+}
+function weekTick() {
+  const was = P.wk?.w, w = wk(); if (was !== w.w) { saveP(); if (view === 'board') drawBoard(); }
+  settleWeek(); if (w.j) watch();
+  if (!w.j && w.n >= NEED && !unsettled() && (db || !window.claude)) { w.j = Date.now(); saveP(); if (view === 'board') drawBoard(); }
+  const r = P.won.at(-1);
+  if (r && r.of > 1 && r.w > (P.shown || 0) && !L && !O && !locked() && !document.querySelector('dialog[open]')) { P.shown = r.w; saveP(); showResult(r); }
+}
+const CUP = '<svg class="trophy" viewBox="0 0 64 64" aria-hidden="true"><path d="M16 12H6c0 13 5 20 14 21M48 12h10c0 13-5 20-14 21" fill="none" stroke="#c98d05" stroke-width="5" stroke-linecap="round"/><path d="M14 6h36c0 22-5 34-18 34S14 28 14 6z" fill="#ffc93c"/><path d="M20 10h6c0 12 1 19 5 25-8-3-11-12-11-25z" fill="#fff" opacity=".55"/><path d="M28 39h8v9h-8z" fill="#e5a800"/><path d="M19 48h26v9H19z" rx="2" fill="#8a4c1f"/></svg>';
+const moved = r => r.to > r.lg ? t(`${leagueName(r.to)} 리그로 올라갔어요!`, `You move up to the ${leagueName(r.to)} League!`) : r.to < r.lg ? t(`${leagueName(r.to)} 리그로 내려갔어요. 이번 주에 다시 올라가 봐요!`, `You drop to the ${leagueName(r.to)} League. Climb back this week!`) : t(`이번 주에도 ${leagueName(r.to)} 리그에서 겨뤄요.`, `You stay in the ${leagueName(r.to)} League.`);
+function showResult(r) {
+  $('rest').innerHTML = `<form method="dialog" class="notice">${r.cup ? CUP : league(r.to)}<h2>${t(`지난주 ${leagueName(r.lg)} 리그 ${r.no}등`, `Last week: No. ${r.no} in the ${leagueName(r.lg)} League`)}</h2><p>${moved(r)}${r.cup ? `<br><b>${t('다이아몬드 리그 1등 트로피를 받았어요!', 'You won the Diamond League trophy!')}</b>` : ''}${r.coins ? `<br><b>${t(`${r.coins.toLocaleString()}코인을 받았어요!`, `You won ${r.coins.toLocaleString()} coins!`)}</b>` : ''}</p><button class="big">${t('확인', 'OK')}</button></form>`;
+  $('rest').showModal();
+}
+const cups = () => P.won.filter(x => x.cup).length;
+const weekLeft = () => { const m = Math.max(1, Math.ceil((weekEnd(wk().w) - Date.now()) / 6e4)), d = Math.floor(m / 1440), h = Math.floor(m % 1440 / 60); return d ? t(`${d}일 ${h}시간`, `${d} d ${h} h`) : h ? t(`${h}시간 ${m % 60}분`, `${h} h ${m % 60} min`) : t(`${m}분`, `${m} min`); };
+/* 리그 아홉 개 */
+const LEAGUES = [['브론즈', 'Bronze', '#c77b3f', '#8a4c1f'], ['실버', 'Silver', '#b9c4cc', '#77858f'], ['골드', 'Gold', '#ffc93c', '#b98200'], ['루비', 'Ruby', '#e8325a', '#9c1436'], ['에메랄드', 'Emerald', '#1fb978', '#0c754a'], ['사파이어', 'Sapphire', '#2f7df0', '#154da3'], ['자수정', 'Amethyst', '#a35be0', '#6b2ba3'], ['흑요석', 'Obsidian', '#4b4660', '#1e1b2b'], ['다이아몬드', 'Diamond', '#8fe3f7', '#3a9fc0']];
+const leagueName = i => t(LEAGUES[i][0], LEAGUES[i][1]);
 const GEM = [, , , 'M20 14h24l12 14-24 26L8 28z', 'M20 8h24l10 10v28L44 56H20L10 46V18z', 'M32 6c14 12 20 21 20 31a20 20 0 01-40 0C12 27 18 18 32 6z', 'M32 6l22 13v26L32 58 10 45V19z', 'M30 5l17 14 6 22-15 17-21-5-6-21z', 'M18 10h28l14 16-28 32L4 26z'];
 const FACET = [, , , 'M8 28h48M20 14l5 14 7 26 7-26 5-14', 'M20 20h24v24H20zM10 18l10 2M54 18l-10 2M10 46l10-2M54 46l-10-2', 'M32 6v51M13 34l19 8 19-8', 'M32 6v20M10 45l22-19 22 19M10 19l22 7 22-7', 'M30 5l-3 24 11 29M11 32l16-3 26 12M47 19L27 29', 'M4 26h56M18 10l4 16 10 32 10-32 4-16M22 26l10-16 10 16'];
 function league(i) {
-  const [, , , c, d] = LEAGUES[i], name = leagueName(i);
+  const [, , c, d] = LEAGUES[i], name = leagueName(i);
   return `<svg class="league" viewBox="0 0 64 64" role="img" aria-label="${name}">${i < 3
     ? `<path d="M18 4h10l6 18H24zM46 4H36l-6 18h10z" fill="#e8434f"/><circle cx="32" cy="39" r="21" fill="${d}"/><circle cx="32" cy="39" r="17" fill="${c}"/><path d="M32 27l3.700 7.500 8.300 1.200-6 5.900 1.400 8.200L32 46l-7.400 3.800 1.400-8.200-6-5.900 8.300-1.200z" fill="#fff" opacity=".88"/>`
     : `<path d="${GEM[i]}" fill="${c}" stroke="${d}" stroke-width="3" stroke-linejoin="round"/><path d="${FACET[i]}" fill="none" stroke="#fff" stroke-width="1.800" stroke-linejoin="round" opacity=".6"/>`}</svg>`;
 }
-const myLeague = () => { const i = leagueOf(boardXp()), row = rankList().filter(x => leagueOf(x.xp) === i); return { i, no: row.findIndex(x => x.id === (uid || 'me')) + 1, next: LEAGUES[i + 1] ? LEAGUES[i + 1][0] - boardXp() : 0 }; };
-let seeLeague = -1;   // 눌러서 보고 있는 리그. -1이면 내 리그
 function drawBoard() {
-  watch(); const alone = !db, { i: mine_, no, next } = myLeague(), at_ = seeLeague < 0 ? mine_ : seeLeague, row = rankList().filter(x => leagueOf(x.xp) === at_), xp = boardXp(), [from] = LEAGUES[mine_];
+  watch(); const alone = !db, { i, n, row, no } = myLeague(), xp = boardXp(), last = P.won.at(-1), wait = unsettled(), up = i < TOP, down = i > 0;
+  const line = (cls, text) => `<li class="zone ${cls}">${text}</li>`;
   $('board').innerHTML = `<h2 class="title">${t('리더보드', 'Leaderboard')}</h2>
-  <div class="cup">${league(mine_)}<div><h3>${t(`${leagueName(mine_)} 리그 ${no}위`, `${leagueName(mine_)} League, No. ${no}`)}</h3><p>${t(`내 리더보드 XP ${xp.toLocaleString()}`, `My leaderboard XP: ${xp.toLocaleString()}`)}</p>${next ? `<div class="bar"><i style="width:${100 * (xp - from) / (xp - from + next)}%"></i></div><p>${t(`${leagueName(mine_ + 1)} 리그까지 ${next.toLocaleString()} XP`, `${next.toLocaleString()} XP to the ${leagueName(mine_ + 1)} League`)}</p>` : `<p>${t('가장 높은 리그예요!', 'This is the top league!')}</p>`}${P.spent ? `<small>${t(`모은 XP ${P.xp}에서 포인트로 바꾼 ${P.spent}을 뺐어요.`, `${P.xp} earned, minus ${P.spent} swapped for points.`)}</small>` : ''}</div></div>
-  <div class="leagues" role="group" aria-label="${t('리그 고르기', 'Choose a league')}">${LEAGUES.map((x, i) => `<button data-league="${i}" aria-pressed="${i === at_}" class="${i > mine_ ? 'far' : ''}">${league(i)}<b>${leagueName(i)}</b><small>${x[0].toLocaleString()} XP</small></button>`).join('')}</div>
-  <h3 class="lname">${t(`${leagueName(at_)} 리그 순위`, `${leagueName(at_)} League ranking`)}</h3><p class="sub">${t('같은 리그 안에서 XP가 많을수록 순위가 높아요.', 'Within a league, more XP means a higher rank.')}</p>
-  ${row.length ? `<ol class="ranks">${row.map((x, i) => `<li class="${x.id === (uid || 'me') ? 'mine-row' : ''}"><b class="pos p${i + 1}">${i + 1}</b>${avatar(x.av)}<span>${esc(x.h)}${x.id === (uid || 'me') ? ` <small>${t('나', 'me')}</small>` : ''}</span><b>${x.xp.toLocaleString()} XP</b></li>`).join('')}</ol>` : `<p class="empty">${t('아직 이 리그에 있는 사람이 없어요.', 'Nobody is in this league yet.')}</p>`}
-  ${alone ? `<p class="empty">${window.claude ? t('리더보드를 불러오는 중이에요. 로그인하지 않았다면 내 기록만 보여요.', 'Loading. If you are not signed in, you will see only your own record.') : t('이 웹사이트에는 여러 사람의 기록을 모으는 서버가 없어서 내 기록만 보여요. 다른 사람과 겨루려면 claude.ai에 있는 리오 스쿨을 함께 써 주세요.', 'This website has no server, so it shows only your own record. To compete with others, use LEO SCHOOL on claude.ai.')}</p>` : boardErr ? `<p class="empty">${t('내 줄을 리더보드에 올리지 못했어요. 이 페이지에서 참여할 수 있는 권한이 있어야 다른 사람에게 보여요.', 'Your row could not be saved. You need permission to take part on this page.')}</p>` : row.length < 2 && at_ === mine_ ? `<p class="empty">${t('이 리그에는 아직 나뿐이에요. 다른 이용자가 이 리그에 오면 여기에 나와요.', 'You are the only one in this league so far. Others will appear here when they reach it.')}</p>` : ''}`;
+  <div class="cup">${league(i)}<div><h3>${no ? t(`${leagueName(i)} 리그 ${no}등`, `${leagueName(i)} League, No. ${no}`) : t(`${leagueName(i)} 리그`, `${leagueName(i)} League`)}</h3><p>${t(`이번 주 XP ${xp.toLocaleString()}`, `XP this week: ${xp.toLocaleString()}`)}</p><p>${ico('clock')}<span>${t('이번 주가 끝나기까지', 'Week ends in')} <b class="wkleft">${weekLeft()}</b></span></p>${cups() ? `<p>${CUP}<b>${t(`트로피 ${cups()}개`, `Trophies: ${cups()}`)}</b></p>` : ''}</div></div>
+  <div class="leagues">${LEAGUES.map((x, k) => `<div class="${k === i ? 'here' : k > i ? 'far' : ''}">${league(k)}<b>${leagueName(k)}</b></div>`).join('')}</div>
+  ${last ? `<p class="lastwk">${last.of > 1 ? `${t(`지난 결과: ${leagueName(last.lg)} 리그 ${last.no}등.`, `Last result: No. ${last.no} in the ${leagueName(last.lg)} League.`)}${last.coins ? ` ${t(`${last.coins.toLocaleString()}코인을 받았어요.`, `You won ${last.coins.toLocaleString()} coins.`)}` : ''}` : t('지난번에는 겨룰 사람이 없어서 리그가 그대로예요.', 'Nobody else was on your last leaderboard, so your league did not change.')}</p>` : ''}
+  ${row.length ? `<ol class="ranks">${row.map((x, k) => `${k === UP && up ? line('up', t('여기까지 승급', 'Promotion zone')) : ''}${k === ROOM - DOWN && down ? line('down', t('여기부터 강등', 'Relegation zone')) : ''}<li class="${x.id === myId() ? 'mine-row' : ''}"><b class="pos p${k + 1}">${k + 1}</b>${avatar(x.av)}<span>${esc(x.h)}${x.id === myId() ? ` <small>${t('나', 'me')}</small>` : ''}</span><b>${x.x.toLocaleString()} XP</b></li>`).join('')}</ol>`
+    : wait ? `<p class="empty">${t('지난주 순위를 셈하고 있어요. 잠시 뒤에 이번 주 리더보드가 열려요.', 'Working out last week. This week opens in a moment.')}</p>`
+    : `<div class="gatebox">${leo('hi')}<div><h3>${t(`레슨 ${NEED}개를 마치면 들어가요`, `Finish ${NEED} lessons to join`)}</h3><div class="bar"><i style="width:${Math.min(100, 100 * n / NEED)}%"></i></div><p>${t(`이번 주에 ${Math.min(n, NEED)}개를 마쳤어요.`, `You have finished ${Math.min(n, NEED)} this week.`)}</p></div></div>`}
+  <section class="rules"><h3>${t('규칙', 'Rules')}</h3><ul>${t([`한 리더보드에서 ${ROOM}명까지 이번 주에 번 XP로 겨뤄요.`, `1~${UP}등은 다음 리그로 올라가고, 끝 ${DOWN}자리(${ROOM - DOWN + 1}~${ROOM}등)는 아래 리그로 내려가요.`, '월요일 0시(한국 시각)에 새 주가 시작되고, 리더보드 XP는 0부터 다시 시작해요.', `1등은 ${PRIZE[0].toLocaleString()}코인, 2등은 ${PRIZE[1].toLocaleString()}코인, 3등은 ${PRIZE[2].toLocaleString()}코인을 받아요.`, '다이아몬드 리그에서 1등을 하면 트로피도 받아요.'], [`Up to ${ROOM} people compete with the XP they earn this week.`, `The top ${UP} move up a league, and the last ${DOWN} places (${ROOM - DOWN + 1} to ${ROOM}) move down.`, 'A new week starts on Monday at 00:00 Korean time, and leaderboard XP starts again from 0.', `Prizes: ${PRIZE.map(x => x.toLocaleString()).join(', ')} coins for first, second and third.`, 'First place in the Diamond League also wins a trophy.']).map(x => `<li>${x}</li>`).join('')}</ul></section>
+  ${alone ? `<p class="empty">${window.claude ? t('리더보드를 불러오는 중이에요. 로그인하지 않았다면 내 기록만 보여요.', 'Loading. If you are not signed in, you will see only your own record.') : t('이 웹사이트에는 여러 사람의 기록을 모으는 서버가 없어서 내 기록만 보여요. 다른 사람과 겨루려면 claude.ai에 있는 리오 스쿨을 함께 써 주세요.', 'This website has no server, so it shows only your own record. To compete with others, use LEO SCHOOL on claude.ai.')}</p>` : boardErr ? `<p class="empty">${t('내 줄을 리더보드에 올리지 못했어요. 이 페이지에서 참여할 수 있는 권한이 있어야 다른 사람에게 보여요.', 'Your row could not be saved. You need permission to take part on this page.')}</p>` : row.length === 1 ? `<p class="empty">${t('이 리더보드에는 아직 나뿐이에요. 겨룰 사람이 없는 주에는 승급과 강등, 상이 없어요.', 'You are alone on this leaderboard so far. A week with nobody to compete with has no promotion, relegation or prizes.')}</p>` : ''}`;
 }
-$('board').addEventListener('click', e => { const b = e.target.closest('[data-league]'); if (!b) return; seeLeague = +b.dataset.league; drawBoard(); $('board').querySelector(`[data-league="${seeLeague}"]`).focus({ preventScroll: true }); });
 
 /* 설정: 알림, 공지, 유의 사항, 출처 */
 const NEWS = () => [
-  ['2026. 12. 26.', t('새 소식', 'What is new'), t(['언어마다 심화 코스가 생겼고, 아랍어와 그리스어, 터키어를 배울 수 있어요.', '언어마다 사전이 생겼어요. 사전에서 언어를 골라 보세요.', '아이디와 아바타를 만들고 리더보드에서 겨룰 수 있어요. 리그는 브론즈부터 다이아몬드까지 아홉 개이고, XP를 모으면 올라가요.', '레슨 하나를 마치면 5코인, 1분 안에 마치면 10코인을 받아요.', '레슨 하나에 1포인트를 쓰고, 열 문제를 이어서 맞히면 1포인트를 받아요.', '기다려서 포인트를 채우기는 2시간에 한 번 할 수 있고, 10XP를 1포인트로 바꿀 수도 있어요.', '레슨을 풀다가 포인트가 떨어지면 100코인을 1포인트로 바꾸어 이어서 풀 수 있어요.', '저장한 말은 이제 사전에서 볼 수 있어요.'],
-    ['Every language now has an advanced course, and you can learn Arabic, Greek and Turkish.', 'Every language has a dictionary.', 'Make a username and avatar and compete on the leaderboard. There are nine leagues from Bronze to Diamond, and earning XP moves you up.', 'A lesson earns 5 coins, or 10 if you finish within a minute.', 'Each lesson uses 1 point, and 10 right answers in a row earn 1 point.', 'You can wait to refill your points once every 2 hours, or swap 10 XP for 1 point.', 'If you run out of points during a lesson, you can swap 100 coins for 1 point and carry on.', 'Saved words now live in the dictionary.'])],
+  ['2026. 12. 26.', t('새 소식', 'What is new'), t(['언어마다 심화 코스가 생겼고, 아랍어와 그리스어, 터키어를 배울 수 있어요.', '언어마다 사전이 생겼어요. 사전에서 언어를 골라 보세요.', '아이디와 아바타를 만들고 리더보드에서 겨룰 수 있어요. 리그는 브론즈부터 다이아몬드까지 아홉 개예요.', '리더보드는 월요일마다 새로 시작해요. 한 주에 레슨 5개를 마치면 들어가고, 1~5등은 올라가고 끝 5자리는 내려가요. 1~3등은 코인을, 다이아몬드 1등은 트로피도 받아요.', '레슨 하나를 마치면 5코인, 1분 안에 마치면 10코인을 받아요.', '레슨 하나에 1포인트를 쓰고, 열 문제를 이어서 맞히면 1포인트를 받아요.', '기다려서 포인트를 채우기는 2시간에 한 번 할 수 있고, 10XP를 1포인트로 바꿀 수도 있어요.', '레슨을 풀다가 포인트가 떨어지면 100코인을 1포인트로 바꾸어 이어서 풀 수 있어요.', '저장한 말은 이제 사전에서 볼 수 있어요.'],
+    ['Every language now has an advanced course, and you can learn Arabic, Greek and Turkish.', 'Every language has a dictionary.', 'Make a username and avatar and compete on the leaderboard. There are nine leagues from Bronze to Diamond.', 'Leaderboards start again every Monday. Finish 5 lessons in a week to join. The top 5 move up and the last 5 places move down. The top 3 win coins, and first in Diamond wins a trophy.', 'A lesson earns 5 coins, or 10 if you finish within a minute.', 'Each lesson uses 1 point, and 10 right answers in a row earn 1 point.', 'You can wait to refill your points once every 2 hours, or swap 10 XP for 1 point.', 'If you run out of points during a lesson, you can swap 100 coins for 1 point and carry on.', 'Saved words now live in the dictionary.'])],
 ];
 const CARE = () => t([
   '코스의 낱말과 문장, 번역은 Claude가 쓴 것이라 틀릴 수 있어요. 원어민의 검토는 받지 않았어요.',
@@ -159,7 +195,7 @@ const CARE = () => t([
   '사전 카드에 있는 네이버 사전은 바깥 링크예요. 이 사이트의 뜻풀이는 네이버 사전에서 가져온 것이 아니에요.',
   '이름과 생년월일은 나만 볼 수 있는 곳에 저장해요. claude.ai에서는 내 개인 저장 공간과 이 기기에, 웹사이트에서는 이 기기의 브라우저에만 저장해요. 브라우저 기록을 지우면 함께 지워질 수 있어요.',
   '아이디에는 비밀번호가 없어요. 이 기기를 함께 쓰는 사람은 내 기록을 볼 수 있어요.',
-  '리더보드에는 아이디와 아바타, XP가 다른 이용자에게 보여요. XP를 포인트로 바꾸면 리더보드 XP가 줄어 리그가 내려갈 수 있어요.',
+  '리더보드에는 아이디와 아바타, XP가 다른 이용자에게 보여요. XP를 포인트로 바꾸면 이번 주 리더보드 XP가 줄어요.', '리더보드 기록은 저마다의 기기가 적어요. 기록을 일부러 고치는 사람을 막지는 못해요.',
   '알림은 기기와 브라우저의 설정에 따라 오지 않을 수 있어요.',
   '소리는 기기에 들어 있는 목소리로 나와요. 그 언어의 목소리가 없으면 듣기 문제가 글로 바뀌어요.',
 ], [

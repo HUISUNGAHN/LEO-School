@@ -32,7 +32,7 @@ function rail() {
   const x = P.days[day(Date.now())] || 0, goal = goalOf(), { n, wait } = points(), lg = myLeague();
   $('rail').innerHTML = `<div class="stats">${statsHtml()}</div><section class="box"><h2>${t('오늘의 목표', 'Daily goal')}</h2><p>${t(`XP ${goal} 얻기`, `Earn ${goal} XP`)}</p><div class="goal">${ico('xp')}<div class="bar"><i style="width:${Math.min(100, 100 * x / goal)}%"></i></div><b>${Math.min(x, goal)}/${goal}</b></div><div class="aims" role="group" aria-label="${t('하루 목표 고르기', 'Choose a daily goal')}">${[10, 30, 50, 100].map(g => `<button data-aim="${g}" aria-pressed="${g === goal}">${g}</button>`).join('')}</div></section>
   <section class="box"><h2>${t('포인트', 'Points')} ${n}/${MAX}</h2><div class="pips">${[...Array(MAX)].map((_, i) => `<i class="${i < n ? 'on' : ''}">${ico('pt')}</i>`).join('')}</div><p>${n < MAX ? `${t('다음 포인트까지', 'Next point in')} <b class="waits">${clock(wait)}</b>` : t('가득 차 있어요.', 'Your points are full.')}<br>${t(`레슨 하나에 1포인트를 써요. ${RUN}문제를 이어서 맞히면 1포인트를 받아요. 지금 ${P.run || 0}문제째예요.`, `Each lesson uses 1 point. Get ${RUN} right in a row to earn one. You are at ${P.run || 0}.`)}</p><button class="ghost" data-rest ${n < MAX ? '' : 'disabled'}>${ico('pt')}${t('포인트 채우기', 'Get points')}</button></section>
-  <section class="box"><h2>${t('리더보드', 'Leaderboard')}</h2><div class="mylg">${league(lg.i)}<p>${t(`${leagueName(lg.i)} 리그 ${lg.no}위`, `${leagueName(lg.i)} League, No. ${lg.no}`)}<br>${boardXp().toLocaleString()} XP</p></div><a class="ghost" href="#board">${ico('rank')}${t('순위 보기', 'See the ranking')}</a></section>
+  <section class="box"><h2>${t('리더보드', 'Leaderboard')}</h2><div class="mylg">${league(lg.i)}<p>${lg.no ? t(`${leagueName(lg.i)} 리그 ${lg.no}등`, `${leagueName(lg.i)} League, No. ${lg.no}`) : t(`${leagueName(lg.i)} 리그`, `${leagueName(lg.i)} League`)}<br>${lg.no ? `${boardXp().toLocaleString()} XP` : unsettled() ? t('지난주 순위를 셈하는 중', 'Working out last week') : t(`레슨 ${Math.min(lg.n, NEED)}/${NEED}개를 마쳤어요`, `${Math.min(lg.n, NEED)}/${NEED} lessons to join`)}</p></div><a class="ghost" href="#board">${ico('rank')}${t('순위 보기', 'See the ranking')}</a></section>
   ${canPlay() ? `<section class="box"><h2>${t('AI와 대결', 'Play the AI')}</h2><div class="trio">${GAMES.map(g => `<button data-game="${g}">${badge(g)}<b>${esc(nameOfCourse(g))}</b></button>`).join('')}</div></section>` : ''}`;
 }
 const NAV = () => [t('홈', 'Home'), t('배움', 'Learn'), t('대결', 'Play'), t('리더보드', 'Ranking'), t('사전', 'Dictionary'), t('프로필', 'Profile')];
@@ -68,7 +68,7 @@ function showRest() {
   const box = $('rest'), { n } = points(), gap = restLeft(), xp = boardXp(); clearInterval(restTimer);
   box.innerHTML = `<div class="notice">${leo(n >= MAX ? 'joy' : 'hi')}<h2>${n >= MAX ? t('포인트가 가득 차 있어요', 'Your points are full') : t(`포인트 ${n}/${MAX}`, `Points ${n}/${MAX}`)}</h2><p>${t('레슨 하나에 1포인트를 써요. 포인트는 한 시간에 하나씩 저절로 차요.', 'Each lesson uses 1 point. One point comes back every hour.')}</p>
   <div class="ways"><button class="choice" data-wait ${n >= MAX || gap ? 'disabled' : ''}>${ico('clock')}<span><b>${t(`리오와 ${WAIT_S}초 기다리기`, `Wait ${WAIT_S} seconds with LEO`)}</b><small>${gap ? t(`${hm(gap)} 뒤에 다시 할 수 있어요`, `Ready again in ${hm(gap)}`) : t('가득 채워요. 2시간에 한 번 할 수 있어요', 'Fills them all. Once every 2 hours')}</small></span></button>
-  <button class="choice" data-swap ${n >= MAX || xp < SWAP ? 'disabled' : ''}>${ico('swap')}<span><b>${t(`${SWAP} XP를 1포인트로 바꾸기`, `Swap ${SWAP} XP for 1 point`)}</b><small>${t(`바꿀 수 있는 XP ${xp}. 바꾼 XP는 리더보드에서 빠져요`, `You have ${xp} XP. Swapped XP leaves the leaderboard`)}</small></span></button>
+  <button class="choice" data-swap ${n >= MAX || xp < SWAP ? 'disabled' : ''}>${ico('swap')}<span><b>${t(`${SWAP} XP를 1포인트로 바꾸기`, `Swap ${SWAP} XP for 1 point`)}</b><small>${t(`이번 주에 번 XP ${xp}. 바꾼 XP는 리더보드에서 빠져요`, `You have ${xp} XP this week. Swapped XP leaves the leaderboard`)}</small></span></button>
   ${midOut() ? `<button class="choice" data-swap-coins ${coinsLeft() < COINS ? 'disabled' : ''}>${ico('coin')}<span><b>${t(`${COINS}코인을 1포인트로 바꾸기`, `Swap ${COINS} coins for 1 point`)}</b><small>${t(`지금 있는 코인 ${coinsLeft()}. 리더보드 XP는 그대로예요`, `You have ${coinsLeft()} coins. Your leaderboard XP stays the same`)}</small></span></button>` : ''}</div>
   <button class="flat" data-rest-x>${t('닫기', 'Close')}</button></div>`;
   if (!box.open) box.showModal();
@@ -120,6 +120,7 @@ addEventListener('hashchange', () => { if (!L && !O) { route(); $('main').scroll
 document.querySelector('nav').addEventListener('click', e => { if (e.target.closest('a')?.hash === '#learn' && C) { const n = nextId(); if (n >= 0 && view !== 'learn') sec = at(n).s; } });
 setInterval(() => {
   if (!C) return;
+  weekTick(); document.querySelectorAll('.wkleft').forEach(x => { const s = weekLeft(); if (x.textContent !== s) x.textContent = s; });
   const { n, wait } = points(), was = $('rail').dataset.n;
   if (was !== String(n)) { $('rail').dataset.n = n; rail(); }
   topbar(); document.querySelectorAll('.waits,#wait').forEach(x => x.textContent = clock(wait));

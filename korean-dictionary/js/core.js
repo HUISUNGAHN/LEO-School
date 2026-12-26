@@ -20,20 +20,23 @@ const keepLocal = () => { local('dict-made', [...made].slice(-300)); local('dict
 
 /* 배움 기록. 한국어 깊이 배우기(ko)는 done(레슨 번호 -> 별 개수)과 skip에,
    다른 코스는 c[코스] = { d: 레슨마다 별 개수를 한 글자씩 이은 줄, skip }에 적는다. base는 기본어, cur는 기본어별로 고른 코스.
-   spent는 포인트로 바꾼 XP, coins는 받은 코인, paid는 포인트로 바꾼 코인, run은 이어서 맞힌 문제 수, rest는 마지막으로 기다린 때, gate는 시작 화면을 마쳤다는 표시. */
+   spent는 주간 리그가 생기기 전에 포인트로 바꾼 XP, coins는 레슨으로 받은 코인, paid는 포인트로 바꾼 코인, run은 이어서 맞힌 문제 수, rest는 마지막으로 기다린 때, gate는 시작 화면을 마쳤다는 표시. */
 const MAX = 7, HOUR = 36e5;
-const fresh = () => ({ v: 1, done: {}, skip: 0, c: {}, base: '', cur: {}, play: {}, xp: 0, spent: 0, coins: 0, paid: 0, run: 0, rest: 0, gate: 0, days: {}, pts: { n: MAX, at: 0 }, log: [], at: 0 });
+const fresh = () => ({ v: 1, done: {}, skip: 0, c: {}, base: '', cur: {}, play: {}, xp: 0, spent: 0, coins: 0, paid: 0, run: 0, rest: 0, gate: 0, wk: null, past: [], won: [], shown: 0, days: {}, pts: { n: MAX, at: 0 }, log: [], at: 0 });
 let P = { ...fresh(), ...(local('learn') || {}) };
 function merge(a, b) {
   const top = (x, y) => { const o = { ...x }; for (const k in y) o[k] = Math.max(o[k] || 0, y[k]); return o; };
   const log = new Map([...arr(a.log), ...arr(b.log)].map(x => [x.at, x]));
+  const now = Math.max(weekOf(Date.now()), a.wk?.w || 0, b.wk?.w || 0), byWeek = k => [...new Map([...arr(a[k]), ...arr(b[k])].sort((x, y) => (x.x || 0) - (y.x || 0)).map(x => [x.w, x])).values()].sort((x, y) => x.w - y.w);
+  a = roll({ ...a }, now); b = roll({ ...b }, now);
+  const wk = { w: now, e: Math.max(a.wk.e, b.wk.e), s: Math.max(a.wk.s, b.wk.s), n: Math.max(a.wk.n, b.wk.n), j: Math.min(a.wk.j || Infinity, b.wk.j || Infinity) }; if (wk.j === Infinity) wk.j = 0;
   const c = {}, x = a.c || {}, y = b.c || {}, play = {}, newer = (a.at || 0) >= (b.at || 0) ? a : b;
   for (const k of new Set([...Object.keys(x), ...Object.keys(y)])) {
     const p = x[k]?.d || '', q = y[k]?.d || '';
     c[k] = { d: Array.from({ length: Math.max(p.length, q.length) }, (_, i) => Math.max(p[i] || 0, q[i] || 0)).join(''), skip: Math.max(x[k]?.skip || 0, y[k]?.skip || 0) };
   }
   for (const k of new Set([...Object.keys(a.play || {}), ...Object.keys(b.play || {})])) play[k] = [0, 1, 2].map(i => Math.max(a.play?.[k]?.[i] || 0, b.play?.[k]?.[i] || 0));
-  return { v: 1, c, play, base: newer.base || a.base || b.base || '', goal: newer.goal || a.goal || b.goal || 0, why: newer.why || a.why || b.why || '', intro: !!(a.intro || b.intro), gate: Math.max(a.gate || 0, b.gate || 0), spent: Math.max(a.spent || 0, b.spent || 0), coins: Math.max(a.coins || 0, b.coins || 0), paid: Math.max(a.paid || 0, b.paid || 0), rest: Math.max(a.rest || 0, b.rest || 0), run: newer.run || 0, cur: { ...a.cur, ...b.cur, ...newer.cur }, done: top(a.done, b.done), skip: Math.max(a.skip || 0, b.skip || 0), xp: Math.max(a.xp || 0, b.xp || 0), days: top(a.days, b.days),
+  return { v: 1, c, play, wk, past: byWeek('past').slice(-8), won: byWeek('won'), shown: Math.max(a.shown || 0, b.shown || 0), base: newer.base || a.base || b.base || '', goal: newer.goal || a.goal || b.goal || 0, why: newer.why || a.why || b.why || '', intro: !!(a.intro || b.intro), gate: Math.max(a.gate || 0, b.gate || 0), spent: Math.max(a.spent || 0, b.spent || 0), coins: Math.max(a.coins || 0, b.coins || 0), paid: Math.max(a.paid || 0, b.paid || 0), rest: Math.max(a.rest || 0, b.rest || 0), run: newer.run || 0, cur: { ...a.cur, ...b.cur, ...newer.cur }, done: top(a.done, b.done), skip: Math.max(a.skip || 0, b.skip || 0), xp: Math.max(a.xp || 0, b.xp || 0), days: top(a.days, b.days),
     pts: (a.at || 0) >= (b.at || 0) ? a.pts : b.pts, log: [...log.values()].sort((x, y) => x.at - y.at).slice(-200), at: Math.max(a.at || 0, b.at || 0) };
 }
 // 가득 차지 않았을 때 at부터 한 시간마다 하나씩 찬다
@@ -55,12 +58,25 @@ function lose() {
 // 포인트를 n개 보탠다. 7개를 넘지 않는다.
 function gain(n) { points(); P.pts.n = Math.min(MAX, P.pts.n + n); }
 const clock = ms => { const s = Math.ceil(ms / 1000); const m = Math.floor(s / 60), r = String(s % 60).padStart(2, '0'); return t(`${m}분 ${r}초`, `${m}:${r}`); };
-// 리더보드에는 포인트로 바꾸지 않은 XP만 쓴다
-const boardXp = () => Math.max(0, P.xp - (P.spent || 0));
+/* 주간 리그. 한 주는 한국 시각 월요일 0시에 바뀐다. 모두가 같은 때에 바뀌도록 기기의 시간대는 쓰지 않는다.
+   P.wk는 이번 주 { w 주 번호, e 번 XP, s 포인트로 바꾼 XP, n 마친 레슨, j 리더보드에 들어간 때(0이면 아직) },
+   P.past는 들어갔던 지난 주들 { w, lg 리그, x XP, j }, P.won은 셈을 마친 결과 { w, lg, no 등수, of 사람 수, to 다음 리그, coins, cup }. */
+const WEEK = 168 * HOUR, WEEK0 = 87 * HOUR, NEED = 5, ROOM = 15, UP = 5, DOWN = 5, PRIZE = [10000, 5000, 3000], TOP = 8;
+const weekOf = at => Math.floor((at - WEEK0) / WEEK), weekEnd = w => (w + 1) * WEEK + WEEK0;
+const leagueIn = p => p.won?.at(-1)?.to ?? 0;
+function roll(p, w = weekOf(Date.now())) {
+  p.past ||= []; p.won ||= [];
+  if (!p.wk) { const a = arr(p.log).filter(x => x.xp > 0 && weekOf(x.at) === w), e = a.reduce((n, x) => n + x.xp, 0); p.wk = { w, e, s: Math.min(e, p.spent || 0), n: a.length, j: 0 }; }
+  if (p.wk.w < w) { const { j, e, s } = p.wk; if (j) p.past = [...p.past, { w: p.wk.w, lg: leagueIn(p), x: Math.max(0, e - s), j }].slice(-8); p.wk = { w, e: 0, s: 0, n: 0, j: 0 }; }
+  return p;
+}
+const wk = () => roll(P).wk;
+// 리더보드에는 이번 주에 벌고 포인트로 바꾸지 않은 XP만 쓴다
+const boardXp = () => Math.max(0, wk().e - wk().s);
 const SWAP = 10;   // 포인트 하나의 값(XP)
-function swapXp() { if (boardXp() < SWAP || points().n >= MAX) return false; P.spent = (P.spent || 0) + SWAP; gain(1); saveP(); return true; }
+function swapXp() { if (boardXp() < SWAP || points().n >= MAX) return false; wk().s += SWAP; gain(1); saveP(); return true; }
 const COINS = 100;   // 포인트 하나의 값(코인)
-const coinsLeft = () => Math.max(0, (P.coins || 0) - (P.paid || 0));
+const coinsLeft = () => Math.max(0, (P.coins || 0) + arr(P.won).reduce((n, x) => n + x.coins, 0) - (P.paid || 0));
 // 코인은 레슨을 풀다가 포인트가 떨어졌을 때만 바꿀 수 있다
 const midOut = () => L?.st === 'out' && L.q.length > 0 && points().n < 1;
 function swapCoins() { if (coinsLeft() < COINS || !midOut()) return false; P.paid = (P.paid || 0) + COINS; gain(1); saveP(); return true; }
@@ -75,7 +91,7 @@ function streak() {
    - words: 사전 카드. 편집할 수 있는 사람만 쓴다.
    - progress/main, saved: 주인의 기록. 다른 이용자의 기록은 자기만 볼 수 있는 data/users/<id>/ 아래에 둔다.
    - data/users/<id>/profile: 이름과 생년월일이 든 가입 정보. 본인만 볼 수 있다.
-   - board/<id>: 리더보드 한 줄. 아이디, 아바타, XP만 담고, 저마다 자기 줄만 쓴다. */
+   - board/<id>: 리더보드 한 줄. 아이디, 아바타, 주마다의 리그와 XP만 담고, 저마다 자기 줄만 쓴다. */
 let db = null, uid = '', owner = false, editor = false, sample = null, warn = '', chain = Promise.resolve(), later = 0;
 let me = local('me');   // { h: 아이디, name, birth, av: 아바타, since, at }
 const sampleReady = use('sample').then(s => sample = s);
@@ -84,7 +100,7 @@ const send = (path, o) => { if (db) { o = JSON.parse(JSON.stringify(o)); chain =
 let boardErr = false, boardSent = '';
 function sendBoard() {
   if (!db || !uid || !me?.h) return;
-  const o = { h: me.h, av: me.av, xp: boardXp() }, k = JSON.stringify(o); if (k === boardSent) return; boardSent = k;
+  const w = wk(), o = { h: me.h, av: me.av, w: w.w, lg: leagueIn(P), x: boardXp(), j: w.j, past: P.past }, k = JSON.stringify(o); if (k === boardSent) return; boardSent = k;
   chain = chain.then(() => db.doc(`board/${uid}`).set({ ...o, at: Date.now() })).then(() => { boardErr = false; }, () => { boardErr = true; boardSent = ''; });
 }
 function saveP() {
