@@ -59,15 +59,15 @@ function lose() {
 function gain(n) { points(); P.pts.n = Math.min(MAX, P.pts.n + n); }
 const clock = ms => { const s = Math.ceil(ms / 1000); const m = Math.floor(s / 60), r = String(s % 60).padStart(2, '0'); return t(`${m}분 ${r}초`, `${m}:${r}`); };
 /* 주간 리그. 한 주는 한국 시각 월요일 0시에 바뀐다. 모두가 같은 때에 바뀌도록 기기의 시간대는 쓰지 않는다.
-   P.wk는 이번 주 { w 주 번호, e 번 XP, s 포인트로 바꾼 XP, n 마친 레슨, j 리더보드에 들어간 때(0이면 아직) },
-   P.past는 들어갔던 지난 주들 { w, lg 리그, x XP, j }, P.won은 셈을 마친 결과 { w, lg, no 등수, of 사람 수, to 다음 리그, coins, cup }. */
-const WEEK = 168 * HOUR, WEEK0 = 87 * HOUR, NEED = 5, ROOM = 15, UP = 5, DOWN = 5, PRIZE = [10000, 5000, 3000], TOP = 8;
+   P.wk는 이번 주 { w 주 번호, e 번 XP, s 포인트로 바꾼 XP, n 마친 레슨, j 자리 번호에 1을 더한 수(0이면 아직), g 무리 },
+   P.past는 들어갔던 지난 주들 { w, lg 리그, x XP, j, g }, P.won은 셈을 마친 결과 { w, lg, no 등수, of 사람 수, to 다음 리그, coins, cup }. */
+const WEEK = 168 * HOUR, WEEK0 = 87 * HOUR, NEED = 5, ROOM = 25, UP = 5, DOWN = 5, PRIZE = [10000, 5000, 3000], TOP = 8;
 const weekOf = at => Math.floor((at - WEEK0) / WEEK), weekEnd = w => (w + 1) * WEEK + WEEK0;
 const leagueIn = p => p.won?.at(-1)?.to ?? 0;
 function roll(p, w = weekOf(Date.now())) {
   p.past ||= []; p.won ||= [];
   if (!p.wk) { const a = arr(p.log).filter(x => x.xp > 0 && weekOf(x.at) === w), e = a.reduce((n, x) => n + x.xp, 0); p.wk = { w, e, s: Math.min(e, p.spent || 0), n: a.length, j: 0 }; }
-  if (p.wk.w < w) { const { j, e, s } = p.wk; if (j) p.past = [...p.past, { w: p.wk.w, lg: leagueIn(p), x: Math.max(0, e - s), j }].slice(-8); p.wk = { w, e: 0, s: 0, n: 0, j: 0 }; }
+  if (p.wk.w < w) { const { j, e, s, g } = p.wk; if (j) p.past = [...p.past, { w: p.wk.w, lg: leagueIn(p), x: Math.max(0, e - s), j, g }].slice(-8); p.wk = { w, e: 0, s: 0, n: 0, j: 0 }; }
   return p;
 }
 const wk = () => roll(P).wk;
@@ -91,23 +91,23 @@ function streak() {
    - words: 사전 카드. 편집할 수 있는 사람만 쓴다.
    - progress/main, saved: 주인의 기록. 다른 이용자의 기록은 자기만 볼 수 있는 data/users/<id>/ 아래에 둔다.
    - data/users/<id>/profile: 이름과 생년월일이 든 가입 정보. 본인만 볼 수 있다.
-   - board/<id>: 리더보드 한 줄. 아이디, 아바타, 주마다의 리그와 XP만 담고, 저마다 자기 줄만 쓴다. */
+   - board/<id>: 그 사람이 쓰는 아이디. 저마다 자기 줄만 쓴다. */
 let db = null, uid = '', owner = false, editor = false, sample = null, warn = '', chain = Promise.resolve(), later = 0;
 let me = local('me');   // { h: 아이디, name, birth, av: 아바타, since, at }
 const sampleReady = use('sample').then(s => sample = s);
 const home_ = kind => owner || !uid ? { progress: 'progress/main', saved: 'saved' }[kind] : { progress: `data/users/${uid}/progress`, saved: `data/users/${uid}/lists/saved` }[kind];
 const send = (path, o) => { if (db) { o = JSON.parse(JSON.stringify(o)); chain = chain.then(() => db.doc(path).set(o)).catch(() => {}); } };
-let boardErr = false, boardSent = '';
-function sendBoard() {
-  if (!db || !uid || !me?.h) return;
-  const w = wk(), o = { h: me.h, av: me.av, w: w.w, lg: leagueIn(P), x: boardXp(), j: w.j, past: P.past }, k = JSON.stringify(o); if (k === boardSent) return; boardSent = k;
-  chain = chain.then(() => db.doc(`board/${uid}`).set({ ...o, at: Date.now() })).then(() => { boardErr = false; }, () => { boardErr = true; boardSent = ''; });
+// 아티팩트에서는 같은 아이디를 막으려고 아이디만 모아 둔다. 리더보드는 웹사이트에만 있다(live.js).
+let nameSent = '';
+function sendName() {
+  if (!db || !uid || !me?.h || nameSent === me.h) return; const h = nameSent = me.h;
+  chain = chain.then(() => db.doc(`board/${uid}`).set({ h, at: Date.now() })).catch(() => { nameSent = ''; });
 }
 function saveP() {
   P.at = Date.now(); local('learn', P);
-  clearTimeout(later); later = setTimeout(() => { send(home_('progress'), P); sendBoard(); }, 500);
+  clearTimeout(later); later = setTimeout(() => { send(home_('progress'), P); sendName(); }, 500);
 }
-function saveMe(o) { me = { ...me, ...o, at: Date.now() }; local('me', me); if (uid) send(`data/users/${uid}/profile`, me); sendBoard(); }
+function saveMe(o) { me = { ...me, ...o, at: Date.now() }; local('me', me); if (uid) send(`data/users/${uid}/profile`, me); sendName(); }
 async function put(col, k, v) {
   keepLocal();
   if (!db || (col === 'words' && !editor)) return;
@@ -127,7 +127,7 @@ const dbReady = Promise.all([use('db'), use('user')]).then(async ([d, u]) => {
   db = d;
   if (later === -2) saveMe({});
   if (later < 0) { const at = P.at; saveP(); P.at = at; }
-  sendBoard();
+  sendName();
 });
 
 /* 부엉이 LEO */
